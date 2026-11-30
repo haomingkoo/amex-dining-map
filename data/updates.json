@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:26:14Z",
+  "updated_at": "2026-11-30T02:49:48Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_updated",
+      "subject": "Global Dining source",
+      "detected_at": "2026-11-30T02:49:48Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1936
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1937
+        }
+      },
+      "changes": [
+        {
+          "field": "Mapped count",
+          "before": 1936,
+          "after": 1937
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "7370a2ac0e8be89a3d34",
+      "stream_id": "128d0d698ba4426680b0",
+      "occurrence": 1,
+      "id": "cf01239a15e7fbe01633"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22872,41 +22905,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-18T16:57:59Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "28/30 (93.3%), 2 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "e827298af39c1f34d848",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "eb3ffeb155e21a00da7a",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23209,13 +23207,14 @@
         }
       },
       "128d0d698ba4426680b0": {
-        "latest_transition_id": "2c530516e501263f7cdd",
+        "latest_transition_id": "7370a2ac0e8be89a3d34",
         "occurrences": {
           "169e0a4cd65f0463852d": 1,
           "2c530516e501263f7cdd": 1,
           "44a7b1e2dc2c865eba80": 1,
           "48bcef3cd18468ae27c1": 1,
           "4cadef5f63f5acf8dfcf": 1,
+          "7370a2ac0e8be89a3d34": 1,
           "7af55ab2962523f455ba": 1,
           "7fdc71a5a4f3bb71f791": 1,
           "a659df9da81648299e30": 1,
