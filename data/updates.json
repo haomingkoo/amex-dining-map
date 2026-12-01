@@ -1,7 +1,185 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T02:49:53Z",
+  "updated_at": "2026-12-01T09:52:53Z",
   "updates": [
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-01T09:52:53Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "891/891 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "890/890 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "891/891 (100%), 0 unavailable",
+          "after": "890/890 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "6db88325a094505c473c",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 2,
+      "id": "a4fa2e529659e7de6310"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-01T09:52:53Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "771/891 (86.5%), 120 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "770/890 (86.5%), 120 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "771/891 (86.5%), 120 unavailable",
+          "after": "770/890 (86.5%), 120 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "9232f4fa95e771d20f31",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "68829141982e30c8a0e1"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-01T09:52:53Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3049/3050 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3048/3049 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3049/3050 (100%), 1 unavailable",
+          "after": "3048/3049 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "7c8d923a77e466601235",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "3d34eceb4c0ce9e25fcd"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-01T09:52:51Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 891,
+          "Mapped count": 891
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 890,
+          "Mapped count": 890
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 891,
+          "after": 890
+        },
+        {
+          "field": "Mapped count",
+          "before": 891,
+          "after": 890
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "ecfcad099687ccb6b871",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 2,
+      "id": "efababb0724756a86ba8"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Kaikatei  / Gifu",
+      "detected_at": "2026-12-01T09:52:51Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Kaikatei ",
+          "Country": "Japan",
+          "Region": "Chubu/Tokai/Karuizawa",
+          "City": "Gifu",
+          "District": "Takamicho",
+          "Address": "25-2, Takamicho, Gifu-shi, Gifu",
+          "Cuisine": [
+            "Chinese"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244599/",
+      "transition_id": "75b08e9f7cc3e81cbdb5",
+      "stream_id": "4960b0cc545fafbab632",
+      "occurrence": 1,
+      "id": "383498ed4905dbeb6636"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -22671,242 +22849,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Plat Stay",
-      "program_id": "plat-stay",
-      "route": "#/stays",
-      "kind": "details_updated",
-      "subject": "W Singapore – Sentosa Cove (From 1 June 2026) / Singapore",
-      "detected_at": "2026-10-18T22:50:57Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "W Singapore – Sentosa Cove (From 1 June 2026)",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "21 Ocean Way, Singapore 098374",
-          "Eligible room": "Deluxe room Room only, without breakfast. Marriott Bonvoy programme benefits not applicable.",
-          "Breakfast included": false,
-          "Blackout dates": "• 8 – 9 August 2026 | • 20 – 22 September 2026 | • 8 – 11 October 2026 | • 24 – 26 December 2026 | • 30 December 2026 – 3 January 2027",
-          "Reservations": "+65 6808 7288 | wreservations.singapore@whotels.com"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "W Singapore – Sentosa Cove (From 1 June 2026)",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "21 Ocean Way, Singapore 098374",
-          "Eligible room": "Deluxe room Room only, without breakfast. Marriott Bonvoy programme benefits not applicable.",
-          "Breakfast included": false,
-          "Blackout dates": "• 8 – 9 August 2026 | • 20 – 22 September 2026 | • 8 – 11 October 2026 | • 24 – 26 December 2026 | • 30 December 2026 – 3 January 2027 | Rooms are subject to availability upon reservation",
-          "Reservations": "+65 6808 7288 | wreservations.singapore@whotels.com"
-        }
-      },
-      "changes": [
-        {
-          "field": "Blackout dates",
-          "before": "• 8 – 9 August 2026 | • 20 – 22 September 2026 | • 8 – 11 October 2026 | • 24 – 26 December 2026 | • 30 December 2026 – 3 January 2027",
-          "after": "• 8 – 9 August 2026 | • 20 – 22 September 2026 | • 8 – 11 October 2026 | • 24 – 26 December 2026 | • 30 December 2026 – 3 January 2027 | Rooms are subject to availability upon reservation"
-        }
-      ],
-      "source_url": "https://go.amex/platstay",
-      "transition_id": "5885cd55658a0266103f",
-      "stream_id": "7069313df3410cb6d1b2",
-      "occurrence": 1,
-      "id": "8bd9a0deebe24084ab31",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Plat Stay",
-      "program_id": "plat-stay",
-      "route": "#/stays",
-      "kind": "details_updated",
-      "subject": "Capri by Fraser, Penang / Malaysia / Bukit Mertajam",
-      "detected_at": "2026-10-18T22:50:57Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Capri by Fraser, Penang / Malaysia",
-          "Country": "Malaysia",
-          "City": "Bukit Mertajam",
-          "Address": "31, Jalan Magazine, 10300 George Town, Pulau Pinang, Malaysia",
-          "Eligible room": "Studio Premier",
-          "Breakfast included": true,
-          "Blackout dates": "Opening Q2 2026 Subject to Availability",
-          "Reservations": "Reserve your room here"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Capri by Fraser, Penang / Malaysia",
-          "Country": "Malaysia",
-          "City": "Bukit Mertajam",
-          "Address": "31, Jalan Magazine, 10300 George Town, Pulau Pinang, Malaysia",
-          "Eligible room": "Studio Premier",
-          "Breakfast included": true,
-          "Blackout dates": "Opening Q2 2026 | Subject to Availability",
-          "Reservations": "Reserve your room here"
-        }
-      },
-      "changes": [
-        {
-          "field": "Blackout dates",
-          "before": "Opening Q2 2026 Subject to Availability",
-          "after": "Opening Q2 2026 | Subject to Availability"
-        }
-      ],
-      "source_url": "https://go.amex/platstay",
-      "transition_id": "d8251357dd275ad18a2b",
-      "stream_id": "b945b258f49d1d7caf43",
-      "occurrence": 1,
-      "id": "731b901fe20b322a540c",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Plat Stay",
-      "program_id": "plat-stay",
-      "route": "#/stays",
-      "kind": "details_updated",
-      "subject": "The Fullerton Hotel Singapore / Singapore",
-      "detected_at": "2026-10-18T22:50:57Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "The Fullerton Hotel Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "1 Fullerton Square, Singapore 049178",
-          "Eligible room": "Premier Courtyard Room Room only, without breakfast.",
-          "Breakfast included": false,
-          "Blackout dates": "• 8 – 11 October 2026 | • 9 August 2026 | • 24 – 25 December 2026 | • 31 December 2026 Subject to hotel’s availability and confirmation",
-          "Reservations": "+65 6533 8388 | tfs.reservations@fullertonhotels.com"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "The Fullerton Hotel Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "1 Fullerton Square, Singapore 049178",
-          "Eligible room": "Premier Courtyard Room Room only, without breakfast.",
-          "Breakfast included": false,
-          "Blackout dates": "• 8 – 11 October 2026 | • 9 August 2026 | • 24 – 25 December 2026 | • 31 December 2026 | Subject to hotel’s availability and confirmation",
-          "Reservations": "+65 6533 8388 | tfs.reservations@fullertonhotels.com"
-        }
-      },
-      "changes": [
-        {
-          "field": "Blackout dates",
-          "before": "• 8 – 11 October 2026 | • 9 August 2026 | • 24 – 25 December 2026 | • 31 December 2026 Subject to hotel’s availability and confirmation",
-          "after": "• 8 – 11 October 2026 | • 9 August 2026 | • 24 – 25 December 2026 | • 31 December 2026 | Subject to hotel’s availability and confirmation"
-        }
-      ],
-      "source_url": "https://go.amex/platstay",
-      "transition_id": "d0b9243e173c1cb108e6",
-      "stream_id": "d8541741be7ece4ad381",
-      "occurrence": 1,
-      "id": "6a81e771da645c65dae0",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Plat Stay",
-      "program_id": "plat-stay",
-      "route": "#/stays",
-      "kind": "details_updated",
-      "subject": "Pan Pacific Orchard Singapore / Singapore",
-      "detected_at": "2026-10-18T22:50:57Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Pan Pacific Orchard Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "10 Claymore Road, Singapore 229540",
-          "Eligible room": "Deluxe Room with a complimentary bottle of wine, inclusive of breakfast for two. Eligible Card Members may upgrade to the Club Room with a complimentary champagne with a S$100++ top-up.",
-          "Breakfast included": false,
-          "Blackout dates": "• 2 – 13 October 2026 | • 18 – 19 November 2026 | • 17 – 31 December 2026 | • 5 – 13 February 2027",
-          "Reservations": "reserve.ppsor@panpacific.com"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Pan Pacific Orchard Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "10 Claymore Road, Singapore 229540",
-          "Eligible room": "Deluxe Room with a complimentary bottle of wine, inclusive of breakfast for two. Eligible Card Members may upgrade to the Club Room with a complimentary champagne with a S$100++ top-up. Until 28 February 2027, enjoy a S$100 nett credit for use at Park90 Singapore.",
-          "Breakfast included": true,
-          "Blackout dates": "• 2 – 13 October 2026 | • 18 – 19 November 2026 | • 17 – 31 December 2026 | • 5 – 13 February 2027",
-          "Reservations": "reserve.ppsor@panpacific.com"
-        }
-      },
-      "changes": [
-        {
-          "field": "Eligible room",
-          "before": "Deluxe Room with a complimentary bottle of wine, inclusive of breakfast for two. Eligible Card Members may upgrade to the Club Room with a complimentary champagne with a S$100++ top-up.",
-          "after": "Deluxe Room with a complimentary bottle of wine, inclusive of breakfast for two. Eligible Card Members may upgrade to the Club Room with a complimentary champagne with a S$100++ top-up. Until 28 February 2027, enjoy a S$100 nett credit for use at Park90 Singapore."
-        },
-        {
-          "field": "Breakfast included",
-          "before": false,
-          "after": true
-        }
-      ],
-      "source_url": "https://go.amex/platstay",
-      "transition_id": "90de5fa891c6bad362a1",
-      "stream_id": "cd510955457dc7a4cdf9",
-      "occurrence": 1,
-      "id": "463f1cfafa01edc32808",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-18T21:32:57Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "6c515d66b87605fb03dd",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23226,7 +23168,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "ef6a1e17c736bd2b314f",
+        "latest_transition_id": "9232f4fa95e771d20f31",
         "occurrences": {
           "18bdc569ef02dcd73162": 1,
           "1f8ff4070cf35b4b4a5f": 3,
@@ -23237,6 +23179,7 @@
           "60a7b0c988f7cd5a3e55": 1,
           "7b13a4aa17c3a8b51663": 1,
           "82ef1837347c3e285d2e": 1,
+          "9232f4fa95e771d20f31": 1,
           "95c6d44cb209c0ce8da2": 1,
           "aef9417bcc61c6ce947a": 1,
           "bc58dd4059a032a58035": 1,
@@ -23258,7 +23201,7 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "c4c393198d45989a97ea",
+        "latest_transition_id": "ecfcad099687ccb6b871",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 1,
@@ -23293,7 +23236,7 @@
           "e02946773a917a16e3de": 1,
           "e167e694a8ff36cfcb74": 1,
           "e9e703418da009712a55": 1,
-          "ecfcad099687ccb6b871": 1,
+          "ecfcad099687ccb6b871": 2,
           "ee100fea07f9efd3b9ae": 1,
           "f156e4241a8109de45e9": 1,
           "f1904f3c29ce3ed995ef": 1,
@@ -23543,7 +23486,7 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "ddbfe5f24e0ab00155ba",
+        "latest_transition_id": "6db88325a094505c473c",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "2895413af2cfdf788408": 1,
@@ -23551,7 +23494,7 @@
           "2c631570ffcb1ddf6ff0": 1,
           "2dec8dfceea0f3dd8f7c": 1,
           "5cf95be028ceef089944": 1,
-          "6db88325a094505c473c": 1,
+          "6db88325a094505c473c": 2,
           "77c84cfff3a88511a6cf": 1,
           "79aaada59d36dbc4e171": 1,
           "83d8136fef23036d1795": 1,
@@ -23800,6 +23743,12 @@
         "latest_transition_id": "3cc8975e2420a736d235",
         "occurrences": {
           "3cc8975e2420a736d235": 1
+        }
+      },
+      "4960b0cc545fafbab632": {
+        "latest_transition_id": "75b08e9f7cc3e81cbdb5",
+        "occurrences": {
+          "75b08e9f7cc3e81cbdb5": 1
         }
       },
       "497e50af3625b5d47bb3": {
@@ -24097,7 +24046,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "489ed270e264dd4bb1f9",
+        "latest_transition_id": "7c8d923a77e466601235",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24123,6 +24072,7 @@
           "6c72c994b22a2fc7b3d2": 1,
           "6d7d42e7e1222be2fddf": 1,
           "7a339f20c5aef648dad7": 1,
+          "7c8d923a77e466601235": 1,
           "80187da5ae500853d341": 1,
           "8229b7465f6fdfb12628": 1,
           "8b5fcc11fdbb842d2a18": 1,

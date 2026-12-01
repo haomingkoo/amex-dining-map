@@ -664,3 +664,11 @@ Source: `data/japan-restaurants.json`
   - Fukazawa / Tokyo
 - **Removed (1)**
   -  Ristorante Osawa / Tokyo
+
+<!-- source-change:985d7e6481541f594917abfff3227a83d64b244169e5cba433de033519fb30cd -->
+## 2026-12-01 09:52 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (1)**
+  - Kaikatei  / Gifu
