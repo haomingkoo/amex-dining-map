@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T09:52:59Z",
+  "updated_at": "2026-12-01T10:24:29Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two menus",
+      "detected_at": "2026-12-01T10:24:29Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 9
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 12
+        }
+      },
+      "changes": [
+        {
+          "field": "Review items",
+          "before": 9,
+          "after": 12
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "5ea065b36a9298e0f136",
+      "stream_id": "1d6c201fff0933553df2",
+      "occurrence": 1,
+      "id": "7b6b51245d02dd1ad77d"
+    },
     {
       "program": "Japan Dining",
       "program_id": "japan-dining",
@@ -22810,55 +22843,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Plat Stay",
-      "program_id": "plat-stay",
-      "route": "#/stays",
-      "kind": "details_updated",
-      "subject": "The St. Regis Singapore / Singapore",
-      "detected_at": "2026-10-18T22:50:57Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "The St. Regis Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "29 Tanglin Rd, Singapore 247911",
-          "Eligible room": "Astor King Room Room only, breakfast available for a supplemental fee. Marriott Bonvoy programe benefits not applicable.",
-          "Breakfast included": false,
-          "Blackout dates": "• 2 – 5 February 2026 | • 17 – 20 September 2026 (tentative) | • 8 – 11 October 2026 | • 20 – 31 December 2026",
-          "Reservations": "reservations.singapore@stregis.com"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "The St. Regis Singapore",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "29 Tanglin Rd, Singapore 247911",
-          "Eligible room": "Astor King Room Room only, breakfast available for a supplemental fee. Marriott Bonvoy programe benefits not applicable.",
-          "Breakfast included": false,
-          "Blackout dates": "• 2 – 5 February 2026 | • 17 – 20 September 2026 (tentative) | • 8 – 11 October 2026 | • 20 – 31 December 2026 | Subject to hotel’s availability and confirmation",
-          "Reservations": "reservations.singapore@stregis.com"
-        }
-      },
-      "changes": [
-        {
-          "field": "Blackout dates",
-          "before": "• 2 – 5 February 2026 | • 17 – 20 September 2026 (tentative) | • 8 – 11 October 2026 | • 20 – 31 December 2026",
-          "after": "• 2 – 5 February 2026 | • 17 – 20 September 2026 (tentative) | • 8 – 11 October 2026 | • 20 – 31 December 2026 | Subject to hotel’s availability and confirmation"
-        }
-      ],
-      "source_url": "https://go.amex/platstay",
-      "transition_id": "7ae7794076b9a75cee86",
-      "stream_id": "db2ec17d16f72ebc064f",
-      "occurrence": 1,
-      "id": "cb842daf8ef30b21a6e7",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23364,7 +23348,7 @@
         }
       },
       "1d6c201fff0933553df2": {
-        "latest_transition_id": "fda641a450aa27be17fa",
+        "latest_transition_id": "5ea065b36a9298e0f136",
         "occurrences": {
           "007e51f231870c7881c2": 1,
           "035b21790df21f0c0ba8": 1,
@@ -23372,6 +23356,7 @@
           "1da1149e99865b4d78b6": 1,
           "3397f47e70e5f7c32cc8": 1,
           "3db82b65a82f9d1e9fde": 1,
+          "5ea065b36a9298e0f136": 1,
           "5ec86c8757f3bddd9067": 1,
           "6549f47be934c2a0f1a0": 1,
           "99d63357823949eacb8c": 1,
