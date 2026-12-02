@@ -176,3 +176,11 @@ Source: `data/love-dining.json`
 
 - **Added (1)**
   - Bacha Coffee / Singapore
+
+<!-- source-change:ea147523529cc89e707614367b11af3531441dd0601d2d23926c0d2a34d622d0 -->
+## 2026-12-02 17:02 UTC — Love Dining
+
+Source: `data/love-dining.json`
+
+- **Removed (1)**
+  - Oud Restaurant / Singapore

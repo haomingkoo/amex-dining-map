@@ -1,7 +1,127 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T16:55:51Z",
+  "updated_at": "2026-12-02T17:02:23Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2026-12-02T17:02:23Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 78,
+          "Restaurant count": 30,
+          "Hotel T&C PDF hash": "040b0e309127"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 77,
+          "Restaurant count": 29,
+          "Hotel T&C PDF hash": "482978891e77"
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 78,
+          "after": 77
+        },
+        {
+          "field": "Restaurant count",
+          "before": 30,
+          "after": 29
+        },
+        {
+          "field": "Hotel T&C PDF hash",
+          "before": "040b0e309127",
+          "after": "482978891e77"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "2c3e1d4065b1540f3cf7",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "f60a81d6c5c6d1915391"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_health_changed",
+      "subject": "Love Dining",
+      "detected_at": "2026-12-02T17:02:23Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 1,
+          "Coverage": "78/78 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 2,
+          "Coverage": "77/77 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Review items",
+          "before": 1,
+          "after": 2
+        },
+        {
+          "field": "Coverage",
+          "before": "78/78 (100%), 0 unavailable",
+          "after": "77/77 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "ab244c46ef6314b3e93a",
+      "stream_id": "325506f85300a0ec65a3",
+      "occurrence": 1,
+      "id": "8eb93a04a699a8148084"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-02T17:02:23Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3026/3027 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3025/3026 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3026/3027 (100%), 1 unavailable",
+          "after": "3025/3026 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "b64808a303a3cfb34519",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "27d77c46526334f5bcb0"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -2599,7 +2719,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-11-25T04:36:29Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -2623,7 +2743,9 @@
       "transition_id": "0a807dcdbcd85134cd5f",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "515c9f04bc62d683b8f1"
+      "id": "515c9f04bc62d683b8f1",
+      "reviewed_at": "2026-12-02T17:02:23Z",
+      "review_note": "Superseded by f60a81d6c5c6d1915391 before review."
     },
     {
       "program": "Explorer ratings",
@@ -22710,139 +22832,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Japan Dining",
-      "detected_at": "2026-10-22T00:00:08Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "861/861 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "862/862 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "861/861 (100%), 0 unavailable",
-          "after": "862/862 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "023dbb9237dd583b8431",
-      "stream_id": "2815ef390a27dbc3e9e6",
-      "occurrence": 1,
-      "id": "f467dd6d113a30955b36",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_stale",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-10-22T00:00:08Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0,
-          "Coverage": "774/861 (89.9%), 87 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Source state": "mixed_age",
-          "Freshness": "mixed_age",
-          "Stale records": 1,
-          "Coverage": "775/862 (89.9%), 87 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "mixed_age"
-        },
-        {
-          "field": "Freshness",
-          "before": "current",
-          "after": "mixed_age"
-        },
-        {
-          "field": "Stale records",
-          "before": 0,
-          "after": 1
-        },
-        {
-          "field": "Coverage",
-          "before": "774/861 (89.9%), 87 unavailable",
-          "after": "775/862 (89.9%), 87 unavailable"
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "60a7b0c988f7cd5a3e55",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 1,
-      "id": "b5d7fed4f8ffee663c61",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-22T00:00:08Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 15,
-          "Coverage": "3010/3017 (99.8%), 7 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 16,
-          "Coverage": "3011/3018 (99.8%), 7 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Stale records",
-          "before": 15,
-          "after": 16
-        },
-        {
-          "field": "Coverage",
-          "before": "3010/3017 (99.8%), 7 unavailable",
-          "after": "3011/3018 (99.8%), 7 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "8b5fcc11fdbb842d2a18",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "7055e929c61b01c5c0bb",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23626,7 +23615,7 @@
         }
       },
       "325506f85300a0ec65a3": {
-        "latest_transition_id": "940ba3137596e5f93416",
+        "latest_transition_id": "ab244c46ef6314b3e93a",
         "occurrences": {
           "16c453cb7d699ae3f099": 1,
           "1c8df4fd52645201aa50": 1,
@@ -23634,6 +23623,7 @@
           "88bbbac82ec0b9b3631c": 1,
           "8f89d57217161da1ee19": 1,
           "940ba3137596e5f93416": 1,
+          "ab244c46ef6314b3e93a": 1,
           "ba499295bcfcc8416cad": 1,
           "e83b0dddb28e9db81362": 1
         }
@@ -24126,7 +24116,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "d06f6ed25e910e2c1cab",
+        "latest_transition_id": "b64808a303a3cfb34519",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24165,6 +24155,7 @@
           "a7bf359693c9e37306d3": 1,
           "b2749eb91b5924bd6997": 1,
           "b5dbad0d11172040bbc4": 1,
+          "b64808a303a3cfb34519": 1,
           "bbce1c70e57b7284b369": 1,
           "be5dcdd584a9e4484c8e": 1,
           "c014707b0b686ef76154": 1,
@@ -24441,9 +24432,10 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "0a807dcdbcd85134cd5f",
+        "latest_transition_id": "2c3e1d4065b1540f3cf7",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
+          "2c3e1d4065b1540f3cf7": 1,
           "3ff929d2fb97e0ab544e": 1,
           "529bca112c6849717caa": 1,
           "74362917c57b669949a9": 1,
