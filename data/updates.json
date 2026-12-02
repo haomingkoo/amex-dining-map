@@ -1,7 +1,1100 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:07:47Z",
+  "updated_at": "2026-12-02T16:55:46Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2026-12-02T16:55:46Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "1965/1965 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "1943/1943 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "1965/1965 (100%), 0 unavailable",
+          "after": "1943/1943 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "00afad19aaf0bbd3d2e8",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "f75fe6036b7826113327"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-02T16:55:46Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3048/3049 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3026/3027 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3048/3049 (100%), 1 unavailable",
+          "after": "3026/3027 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "d06f6ed25e910e2c1cab",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "a1dfe3a52eaea2d29557"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Pilgrimme / Galiano Island",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Pilgrimme",
+          "Country": "Canada",
+          "Region": "Galiano Island",
+          "City": "Galiano Island",
+          "Address": "2806 Montague Rd, Galiano Island, V0N 1P0, Canada",
+          "Cuisine": [
+            "Canadian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "6e7c6c6d7404c6d5850d",
+      "stream_id": "1cb7fe00833d8aafc359",
+      "occurrence": 1,
+      "id": "fca2d21475a2d71bd002"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Margot Restaurant / London",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Margot Restaurant",
+          "Country": "United Kingdom",
+          "Region": "London",
+          "City": "London",
+          "Address": "45 Great Queen Street, Covent Garden, London, WC2B 5AA, United Kingdom",
+          "Cuisine": [
+            "Italian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "f7192c363cc93daaec41",
+      "stream_id": "b7ae2f4fc67ce3a5500e",
+      "occurrence": 1,
+      "id": "e0b579365b23b7928f0f"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "El Gaucho Am Rochusmarkt / Wien",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "El Gaucho Am Rochusmarkt",
+          "Country": "Austria",
+          "Region": "Wien",
+          "City": "Wien",
+          "Address": "Rochusplatz 1, Wien, 1030, Austria",
+          "Cuisine": [
+            "Steakhouse"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "7a5612b9ef3921efa3b0",
+      "stream_id": "b51d8bc3035bdcf10f85",
+      "occurrence": 1,
+      "id": "d526444eee02effeeb4e"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Restaurant Fat George / Wien",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Restaurant Fat George",
+          "Country": "Austria",
+          "Region": "Wien",
+          "City": "Wien",
+          "Address": "Gartenheimstraße 1, Wien, 1220, Austria",
+          "Cuisine": [
+            "Austrian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "434b859bf4be9a772673",
+      "stream_id": "8c8d580a787f75bec939",
+      "occurrence": 1,
+      "id": "d464c0268f69e0ed4630"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_updated",
+      "subject": "Global Dining source",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 1965,
+          "Mapped count": 1937
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 1943,
+          "Mapped count": 1917
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 1965,
+          "after": 1943
+        },
+        {
+          "field": "Mapped count",
+          "before": 1937,
+          "after": 1917
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "e446e90c4d3149b306b4",
+      "stream_id": "128d0d698ba4426680b0",
+      "occurrence": 1,
+      "id": "bf2a00c7fe987fbbec58"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "New Street Grill / London",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "New Street Grill",
+          "Country": "United Kingdom",
+          "Region": "London",
+          "City": "London",
+          "Address": "16A New Street, London, EC2M 4TR, United Kingdom",
+          "Cuisine": [
+            "Steakhouse & Grill"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "a60b0e99f58507da4f7f",
+      "stream_id": "442453baa8bab213920f",
+      "occurrence": 1,
+      "id": "a9364f5b6f0a6bd80906"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "El Gaucho Im Design Tower / Wien",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "El Gaucho Im Design Tower",
+          "Country": "Austria",
+          "Region": "Wien",
+          "City": "Wien",
+          "Address": "Praterstraße 1, Wien, 1020, Austria",
+          "Cuisine": [
+            "Steakhouse"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "3cfe93675bf0497d8767",
+      "stream_id": "00623218ef890bed9261",
+      "occurrence": 1,
+      "id": "a83d237140e2ff4ec283"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "details_updated",
+      "subject": "Bouillon Bilk / Montréal",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Bouillon Bilk",
+          "Country": "Canada",
+          "Region": "Montréal",
+          "City": "Montréal",
+          "Address": "1595 Boul. Saint-Laurent, Montréal, H2X 2S9, Canada",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Bouillon Bilk",
+          "Country": "Canada",
+          "Region": "Montréal",
+          "City": "Montréal",
+          "Address": "22 Rue Sainte-Catherine E, Montréal, H2X 2W5, Canada",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Address",
+          "before": "1595 Boul. Saint-Laurent, Montréal, H2X 2S9, Canada",
+          "after": "22 Rue Sainte-Catherine E, Montréal, H2X 2W5, Canada"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "fd542adacaea97c9991b",
+      "stream_id": "4c5a0d968fb9cdb88365",
+      "occurrence": 1,
+      "id": "a423c6ec20a63557cd8b"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Elephant / Vancouver",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Elephant",
+          "Country": "Canada",
+          "Region": "Vancouver",
+          "City": "Vancouver",
+          "Address": "1879 Powell St, Vancouver, V5L 1H8, Canada",
+          "Cuisine": [
+            "Canadian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "598aa490bf1a3df691d4",
+      "stream_id": "8f049d4b42a8d33b4447",
+      "occurrence": 1,
+      "id": "a213b712e8a4f6669e92"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "details_updated",
+      "subject": "The Pine / Creemore",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "The Pine",
+          "Country": "Canada",
+          "Region": "Collingwood",
+          "City": "Collingwood",
+          "Address": "203 Hurontario St, Collingwood, L9Y 2M1, Canada",
+          "Cuisine": [
+            "Canadian"
+          ]
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "The Pine",
+          "Country": "Canada",
+          "Region": "Creemore",
+          "City": "Creemore",
+          "Address": "7535 County Rd 9, Creemore, L9Y 2M1, Canada",
+          "Cuisine": [
+            "Canadian"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Region",
+          "before": "Collingwood",
+          "after": "Creemore"
+        },
+        {
+          "field": "City",
+          "before": "Collingwood",
+          "after": "Creemore"
+        },
+        {
+          "field": "Address",
+          "before": "203 Hurontario St, Collingwood, L9Y 2M1, Canada",
+          "after": "7535 County Rd 9, Creemore, L9Y 2M1, Canada"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "351f751e9679f9c7b3d4",
+      "stream_id": "bbb67291f739b3406dc4",
+      "occurrence": 1,
+      "id": "9347b1353ff36f4a1f7b"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "El Chiringuito De Cala Gracioneta / Ibiza",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "El Chiringuito De Cala Gracioneta",
+          "Country": "Spain",
+          "Region": "Ibiza",
+          "City": "Ibiza",
+          "Address": "C/ Algarb, 8 - 3º 1ª, Ibiza, 07800, Spain",
+          "Cuisine": [
+            "Mediterranean"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "804abac24a93df1b982d",
+      "stream_id": "b1eacb0035e01515ee4a",
+      "occurrence": 1,
+      "id": "84e0ffd2385adc2591d6"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "670 grams / Birmingham",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "670 grams",
+          "Country": "United Kingdom",
+          "Region": "Birmingham",
+          "City": "Birmingham",
+          "Address": "4 Gibb St, Deritend, Birmingham, B9 4AA, United Kingdom",
+          "Cuisine": [
+            "Modern European"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "dc5d1be7cdab57b02fc1",
+      "stream_id": "ee2850b08d9952f01de7",
+      "occurrence": 1,
+      "id": "82bcc480e94d857a6e19"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Flamenco / Bangkok",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Flamenco",
+          "Country": "Thailand",
+          "Region": "Bangkok",
+          "City": "Bangkok",
+          "Address": "EmQuartier, 9th Floor, Sukhumvit Rd., Khlongtan, Khlongtoei, Bangkok, 10110, Thailand",
+          "Cuisine": [
+            "International"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "abcafcb0442e11f4d604",
+      "stream_id": "ceb05c41679c6cd3baec",
+      "occurrence": 1,
+      "id": "7d36b4dad0bc3685a73f"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Fish Market / London",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Fish Market",
+          "Country": "United Kingdom",
+          "Region": "London",
+          "City": "London",
+          "Address": "16B New Street, London, EC2M 4TR, United Kingdom",
+          "Cuisine": [
+            "Seafood"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "3dec115f3fdf18a31b86",
+      "stream_id": "de27bd3df513a88822cb",
+      "occurrence": 1,
+      "id": "77246823cfc500077ee8"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "JinBar / Calgary",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "JinBar",
+          "Country": "Canada",
+          "Region": "Calgary",
+          "City": "Calgary",
+          "Address": "24 4 St NE, Calgary, T2E 3R7, Canada",
+          "Cuisine": [
+            "Korean"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "82df64270daf611c892a",
+      "stream_id": "0e920cc719246319554a",
+      "occurrence": 1,
+      "id": "72d4ef4594b2a9f9867d"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "The Raven Room / Whistler",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "The Raven Room",
+          "Country": "Canada",
+          "Region": "Whistler",
+          "City": "Whistler",
+          "Address": "4299 Blackcomb Way, Whistler, V0N 1B4, Canada",
+          "Cuisine": [
+            "Cocktail Bar"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "94ab909b26c54926e03b",
+      "stream_id": "4964847dfa22cced3a4e",
+      "occurrence": 1,
+      "id": "666e17a1f5fed4dd0ae8"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Mayer's Restaurant / Zell am See",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Mayer's Restaurant",
+          "Country": "Austria",
+          "Region": "Zell am See",
+          "City": "Zell am See",
+          "Address": "Hofmannsthalstraße 10, Zell am See, 5700, Austria",
+          "Cuisine": [
+            "Fine-Dining"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "21f5928191025acd1cfb",
+      "stream_id": "4ddcdd6b0c9e8b87a435",
+      "occurrence": 1,
+      "id": "4de63a8409283a58f80d"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "El Gaucho Im Landhaus / Graz",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "El Gaucho Im Landhaus",
+          "Country": "Austria",
+          "Region": "Graz",
+          "City": "Graz",
+          "Address": "Landhausgasse 1, Graz, 8020, Austria",
+          "Cuisine": [
+            "Steakhouse"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "58bb961a8f605462ffda",
+      "stream_id": "017dfb2fd607a6b45afd",
+      "occurrence": 1,
+      "id": "4c743a16f082a72fe319"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "El Gaucho Im Josefsbad / Baden",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "El Gaucho Im Josefsbad",
+          "Country": "Austria",
+          "Region": "Baden",
+          "City": "Baden",
+          "Address": "Josefsplatz 2, Baden, 2500, Austria",
+          "Cuisine": [
+            "Steakhouse"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "6ed5fa83bb865bcaeef0",
+      "stream_id": "052f5de6b3219f187370",
+      "occurrence": 1,
+      "id": "461ccdf196624e42d23a"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Simpsons / Birmingham",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Simpsons",
+          "Country": "United Kingdom",
+          "Region": "Birmingham",
+          "City": "Birmingham",
+          "Address": "20 Highfield Road, Edgbaston, Birmingham, B15 3DU, United Kingdom",
+          "Cuisine": [
+            "British"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "0c42ce706dfb6cc5b953",
+      "stream_id": "6c209e881fb230fc0d29",
+      "occurrence": 1,
+      "id": "4041c176b8ce9a20e07d"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Bündok / Edmonton",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Bündok",
+          "Country": "Canada",
+          "Region": "Edmonton",
+          "City": "Edmonton",
+          "Address": "10228 104 St NW, Edmonton, T5J 1B8, Canada",
+          "Cuisine": [
+            "Canadian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "78f10fcc0d662cda2f23",
+      "stream_id": "110cc7585a2624ad6e44",
+      "occurrence": 1,
+      "id": "362692d56298bfc6d85f"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Paul & Vitos / Wien",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Paul & Vitos",
+          "Country": "Austria",
+          "Region": "Wien",
+          "City": "Wien",
+          "Address": "Petersplatz 11, Wien, 1010, Austria",
+          "Cuisine": [
+            "International"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "a5f29cd3605753e3a443",
+      "stream_id": "fa6843427dbf07040a29",
+      "occurrence": 1,
+      "id": "235c93c4e17e194ce994"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Gordon Ramsay Bar & Grill Park Walk / London",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Gordon Ramsay Bar & Grill Park Walk",
+          "Country": "United Kingdom",
+          "Region": "London",
+          "City": "London",
+          "Address": "11 Park Walk, Chelsea, London, SW10 0AJ, United Kingdom",
+          "Cuisine": [
+            "Steakhouse & Grill"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "b937de9a65bb1f6bca4f",
+      "stream_id": "0b8f73932b1a6698c2f5",
+      "occurrence": 1,
+      "id": "15d4b7d9ae7ca352b9ed"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Restaurant Obauer / Werfen",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Restaurant Obauer",
+          "Country": "Austria",
+          "Region": "Werfen",
+          "City": "Werfen",
+          "Address": "Reihnstraße 67, Werfen, 5450, Austria",
+          "Cuisine": [
+            "Fine-Dining"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "8e637ef8be1d7c8790ec",
+      "stream_id": "1ca7357bdac249097c3a",
+      "occurrence": 1,
+      "id": "128d4c34ef2dc0bbcd4f"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "details_updated",
+      "subject": "Olia Ristorante / Edmonton",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Olia Ristorante",
+          "Country": "Canada",
+          "Region": "Edmonton",
+          "City": "Edmonton",
+          "Address": "10349 Jasper Ave, Edmonton, T5J 1Y5, Canada",
+          "Cuisine": [
+            "Italian"
+          ]
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Olia Ristorante",
+          "Country": "Canada",
+          "Region": "Edmonton",
+          "City": "Edmonton",
+          "Address": "12016 Jasper Ave, Edmonton, T5J 1Y5, Canada",
+          "Cuisine": [
+            "Italian"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Address",
+          "before": "10349 Jasper Ave, Edmonton, T5J 1Y5, Canada",
+          "after": "12016 Jasper Ave, Edmonton, T5J 1Y5, Canada"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "cf3ad3f4f6d121bb7766",
+      "stream_id": "c146d7bf590e912ec939",
+      "occurrence": 1,
+      "id": "039c26dda2618ff4b1b8"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "removed",
+      "subject": "Max Grillhouse / Wien",
+      "detected_at": "2026-12-02T16:55:45Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Max Grillhouse",
+          "Country": "Austria",
+          "Region": "Wien",
+          "City": "Wien",
+          "Address": "Schellinggasse 6, Wien, 1010, Austria",
+          "Cuisine": [
+            "Steakhouse"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "c596915f1c7574199df9",
+      "stream_id": "30dbe824e870b20dcfa2",
+      "occurrence": 1,
+      "id": "013bc3ade172b715335b"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -21694,1157 +22787,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": " SUGITA wagyu artisan / Tokyo",
-      "detected_at": "2026-10-22T00:00:06Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": " SUGITA wagyu artisan",
-          "Country": "Japan",
-          "Region": "Tokyo",
-          "City": "Tokyo",
-          "District": "Shimbashi",
-          "Address": "1F, 5-13-10, Shimbashi, Minato-ku, Tokyo",
-          "Cuisine": [
-            "Steak, Teppanyaki"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/244284/",
-      "transition_id": "e00dccbbd9d2eca22274",
-      "stream_id": "497e50af3625b5d47bb3",
-      "occurrence": 1,
-      "id": "f21811fa0029c627a8b8",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-22T00:00:06Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 861,
-          "Mapped count": 861,
-          "Official records SHA-256": "c06f898db200"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 862,
-          "Mapped count": 862,
-          "Official records SHA-256": "c77ad7c1b68f"
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 861,
-          "after": 862
-        },
-        {
-          "field": "Mapped count",
-          "before": 861,
-          "after": 862
-        },
-        {
-          "field": "Official records SHA-256",
-          "before": "c06f898db200",
-          "after": "c77ad7c1b68f"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "8ccb2ae7c2647d29744b",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "a51633f1f2455b189eae",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T22:09:12Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 7,
-      "id": "3c29982426b9772c12f9",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T18:57:51Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 7,
-      "id": "df8dbebbafc6c095e730",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T14:37:19Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 6,
-      "id": "fc4e63c8dcde02808840",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_recovered",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T09:32:13Z",
-      "status": "published",
-      "before": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 30,
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0,
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Stale records",
-          "before": 30,
-          "after": 0
-        },
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "cf46f722226a6c11fef6",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "a99c6e7da8279d87e621",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_stale",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T08:38:08Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "after": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 30
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Freshness",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Stale records",
-          "before": 0,
-          "after": 30
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "454aaa1448de69137bdf",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "0680b157a42b4b7d0018",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "removed",
-      "subject": "CHIFA! / Singapore",
-      "detected_at": "2026-10-21T00:10:36Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "CHIFA!",
-          "Hotel": "Resorts World Sentosa",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "8 Sentosa Gateway, Ave 8, Singapore 098269",
-          "Cuisine": "Peruvian-Chinese",
-          "Notes": "Effective from 1 August 2026, CHIFA! will be permanently closed and will not be eligible for Love Dining privileges. Advanced reservations are required. Please make your reservations here and quote \"AmexLD\" in the Promotion Code field.",
-          "Opening hours": "Mon & Tue, Thu & Fri:; 12PM - 2.30PM (Lunch); 6PM - 10.30PM (Dinner); Sat & Sun:; 12PM - 10.30PM; Closed on Wednesdays"
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "74f1d318f9bb66275e61",
-      "stream_id": "39f7081356d7c08b747b",
-      "occurrence": 1,
-      "id": "fe7bf1df7a26b7270ae4",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "removed",
-      "subject": "Soi Social / Singapore",
-      "detected_at": "2026-10-21T00:10:36Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Soi Social",
-          "Hotel": "Resorts World Sentosa",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "8 Sentosa Gateway, Ave 8, Singapore 098269",
-          "Cuisine": "Thai",
-          "Notes": "Advanced reservations are required. Please make your reservations here and quote \"AmexLD\" in the Promotion Code field.",
-          "Opening hours": "Tue - Sun:; 12PM - 2.30PM (Lunch); 5PM - 10.30PM (Dinner); Closed on Mondays"
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "f75278b29ffed04773db",
-      "stream_id": "100df827b76a34da813f",
-      "occurrence": 1,
-      "id": "76fb5374cfe8a830f86e",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_updated",
-      "subject": "Love Dining source",
-      "detected_at": "2026-10-21T00:10:36Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 80,
-          "Hotel outlet count": 50,
-          "Official records SHA-256": "aa13699762e3",
-          "Hotel T&C PDF hash": "5b9a7e525dae"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 78,
-          "Hotel outlet count": 48,
-          "Official records SHA-256": "a01f3ae586a3",
-          "Hotel T&C PDF hash": "01630fb15152"
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 80,
-          "after": 78
-        },
-        {
-          "field": "Hotel outlet count",
-          "before": 50,
-          "after": 48
-        },
-        {
-          "field": "Official records SHA-256",
-          "before": "aa13699762e3",
-          "after": "a01f3ae586a3"
-        },
-        {
-          "field": "Hotel T&C PDF hash",
-          "before": "5b9a7e525dae",
-          "after": "01630fb15152"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "529bca112c6849717caa",
-      "stream_id": "915d672147e8dd8f713f",
-      "occurrence": 1,
-      "id": "646d81ca12ad4aff7d58",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Superseded by the reviewed record events."
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_review_required",
-      "subject": "Love Dining",
-      "detected_at": "2026-10-21T00:10:36Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Review": "clear",
-          "Review items": 0,
-          "Coverage": "80/80 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Source state": "review_required",
-          "Review": "required",
-          "Review items": 2,
-          "Coverage": "78/78 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "review_required"
-        },
-        {
-          "field": "Review",
-          "before": "clear",
-          "after": "required"
-        },
-        {
-          "field": "Review items",
-          "before": 0,
-          "after": 2
-        },
-        {
-          "field": "Coverage",
-          "before": "80/80 (100%), 0 unavailable",
-          "after": "78/78 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "8f89d57217161da1ee19",
-      "stream_id": "325506f85300a0ec65a3",
-      "occurrence": 1,
-      "id": "463312fc2c790b48590c",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-21T00:10:36Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3012/3019 (99.8%), 7 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3010/3017 (99.8%), 7 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3012/3019 (99.8%), 7 unavailable",
-          "after": "3010/3017 (99.8%), 7 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "973b166da288b05c66af",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "21e70523a6616ad7efba",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-21T00:03:06Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 5,
-      "id": "a83c65c479898d5d510c",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-20T23:40:31Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "e0465126f434"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "c06f898db200"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "e0465126f434",
-          "after": "c06f898db200"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "fd25b4504314f899459a",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "53dc700119b59a218253",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-20T21:18:57Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 6,
-      "id": "016e2bdd11cc9b606f85",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-20T13:01:54Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 4,
-      "id": "6991ac79e4ec5b578410",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-20T07:35:00Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 5,
-      "id": "be2537836fc3c014a352",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-20T02:07:26Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 3,
-      "id": "2de43a326ff3d59761c7",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-20T00:54:57Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 4,
-      "id": "c08ff29394784b6b3ca2",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-20T00:12:06Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "3633febb608b"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "e0465126f434"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "3633febb608b",
-          "after": "e0465126f434"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "af1745554b2845798fab",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "7a8e81e8683a1c1e0602",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "details_updated",
-      "subject": "Sushi Noge no Onikai / Yokohama",
-      "detected_at": "2026-10-20T00:12:06Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Sushi Noge no Onikai",
-          "Country": "Japan",
-          "Region": "Yokohama/Kawasaki",
-          "City": "Yokohama",
-          "District": "Noge-machi",
-          "Address": "203, 2-79, Noge-machi, Naka-ku, Yokohama-shi, Kanagawa",
-          "Cuisine": [
-            "Sushi"
-          ]
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Sushi Noge no Onikai",
-          "Country": "Japan",
-          "Region": "Yokohama/Kawasaki",
-          "City": "Yokohama",
-          "District": "Noge cho",
-          "Address": "203, 2-79, Noge-machi, Naka-ku, Yokohama-shi, Kanagawa",
-          "Cuisine": [
-            "Sushi"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "District",
-          "before": "Noge-machi",
-          "after": "Noge cho"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245561/",
-      "transition_id": "27b4c21320a5ca841338",
-      "stream_id": "87e94ba3308b28228912",
-      "occurrence": 1,
-      "id": "67cea45f8027845e18dc",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T20:06:19Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "28/30 (93.3%), 2 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "8e8e8636075131043839",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "3dd6d6c3711f6639234b",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T14:23:38Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "28/30 (93.3%), 2 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "a19a3db50b25e66d03db",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "650b323ef5d68596e881",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_recovered",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T10:57:05Z",
-      "status": "published",
-      "before": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 29
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Stale records",
-          "before": 29,
-          "after": 0
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "69ee8827e7535e6e03ce",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 8,
-      "id": "21d50f4b600874f80b63",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_stale",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T10:54:47Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "after": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 29
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Freshness",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Stale records",
-          "before": 0,
-          "after": 29
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "7a0c2ed47a14576abcae",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 13,
-      "id": "8eaebc7aaeebf4199251",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T06:55:20Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 3,
-      "id": "ea7b6520ee0f31bdd7ec",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-19T01:44:45Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "6e21062d880ba4ca36e7",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_review_required",
-      "subject": "Table for Two menus",
-      "detected_at": "2026-10-18T23:54:35Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Review": "clear",
-          "Review items": 8
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Source state": "review_required",
-          "Review": "required",
-          "Review items": 9
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "review_required"
-        },
-        {
-          "field": "Review",
-          "before": "clear",
-          "after": "required"
-        },
-        {
-          "field": "Review items",
-          "before": 8,
-          "after": 9
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "0d4cb8e15db51802a35e",
-      "stream_id": "1d6c201fff0933553df2",
-      "occurrence": 3,
-      "id": "59fd1c9b879b265798bd",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23000,10 +22942,22 @@
   ],
   "identity_state": {
     "streams": {
+      "00623218ef890bed9261": {
+        "latest_transition_id": "3cfe93675bf0497d8767",
+        "occurrences": {
+          "3cfe93675bf0497d8767": 1
+        }
+      },
       "00d439cf2c602cdb5bd2": {
         "latest_transition_id": "f22a74ecc3f9337cb85b",
         "occurrences": {
           "f22a74ecc3f9337cb85b": 1
+        }
+      },
+      "017dfb2fd607a6b45afd": {
+        "latest_transition_id": "58bb961a8f605462ffda",
+        "occurrences": {
+          "58bb961a8f605462ffda": 1
         }
       },
       "03dee7e0e13c9d68c1f0": {
@@ -23016,6 +22970,12 @@
         "latest_transition_id": "523a99889ca28c86bbed",
         "occurrences": {
           "523a99889ca28c86bbed": 1
+        }
+      },
+      "052f5de6b3219f187370": {
+        "latest_transition_id": "6ed5fa83bb865bcaeef0",
+        "occurrences": {
+          "6ed5fa83bb865bcaeef0": 1
         }
       },
       "055fdf00552d3411aa88": {
@@ -23110,10 +23070,22 @@
           "1afbbc3cabdc5e54cc85": 1
         }
       },
+      "0b8f73932b1a6698c2f5": {
+        "latest_transition_id": "b937de9a65bb1f6bca4f",
+        "occurrences": {
+          "b937de9a65bb1f6bca4f": 1
+        }
+      },
       "0c15f481266972ae55a8": {
         "latest_transition_id": "649c7ae94218e7cf2032",
         "occurrences": {
           "649c7ae94218e7cf2032": 1
+        }
+      },
+      "0e920cc719246319554a": {
+        "latest_transition_id": "82df64270daf611c892a",
+        "occurrences": {
+          "82df64270daf611c892a": 1
         }
       },
       "0ec022f2a10276edac73": {
@@ -23134,6 +23106,12 @@
           "a03b934a4cdd3cfe32c5": 1
         }
       },
+      "110cc7585a2624ad6e44": {
+        "latest_transition_id": "78f10fcc0d662cda2f23",
+        "occurrences": {
+          "78f10fcc0d662cda2f23": 1
+        }
+      },
       "11c58ae15ff238ad9dbe": {
         "latest_transition_id": "fd5ffed0a9ea5901893a",
         "occurrences": {
@@ -23147,7 +23125,7 @@
         }
       },
       "128d0d698ba4426680b0": {
-        "latest_transition_id": "7370a2ac0e8be89a3d34",
+        "latest_transition_id": "e446e90c4d3149b306b4",
         "occurrences": {
           "169e0a4cd65f0463852d": 1,
           "2c530516e501263f7cdd": 1,
@@ -23160,6 +23138,7 @@
           "a659df9da81648299e30": 1,
           "ba7c3f1e926be10cd52c": 1,
           "bd27f3f0c5b774d75975": 1,
+          "e446e90c4d3149b306b4": 1,
           "fd925bbdada65e97399b": 1
         }
       },
@@ -23347,6 +23326,18 @@
         "latest_transition_id": "1d1ef17fb386c7273b0d",
         "occurrences": {
           "1d1ef17fb386c7273b0d": 1
+        }
+      },
+      "1ca7357bdac249097c3a": {
+        "latest_transition_id": "8e637ef8be1d7c8790ec",
+        "occurrences": {
+          "8e637ef8be1d7c8790ec": 1
+        }
+      },
+      "1cb7fe00833d8aafc359": {
+        "latest_transition_id": "6e7c6c6d7404c6d5850d",
+        "occurrences": {
+          "6e7c6c6d7404c6d5850d": 1
         }
       },
       "1d6c201fff0933553df2": {
@@ -23553,6 +23544,12 @@
           "c993e87c2dc1d9aff7e2": 1
         }
       },
+      "30dbe824e870b20dcfa2": {
+        "latest_transition_id": "c596915f1c7574199df9",
+        "occurrences": {
+          "c596915f1c7574199df9": 1
+        }
+      },
       "3161480ba017c9606a62": {
         "latest_transition_id": "a1517bc7899e4b1ce5ec",
         "occurrences": {
@@ -23706,6 +23703,12 @@
           "0c1a0652b47482a780be": 1
         }
       },
+      "442453baa8bab213920f": {
+        "latest_transition_id": "a60b0e99f58507da4f7f",
+        "occurrences": {
+          "a60b0e99f58507da4f7f": 1
+        }
+      },
       "45bf890b424f7614ed33": {
         "latest_transition_id": "f7e6ab2cf17cd97af119",
         "occurrences": {
@@ -23748,6 +23751,12 @@
           "75b08e9f7cc3e81cbdb5": 1
         }
       },
+      "4964847dfa22cced3a4e": {
+        "latest_transition_id": "94ab909b26c54926e03b",
+        "occurrences": {
+          "94ab909b26c54926e03b": 1
+        }
+      },
       "497e50af3625b5d47bb3": {
         "latest_transition_id": "e00dccbbd9d2eca22274",
         "occurrences": {
@@ -23776,6 +23785,18 @@
         "latest_transition_id": "ab40537285fc2e25ea76",
         "occurrences": {
           "ab40537285fc2e25ea76": 1
+        }
+      },
+      "4c5a0d968fb9cdb88365": {
+        "latest_transition_id": "fd542adacaea97c9991b",
+        "occurrences": {
+          "fd542adacaea97c9991b": 1
+        }
+      },
+      "4ddcdd6b0c9e8b87a435": {
+        "latest_transition_id": "21f5928191025acd1cfb",
+        "occurrences": {
+          "21f5928191025acd1cfb": 1
         }
       },
       "514091f2298c3bbfaf8f": {
@@ -23976,6 +23997,12 @@
           "4f44a7ebe943e3f4acf9": 1
         }
       },
+      "6c209e881fb230fc0d29": {
+        "latest_transition_id": "0c42ce706dfb6cc5b953",
+        "occurrences": {
+          "0c42ce706dfb6cc5b953": 1
+        }
+      },
       "6cd44ded4af4a69b3c1b": {
         "latest_transition_id": "644b134fe6793ae96c49",
         "occurrences": {
@@ -24043,7 +24070,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "314406e0de066a87904a",
+        "latest_transition_id": "d06f6ed25e910e2c1cab",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24088,6 +24115,7 @@
           "c1b5149f1109a0125456": 1,
           "c50d4e21c673f0eda07e": 1,
           "cf7528ce578d3065a967": 1,
+          "d06f6ed25e910e2c1cab": 1,
           "d9636d4adea01248432e": 1,
           "e1dcf9fdd357385c42c3": 1,
           "e4b6b11bbf7217472288": 1,
@@ -24313,6 +24341,12 @@
           "908a85c142bc3b150979": 1
         }
       },
+      "8c8d580a787f75bec939": {
+        "latest_transition_id": "434b859bf4be9a772673",
+        "occurrences": {
+          "434b859bf4be9a772673": 1
+        }
+      },
       "8ca5af77719a732e415b": {
         "latest_transition_id": "2756ac2fa81d874775eb",
         "occurrences": {
@@ -24323,6 +24357,12 @@
         "latest_transition_id": "e1ddbe0c893bc7ab0dfe",
         "occurrences": {
           "e1ddbe0c893bc7ab0dfe": 1
+        }
+      },
+      "8f049d4b42a8d33b4447": {
+        "latest_transition_id": "598aa490bf1a3df691d4",
+        "occurrences": {
+          "598aa490bf1a3df691d4": 1
         }
       },
       "9051a1b6699c4e193904": {
@@ -24748,6 +24788,12 @@
           "b416e885928958e63c71": 1
         }
       },
+      "b1eacb0035e01515ee4a": {
+        "latest_transition_id": "804abac24a93df1b982d",
+        "occurrences": {
+          "804abac24a93df1b982d": 1
+        }
+      },
       "b2d04f9c9c2c18563c8a": {
         "latest_transition_id": "b7c90bacdaf8b2da24c6",
         "occurrences": {
@@ -24780,6 +24826,12 @@
           "eda83e5ecb22a8a40cde": 1
         }
       },
+      "b51d8bc3035bdcf10f85": {
+        "latest_transition_id": "7a5612b9ef3921efa3b0",
+        "occurrences": {
+          "7a5612b9ef3921efa3b0": 1
+        }
+      },
       "b5534be6e103750dcfb6": {
         "latest_transition_id": "5df07366201787689e6d",
         "occurrences": {
@@ -24810,6 +24862,12 @@
           "45f052a10a6d60d2d86d": 1
         }
       },
+      "b7ae2f4fc67ce3a5500e": {
+        "latest_transition_id": "f7192c363cc93daaec41",
+        "occurrences": {
+          "f7192c363cc93daaec41": 1
+        }
+      },
       "b874624bb4a7381e5e5f": {
         "latest_transition_id": "36df15d64d4c2a6726f4",
         "occurrences": {
@@ -24826,6 +24884,12 @@
         "latest_transition_id": "9ae9270c3ebe413177ad",
         "occurrences": {
           "9ae9270c3ebe413177ad": 1
+        }
+      },
+      "bbb67291f739b3406dc4": {
+        "latest_transition_id": "351f751e9679f9c7b3d4",
+        "occurrences": {
+          "351f751e9679f9c7b3d4": 1
         }
       },
       "bcca6a6315f43d09ff22": {
@@ -24875,6 +24939,12 @@
         "latest_transition_id": "37162fe69862cfcbe984",
         "occurrences": {
           "37162fe69862cfcbe984": 1
+        }
+      },
+      "c146d7bf590e912ec939": {
+        "latest_transition_id": "cf3ad3f4f6d121bb7766",
+        "occurrences": {
+          "cf3ad3f4f6d121bb7766": 1
         }
       },
       "c150d5da990a23b2b852": {
@@ -24993,6 +25063,12 @@
           "33c0ca8e5da72e57ab74": 1
         }
       },
+      "ceb05c41679c6cd3baec": {
+        "latest_transition_id": "abcafcb0442e11f4d604",
+        "occurrences": {
+          "abcafcb0442e11f4d604": 1
+        }
+      },
       "cebab5aaae7f17d462ed": {
         "latest_transition_id": "a07f1baff13cf1b146ac",
         "occurrences": {
@@ -25018,8 +25094,9 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "ce56851cf9646f5c6d61",
+        "latest_transition_id": "00afad19aaf0bbd3d2e8",
         "occurrences": {
+          "00afad19aaf0bbd3d2e8": 1,
           "45857e201fb52728e322": 1,
           "a20ff02a298973b75640": 1,
           "c81c7287d14a3f1082ae": 1,
@@ -25161,6 +25238,12 @@
           "33ec6dc40274312d21bd": 1
         }
       },
+      "de27bd3df513a88822cb": {
+        "latest_transition_id": "3dec115f3fdf18a31b86",
+        "occurrences": {
+          "3dec115f3fdf18a31b86": 1
+        }
+      },
       "df881b55123477db852e": {
         "latest_transition_id": "c63e49e271e7d4d3f333",
         "occurrences": {
@@ -25250,6 +25333,12 @@
         "latest_transition_id": "caa8ed1cfd0d5ab2927d",
         "occurrences": {
           "caa8ed1cfd0d5ab2927d": 1
+        }
+      },
+      "ee2850b08d9952f01de7": {
+        "latest_transition_id": "dc5d1be7cdab57b02fc1",
+        "occurrences": {
+          "dc5d1be7cdab57b02fc1": 1
         }
       },
       "ee861bfd6a013a173d06": {
@@ -25381,6 +25470,12 @@
         "latest_transition_id": "ade1be5551d49ef6099f",
         "occurrences": {
           "ade1be5551d49ef6099f": 1
+        }
+      },
+      "fa6843427dbf07040a29": {
+        "latest_transition_id": "a5f29cd3605753e3a443",
+        "occurrences": {
+          "a5f29cd3605753e3a443": 1
         }
       },
       "fb804f5504f9e28edd00": {

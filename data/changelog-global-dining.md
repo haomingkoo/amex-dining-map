@@ -275,3 +275,32 @@ Source: `data/global-restaurants.json`
 
 - **Added (1)**
   - Zouzou Rivieira / Nice
+
+<!-- source-change:f7aa87a173746ad402b284ab0445a9ba3aff1b0b8d0a18f0be1e868ef53123d8 -->
+## 2026-12-02 16:55 UTC — Global Dining
+
+Source: `data/global-restaurants.json`
+
+- **Removed (22)**
+  - 670 grams / Birmingham
+  - Bündok / Edmonton
+  - El Chiringuito De Cala Gracioneta / Ibiza
+  - El Gaucho Am Rochusmarkt / Wien
+  - El Gaucho Im Design Tower / Wien
+  - El Gaucho Im Josefsbad / Baden
+  - El Gaucho Im Landhaus / Graz
+  - Elephant / Vancouver
+  - Fish Market / London
+  - Flamenco / Bangkok
+  - Gordon Ramsay Bar & Grill Park Walk / London
+  - JinBar / Calgary
+  - Margot Restaurant / London
+  - Max Grillhouse / Wien
+  - Mayer's Restaurant / Zell am See
+  - New Street Grill / London
+  - Paul & Vitos / Wien
+  - Pilgrimme / Galiano Island
+  - Restaurant Fat George / Wien
+  - Restaurant Obauer / Werfen
+  - Simpsons / Birmingham
+  - The Raven Room / Whistler
