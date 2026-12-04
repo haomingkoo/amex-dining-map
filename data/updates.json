@@ -1,7 +1,185 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:21:07Z",
+  "updated_at": "2026-12-04T10:43:22Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-04T10:43:22Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3025/3026 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3025/3027 (99.9%), 2 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3025/3026 (100%), 1 unavailable",
+          "after": "3025/3027 (99.9%), 2 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "b0e8e0b67a7b8ca47adc",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "bb2541c5f2b1576a59fb"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-04T10:43:22Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "890/890 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "891/891 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "890/890 (100%), 0 unavailable",
+          "after": "891/891 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "2dec8dfceea0f3dd8f7c",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 2,
+      "id": "326d9504052eeab497ec"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-04T10:43:22Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "770/890 (86.5%), 120 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "770/891 (86.4%), 121 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "770/890 (86.5%), 120 unavailable",
+          "after": "770/891 (86.4%), 121 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "e787b310f7a4ab6b1dd1",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "125980c954e9574dedfb"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-04T10:43:20Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 890,
+          "Mapped count": 890
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 891,
+          "Mapped count": 891
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 890,
+          "after": 891
+        },
+        {
+          "field": "Mapped count",
+          "before": 890,
+          "after": 891
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "f96f91561d8e1e1e4846",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 1,
+      "id": "a907fa4c71e6ef32618b"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "added",
+      "subject": "Gotenyama Ainiku  / Tokyo",
+      "detected_at": "2026-12-04T10:43:20Z",
+      "status": "published",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Gotenyama Ainiku ",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Takanawa",
+          "Address": "4-18-19, Takanawa, Minato-ku, Tokyo",
+          "Cuisine": [
+            "Yakiniku"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245697/",
+      "transition_id": "f1bf464b956b23e75c1f",
+      "stream_id": "154a4caac585e1026e11",
+      "occurrence": 1,
+      "id": "464af7b74d0692b1ae7b"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -22648,201 +22826,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-22T23:55:24Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3011/3018 (99.8%), 7 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3010/3017 (99.8%), 7 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3011/3018 (99.8%), 7 unavailable",
-          "after": "3010/3017 (99.8%), 7 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "5852ab5ce4e4d11561b4",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "b096b704ed011f070d02",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "removed",
-      "subject": "Sincere / Tokyo",
-      "detected_at": "2026-10-22T23:55:22Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Sincere",
-          "Country": "Japan",
-          "Region": "Tokyo",
-          "City": "Tokyo",
-          "District": "Sendagaya",
-          "Address": "B1, 3-7-13, Sendagaya, Shibuya-ku, Tokyo",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/244250/",
-      "transition_id": "8ed070ccd2c33452f78a",
-      "stream_id": "24525695b479b19629eb",
-      "occurrence": 1,
-      "id": "5b32f5a1ca0e104be65b",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-22T23:55:22Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 862,
-          "Mapped count": 862,
-          "Official records SHA-256": "c77ad7c1b68f"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 861,
-          "Mapped count": 861,
-          "Official records SHA-256": "27b06619efbd"
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 862,
-          "after": 861
-        },
-        {
-          "field": "Mapped count",
-          "before": 862,
-          "after": 861
-        },
-        {
-          "field": "Official records SHA-256",
-          "before": "c77ad7c1b68f",
-          "after": "27b06619efbd"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "9bddd9c2df6c7705f33d",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "0048f6fae87de5b63614",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-22T22:38:44Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "27/30 (90%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "27/30 (90%), 3 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "406de8f53c2bcdade09a",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "0f4294b39825f334fedf",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-22T19:23:37Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "27/30 (90%), 3 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "27/30 (90%), 3 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "1f3b2af7187c47ac7e7a",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "77ce467cae5b20d823d7",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23200,7 +23183,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "9232f4fa95e771d20f31",
+        "latest_transition_id": "e787b310f7a4ab6b1dd1",
         "occurrences": {
           "18bdc569ef02dcd73162": 1,
           "1f8ff4070cf35b4b4a5f": 3,
@@ -23220,6 +23203,7 @@
           "cd0f40b7f8bde7820974": 1,
           "d8664b297ba0bb565385": 1,
           "e62dcfa500c6a55a6265": 1,
+          "e787b310f7a4ab6b1dd1": 1,
           "ef6a1e17c736bd2b314f": 1,
           "fb4e3e5726a57f8c4730": 1
         }
@@ -23233,7 +23217,7 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "ecfcad099687ccb6b871",
+        "latest_transition_id": "f96f91561d8e1e1e4846",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 1,
@@ -23272,6 +23256,7 @@
           "ee100fea07f9efd3b9ae": 1,
           "f156e4241a8109de45e9": 1,
           "f1904f3c29ce3ed995ef": 1,
+          "f96f91561d8e1e1e4846": 1,
           "fb674d01e96905e90ffb": 1,
           "fd25b4504314f899459a": 1
         }
@@ -23280,6 +23265,12 @@
         "latest_transition_id": "3389e94a8f55f26dd4db",
         "occurrences": {
           "3389e94a8f55f26dd4db": 1
+        }
+      },
+      "154a4caac585e1026e11": {
+        "latest_transition_id": "f1bf464b956b23e75c1f",
+        "occurrences": {
+          "f1bf464b956b23e75c1f": 1
         }
       },
       "15ac11fdc61d1f88f0f1": {
@@ -23532,13 +23523,13 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "6db88325a094505c473c",
+        "latest_transition_id": "2dec8dfceea0f3dd8f7c",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "2895413af2cfdf788408": 1,
           "292cf440ffcd6068a4bb": 1,
           "2c631570ffcb1ddf6ff0": 1,
-          "2dec8dfceea0f3dd8f7c": 1,
+          "2dec8dfceea0f3dd8f7c": 2,
           "5cf95be028ceef089944": 1,
           "6db88325a094505c473c": 2,
           "77c84cfff3a88511a6cf": 1,
@@ -24129,7 +24120,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "b64808a303a3cfb34519",
+        "latest_transition_id": "b0e8e0b67a7b8ca47adc",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24166,6 +24157,7 @@
           "a574da6037c9a17bef1e": 1,
           "a599d30da04bf2ead671": 1,
           "a7bf359693c9e37306d3": 1,
+          "b0e8e0b67a7b8ca47adc": 1,
           "b2749eb91b5924bd6997": 1,
           "b5dbad0d11172040bbc4": 1,
           "b64808a303a3cfb34519": 1,

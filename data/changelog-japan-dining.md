@@ -672,3 +672,11 @@ Source: `data/japan-restaurants.json`
 
 - **Removed (1)**
   - Kaikatei  / Gifu
+
+<!-- source-change:8bc77a49cefa858dc010c158d966501823b588822a7e25397ec89baa8ac63325 -->
+## 2026-12-04 10:43 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Added (1)**
+  - Gotenyama Ainiku  / Tokyo
