@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:43:30Z",
+  "updated_at": "2026-12-05T00:16:23Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-05T00:16:23Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 17
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 261
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 17,
+          "after": 261
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "0f1a4fa4ed4d64e19588",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "c6dc3c7f968d6fbcddae"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22801,41 +22834,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-10-22T23:55:24Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "775/862 (89.9%), 87 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "774/861 (89.9%), 87 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "775/862 (89.9%), 87 unavailable",
-          "after": "774/861 (89.9%), 87 unavailable"
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "fb4e3e5726a57f8c4730",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 1,
-      "id": "c343d18990926f88bdd4",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24130,10 +24128,11 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "b0e8e0b67a7b8ca47adc",
+        "latest_transition_id": "0f1a4fa4ed4d64e19588",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
+          "0f1a4fa4ed4d64e19588": 1,
           "100e3ae7acd0b039fde0": 1,
           "141fb2ff2e46935a0c7e": 1,
           "178d9adfea61af742442": 1,
