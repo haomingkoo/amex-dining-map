@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:16:26Z",
+  "updated_at": "2026-12-06T10:19:51Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-06T10:19:51Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 261,
+          "Coverage": "3025/3027 (99.9%), 2 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 8,
+          "Coverage": "3026/3027 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 261,
+          "after": 8
+        },
+        {
+          "field": "Coverage",
+          "before": "3025/3027 (99.9%), 2 unavailable",
+          "after": "3026/3027 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "fa2a46e6b05082567400",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "eac10da466d0a8e90a8c"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22801,41 +22841,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Japan Dining",
-      "detected_at": "2026-10-22T23:55:24Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "862/862 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "861/861 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "862/862 (100%), 0 unavailable",
-          "after": "861/861 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "da668e638e0d5b19646c",
-      "stream_id": "2815ef390a27dbc3e9e6",
-      "occurrence": 1,
-      "id": "cdf907b9ed6650a955b8",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24130,7 +24135,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "0f1a4fa4ed4d64e19588",
+        "latest_transition_id": "fa2a46e6b05082567400",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24182,7 +24187,8 @@
           "d9636d4adea01248432e": 1,
           "e1dcf9fdd357385c42c3": 1,
           "e4b6b11bbf7217472288": 1,
-          "ef810d84b04b3f19668c": 1
+          "ef810d84b04b3f19668c": 1,
+          "fa2a46e6b05082567400": 1
         }
       },
       "773c5ce1c33409b7956e": {
