@@ -1,7 +1,88 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:19:55Z",
+  "updated_at": "2026-12-10T09:59:01Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2026-12-10T09:59:01Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Hotel T&C PDF hash": "482978891e77"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Hotel T&C PDF hash": "06ca327533ec"
+        }
+      },
+      "changes": [
+        {
+          "field": "Hotel T&C PDF hash",
+          "before": "482978891e77",
+          "after": "06ca327533ec"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "6f63ae9f62a99165ee34",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "4fe4dbaf70c1ae26fd3c"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "details_updated",
+      "subject": "MOGA / Singapore",
+      "detected_at": "2026-12-10T09:59:01Z",
+      "status": "review_required",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "MOGA",
+          "Hotel": "Pullman Singapore Hill Street",
+          "Type": "hotel",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "1 Hill Street, Singapore 179949",
+          "Cuisine": "Japanese",
+          "Opening hours": "Mon - Thu:; 6PM - 12AM; Fri & Sat:; 6.PM - 1AM; Closed on Sundays"
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "MOGA",
+          "Hotel": "Pullman Singapore Hill Street",
+          "Type": "hotel",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "1 Hill Street, Singapore 179949",
+          "Cuisine": "Japanese",
+          "Notes": "Love Dining privileges are applicable to the Love Dining à la carte menu only, with at least one à la carte food item ordered for each diner. Please click here to view the menu.",
+          "Opening hours": "Mon - Thu:; 6PM - 12AM; Fri & Sat:; 6.PM - 1AM; Closed on Sundays"
+        }
+      },
+      "changes": [
+        {
+          "field": "Notes",
+          "before": null,
+          "after": "Love Dining privileges are applicable to the Love Dining à la carte menu only, with at least one à la carte food item ordered for each diner. Please click here to view the menu."
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
+      "transition_id": "ff9c0490ab0350994f33",
+      "stream_id": "ad674db91ff60fda3e2c",
+      "occurrence": 1,
+      "id": "035ad047c98b8c382e82"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -351,7 +432,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-12-02T17:02:23Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -389,7 +470,9 @@
       "transition_id": "2c3e1d4065b1540f3cf7",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "f60a81d6c5c6d1915391"
+      "id": "f60a81d6c5c6d1915391",
+      "reviewed_at": "2026-12-10T09:59:01Z",
+      "review_note": "Superseded by 4fe4dbaf70c1ae26fd3c before review."
     },
     {
       "program": "Love Dining",
@@ -5808,7 +5891,7 @@
       "kind": "removed",
       "subject": "MOGA / Singapore",
       "detected_at": "2026-11-07T01:21:02Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "listed",
         "fields": {
@@ -5837,7 +5920,9 @@
       "transition_id": "019aa79bc829df852f98",
       "stream_id": "ad674db91ff60fda3e2c",
       "occurrence": 1,
-      "id": "fe25b349fb85d4a287ce"
+      "id": "fe25b349fb85d4a287ce",
+      "reviewed_at": "2026-12-10T09:59:01Z",
+      "review_note": "Superseded by 035ad047c98b8c382e82 before review."
     },
     {
       "program": "Love Dining",
@@ -22773,76 +22858,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two menus",
-      "detected_at": "2026-10-23T00:23:04Z",
-      "status": "published",
-      "before": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "19/32 (59.4%), 13 unavailable"
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "18/32 (56.2%), 14 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "19/32 (59.4%), 13 unavailable",
-          "after": "18/32 (56.2%), 14 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "9b1f7da1123fbd777ee5",
-      "stream_id": "1d6c201fff0933553df2",
-      "occurrence": 2,
-      "id": "9269c509ecc06d06e1b6",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-23T00:23:04Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "bfe0fbb420460ca3178b",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 9,
-      "id": "42a2ff34eb736f43bac4",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24456,12 +24471,13 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "2c3e1d4065b1540f3cf7",
+        "latest_transition_id": "6f63ae9f62a99165ee34",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
           "2c3e1d4065b1540f3cf7": 1,
           "3ff929d2fb97e0ab544e": 1,
           "529bca112c6849717caa": 1,
+          "6f63ae9f62a99165ee34": 1,
           "74362917c57b669949a9": 1,
           "9f7b98008859486cd882": 1,
           "a6174dfe21f75adf647b": 1,
@@ -24801,9 +24817,10 @@
         }
       },
       "ad674db91ff60fda3e2c": {
-        "latest_transition_id": "019aa79bc829df852f98",
+        "latest_transition_id": "ff9c0490ab0350994f33",
         "occurrences": {
-          "019aa79bc829df852f98": 1
+          "019aa79bc829df852f98": 1,
+          "ff9c0490ab0350994f33": 1
         }
       },
       "ad7c23ac9b7c7f07f23c": {
