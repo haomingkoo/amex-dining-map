@@ -680,3 +680,11 @@ Source: `data/japan-restaurants.json`
 
 - **Added (1)**
   - Gotenyama Ainiku  / Tokyo
+
+<!-- source-change:42deeb84e140e6340ff88285242b8c73bd217be7895f415ba276969e5b08da5e -->
+## 2026-12-11 10:50 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (1)**
+  - Fukushima / Tokyo
