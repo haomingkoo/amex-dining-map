@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:18:32Z",
+  "updated_at": "2026-12-13T16:01:01Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-13T16:01:01Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 254
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 27
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 254,
+          "after": 27
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "5022bc81ae931a64b8e1",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "d80ed95da01d712b318a"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22787,55 +22820,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_stale",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-23T15:11:59Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "after": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 30
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Freshness",
-          "before": "current",
-          "after": "stale"
-        },
-        {
-          "field": "Stale records",
-          "before": 0,
-          "after": 30
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "454aaa1448de69137bdf",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "4283bc4cb31a8a433082",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24132,7 +24116,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "f7cff94e69dbc8c4738e",
+        "latest_transition_id": "5022bc81ae931a64b8e1",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24149,6 +24133,7 @@
           "489ed270e264dd4bb1f9": 1,
           "4c887f899d62011487aa": 1,
           "4f89a6331d6e048e3c49": 1,
+          "5022bc81ae931a64b8e1": 1,
           "5852ab5ce4e4d11561b4": 1,
           "5b1256866a47d8460340": 1,
           "5b971d419ee7bb62b9a0": 1,
