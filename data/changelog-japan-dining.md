@@ -688,3 +688,13 @@ Source: `data/japan-restaurants.json`
 
 - **Removed (1)**
   - Fukushima / Tokyo
+
+<!-- source-change:ccf5e15c5b301cb4268ec9ef820e2be9830b5f8a55745bd47063b50791a2656a -->
+## 2026-12-14 09:23 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Added (1)**
+  - Bifuteki Kawamura Himeji / Himeji
+- **Removed (1)**
+  -  l’élan / Tokyo

@@ -1,7 +1,118 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:01:06Z",
+  "updated_at": "2026-12-14T09:23:07Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-14T09:23:07Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3025/3026 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3024/3026 (99.9%), 2 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3025/3026 (100%), 1 unavailable",
+          "after": "3024/3026 (99.9%), 2 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "8f5af4687ea9fb6538fd",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "9492a16859c163423ff5"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": " l’élan / Tokyo",
+      "detected_at": "2026-12-14T09:23:05Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": " l’élan",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Jingumae",
+          "Address": "5-10-1, Jingumae, Shibuya-ku, Tokyo",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244784/",
+      "transition_id": "3f514a9ea6cff33e63a9",
+      "stream_id": "fca0467f99862e90e8ea",
+      "occurrence": 1,
+      "id": "d28ca2881842d7904c67"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "added",
+      "subject": "Bifuteki Kawamura Himeji / Himeji",
+      "detected_at": "2026-12-14T09:23:05Z",
+      "status": "published",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Bifuteki Kawamura Himeji",
+          "Country": "Japan",
+          "Region": "Kyoto/Osaka/Nara",
+          "City": "Himeji",
+          "District": "Sikamakumiyake",
+          "Address": "1-8, Sikamakumiyake, Himeji-shi, Hyogo",
+          "Cuisine": [
+            "Steak, Teppanyaki"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245700/",
+      "transition_id": "525e207e1bdfe74b6a50",
+      "stream_id": "3472e06c58d5c748d1c4",
+      "occurrence": 1,
+      "id": "24d361a971f968115719"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22682,146 +22793,6 @@
       "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-23T19:20:48Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "04d5cfacf701422a287e",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 10,
-      "id": "cdf6d7f4b98152d7e56b",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_review_cleared",
-      "subject": "Table for Two menus",
-      "detected_at": "2026-10-23T19:20:48Z",
-      "status": "published",
-      "before": {
-        "state": "review_required",
-        "fields": {
-          "Source state": "review_required",
-          "Review": "required",
-          "Review items": 9
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Review": "clear",
-          "Review items": 8
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "review_required",
-          "after": "current"
-        },
-        {
-          "field": "Review",
-          "before": "required",
-          "after": "clear"
-        },
-        {
-          "field": "Review items",
-          "before": 9,
-          "after": 8
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "b7194678b771b7d798a7",
-      "stream_id": "1d6c201fff0933553df2",
-      "occurrence": 4,
-      "id": "37ca395fe6fa2bb260eb",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_recovered",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-10-23T15:45:47Z",
-      "status": "published",
-      "before": {
-        "state": "stale",
-        "fields": {
-          "Source state": "stale",
-          "Freshness": "stale",
-          "Stale records": 30,
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0,
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "stale",
-          "after": "current"
-        },
-        {
-          "field": "Stale records",
-          "before": 30,
-          "after": 0
-        },
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public",
-      "transition_id": "cf46f722226a6c11fef6",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "3e2fb52121a8f94ed1ef",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23629,6 +23600,12 @@
           "e83b0dddb28e9db81362": 1
         }
       },
+      "3472e06c58d5c748d1c4": {
+        "latest_transition_id": "525e207e1bdfe74b6a50",
+        "occurrences": {
+          "525e207e1bdfe74b6a50": 1
+        }
+      },
       "37af8ed667906428c087": {
         "latest_transition_id": "ec91a42202db0e383dda",
         "occurrences": {
@@ -24118,7 +24095,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "5022bc81ae931a64b8e1",
+        "latest_transition_id": "8f5af4687ea9fb6538fd",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24151,6 +24128,7 @@
           "80187da5ae500853d341": 1,
           "8229b7465f6fdfb12628": 1,
           "8b5fcc11fdbb842d2a18": 1,
+          "8f5af4687ea9fb6538fd": 1,
           "956481a26f1aba906cb6": 1,
           "973b166da288b05c66af": 1,
           "99a1e373ede7189a821f": 1,
@@ -25595,6 +25573,12 @@
           "e827298af39c1f34d848": 2,
           "eae8da581c4bb3e673e9": 1,
           "f3245b0c7c420f0c4a72": 1
+        }
+      },
+      "fca0467f99862e90e8ea": {
+        "latest_transition_id": "3f514a9ea6cff33e63a9",
+        "occurrences": {
+          "3f514a9ea6cff33e63a9": 1
         }
       },
       "fca9d635acc25e969f82": {
