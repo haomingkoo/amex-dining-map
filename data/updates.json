@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T23:24:41Z",
+  "updated_at": "2026-12-14T23:54:53Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two availability",
+      "detected_at": "2026-12-14T23:54:53Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "0/30 (0%), 30 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "30/30 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "0/30 (0%), 30 unavailable",
+          "after": "30/30 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "108db36cd8ae3dd2e725",
+      "stream_id": "fc99e227ed6c0a00a6cd",
+      "occurrence": 1,
+      "id": "5545536e228af87ff88b"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -22763,41 +22796,6 @@
       "owner_delivery_recorded_at": "2026-10-27T00:16:55Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-27T00:16:47Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3010/3017 (99.8%), 7 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3010/3019 (99.7%), 9 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3010/3017 (99.8%), 7 unavailable",
-          "after": "3010/3019 (99.7%), 9 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "45fbeae50e4fbb48dc4e",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "0439cd1f62e64393d850",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:16:55Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -25548,12 +25546,13 @@
         }
       },
       "fc99e227ed6c0a00a6cd": {
-        "latest_transition_id": "edbc24c9e4f8c4780217",
+        "latest_transition_id": "108db36cd8ae3dd2e725",
         "occurrences": {
           "04d5cfacf701422a287e": 10,
           "093e9a40b7d75a526207": 5,
           "0b6df8958ccf7a11fd87": 3,
           "0d6284efb01d04cd73cb": 1,
+          "108db36cd8ae3dd2e725": 1,
           "1c1fff4679ee3bdf92aa": 7,
           "1f3b2af7187c47ac7e7a": 1,
           "252e3c33201e3823a27b": 29,
