@@ -184,3 +184,11 @@ Source: `data/love-dining.json`
 
 - **Removed (1)**
   - Oud Restaurant / Singapore
+
+<!-- source-change:0dbab914a6e9764bbe1dc252eb0fb170eb6317e939c1fa7488d03313b971e370 -->
+## 2026-12-14 09:42 UTC — Love Dining
+
+Source: `data/love-dining.json`
+
+- **Added (1)**
+  - Jeju Haenyeo / Singapore

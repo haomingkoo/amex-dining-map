@@ -1,7 +1,159 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:36:29Z",
+  "updated_at": "2026-12-14T09:42:55Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2026-12-14T09:42:55Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 77,
+          "Restaurant count": 29,
+          "Restaurant T&C PDF hash": "b88212b1397a"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 78,
+          "Restaurant count": 30,
+          "Restaurant T&C PDF hash": "3227e2251d46"
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 77,
+          "after": 78
+        },
+        {
+          "field": "Restaurant count",
+          "before": 29,
+          "after": 30
+        },
+        {
+          "field": "Restaurant T&C PDF hash",
+          "before": "b88212b1397a",
+          "after": "3227e2251d46"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "6c45146661a55e6f2250",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "f5f3c0fc93d30402e9c7"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_health_changed",
+      "subject": "Love Dining",
+      "detected_at": "2026-12-14T09:42:55Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "77/77 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "78/78 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "77/77 (100%), 0 unavailable",
+          "after": "78/78 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "cd435cadd203ae0de026",
+      "stream_id": "325506f85300a0ec65a3",
+      "occurrence": 1,
+      "id": "b838481d6f739b664429"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-14T09:42:55Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3024/3026 (99.9%), 2 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3024/3027 (99.9%), 3 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3024/3026 (99.9%), 2 unavailable",
+          "after": "3024/3027 (99.9%), 3 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "c0de52f1e64a88f5e668",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "7681eeec274c5c1f7334"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "added",
+      "subject": "Jeju Haenyeo / Singapore",
+      "detected_at": "2026-12-14T09:42:55Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Jeju Haenyeo",
+          "Type": "restaurant",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "The Arts House Annex Building, #01-04, 1 Old Parliament Lane, Singapore 179429",
+          "Cuisine": "Korean",
+          "Cuisine category": "Asian",
+          "Notes": "Advanced reservations are required. Please make your reservation at least 3 days in advance here and indicate “AmexLD” under the special request field.",
+          "Opening hours": "Lunch (Non-Performance):; Wed - Fri: 12PM - 2.30PM; Dinner Seating Times (2-hour; Performance Dining):; Wed - Fri: 5PM / 7.45PM; Sat & Sun: 12.30PM / 5PM / 7.45PM; Closed on Mon - Tue"
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "5fbceb4b3f80e8e4e2cd",
+      "stream_id": "54fbff1ce69c3b824d59",
+      "occurrence": 1,
+      "id": "142c72c006916f037fb4"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -419,7 +571,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-12-10T09:59:01Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -443,7 +595,9 @@
       "transition_id": "6f63ae9f62a99165ee34",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "4fe4dbaf70c1ae26fd3c"
+      "id": "4fe4dbaf70c1ae26fd3c",
+      "reviewed_at": "2026-12-14T09:42:55Z",
+      "review_note": "Superseded by f5f3c0fc93d30402e9c7 before review."
     },
     {
       "program": "Love Dining",
@@ -22659,146 +22813,6 @@
       "owner_delivery_recorded_at": "2026-10-25T07:29:01Z"
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-24T22:56:30Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "af5991f8f288"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "5eb20f8d65a6"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "af5991f8f288",
-          "after": "5eb20f8d65a6"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "94b84e3c06290be15bb7",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "06790343b2c02d74f3fe",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two menus",
-      "detected_at": "2026-10-24T00:13:59Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "18/32 (56.2%), 14 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "19/32 (59.4%), 13 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "18/32 (56.2%), 14 unavailable",
-          "after": "19/32 (59.4%), 13 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "6549f47be934c2a0f1a0",
-      "stream_id": "1d6c201fff0933553df2",
-      "occurrence": 1,
-      "id": "91e9e1e8314e83093fe8",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-24T00:04:19Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 16
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 17
-        }
-      },
-      "changes": [
-        {
-          "field": "Stale records",
-          "before": 16,
-          "after": 17
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "956481a26f1aba906cb6",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "d63f8e8d59bb0da64df9",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_updated",
-      "subject": "Love Dining source",
-      "detected_at": "2026-10-24T00:04:19Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Hotel T&C PDF hash": "01630fb15152"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Hotel T&C PDF hash": "0d32857cf380"
-        }
-      },
-      "changes": [
-        {
-          "field": "Hotel T&C PDF hash",
-          "before": "01630fb15152",
-          "after": "0d32857cf380"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "fb3ff7e67d787864ffe9",
-      "stream_id": "915d672147e8dd8f713f",
-      "occurrence": 1,
-      "id": "0db8356b34f7f32626b9",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Superseded by the reviewed record events."
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23594,7 +23608,7 @@
         }
       },
       "325506f85300a0ec65a3": {
-        "latest_transition_id": "ab244c46ef6314b3e93a",
+        "latest_transition_id": "cd435cadd203ae0de026",
         "occurrences": {
           "16c453cb7d699ae3f099": 1,
           "1c8df4fd52645201aa50": 1,
@@ -23604,6 +23618,7 @@
           "940ba3137596e5f93416": 1,
           "ab244c46ef6314b3e93a": 1,
           "ba499295bcfcc8416cad": 1,
+          "cd435cadd203ae0de026": 1,
           "e83b0dddb28e9db81362": 1
         }
       },
@@ -23855,6 +23870,12 @@
           "d701fb03c7a5c6f84835": 1
         }
       },
+      "54fbff1ce69c3b824d59": {
+        "latest_transition_id": "5fbceb4b3f80e8e4e2cd",
+        "occurrences": {
+          "5fbceb4b3f80e8e4e2cd": 1
+        }
+      },
       "5581c499f7ef53282cfc": {
         "latest_transition_id": "decbf3e49958513ba3e6",
         "occurrences": {
@@ -24102,7 +24123,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "8f5af4687ea9fb6538fd",
+        "latest_transition_id": "c0de52f1e64a88f5e668",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24149,6 +24170,7 @@
           "bbce1c70e57b7284b369": 1,
           "be5dcdd584a9e4484c8e": 1,
           "c014707b0b686ef76154": 1,
+          "c0de52f1e64a88f5e668": 1,
           "c1b5149f1109a0125456": 1,
           "c50d4e21c673f0eda07e": 1,
           "cf7528ce578d3065a967": 1,
@@ -24424,12 +24446,13 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "6f63ae9f62a99165ee34",
+        "latest_transition_id": "6c45146661a55e6f2250",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
           "2c3e1d4065b1540f3cf7": 1,
           "3ff929d2fb97e0ab544e": 1,
           "529bca112c6849717caa": 1,
+          "6c45146661a55e6f2250": 1,
           "6f63ae9f62a99165ee34": 1,
           "74362917c57b669949a9": 1,
           "9f7b98008859486cd882": 1,
