@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:23:14Z",
+  "updated_at": "2026-12-14T09:36:25Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_updated",
+      "subject": "Global Dining source",
+      "detected_at": "2026-12-14T09:36:25Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1917
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1916
+        }
+      },
+      "changes": [
+        {
+          "field": "Mapped count",
+          "before": 1917,
+          "after": 1916
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "869772164701760edb70",
+      "stream_id": "128d0d698ba4426680b0",
+      "occurrence": 1,
+      "id": "deae0f985a227eba9e79"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -22764,41 +22797,6 @@
       "review_note": "Superseded by the reviewed record events."
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-23T23:49:56Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "27b06619efbd"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "af5991f8f288"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "27b06619efbd",
-          "after": "af5991f8f288"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "a2397da1bb4467625e7e",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "dbab92a2d0a93d543909",
-      "owner_delivery_state": "before_activation",
-      "owner_delivery_recorded_at": "2026-10-24T23:30:59Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23137,7 +23135,7 @@
         }
       },
       "128d0d698ba4426680b0": {
-        "latest_transition_id": "7189f9415229e0e3a201",
+        "latest_transition_id": "869772164701760edb70",
         "occurrences": {
           "169e0a4cd65f0463852d": 1,
           "2c530516e501263f7cdd": 1,
@@ -23148,6 +23146,7 @@
           "7370a2ac0e8be89a3d34": 1,
           "7af55ab2962523f455ba": 1,
           "7fdc71a5a4f3bb71f791": 1,
+          "869772164701760edb70": 1,
           "a659df9da81648299e30": 1,
           "ba7c3f1e926be10cd52c": 1,
           "bd27f3f0c5b774d75975": 1,
