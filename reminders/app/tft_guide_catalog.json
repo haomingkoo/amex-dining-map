@@ -12,8 +12,8 @@
   "release_source": {
     "source": "data/table-for-two-release-history.json",
     "project": "AMEXPlatSG",
-    "updated_at": "2026-12-13T16:15:55+00:00",
-    "observation_count": 7000
+    "updated_at": "2026-12-14T04:33:18+00:00",
+    "observation_count": 7125
   },
   "eligibility_source": {
     "terms_url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/TableforTwo-Plat-TnCs.pdf",
@@ -6457,15 +6457,37 @@
       },
       "release_patterns": [
         {
+          "meal": "Afternoon Tea",
+          "observation_count": 45,
+          "median_lead_days": 31.0,
+          "lead_days_min": 1,
+          "lead_days_max": 61,
+          "typical_first_seen_sgt": "12:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2026-12-14T04:33:18Z"
+        },
+        {
           "meal": "Dinner",
-          "observation_count": 31,
-          "median_lead_days": 47.0,
+          "observation_count": 66,
+          "median_lead_days": 41.5,
           "lead_days_min": 8,
           "lead_days_max": 90,
           "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.48,
+          "typical_time_observation_share": 0.53,
           "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
+          "latest_observation_at": "2026-12-14T04:33:18Z"
+        },
+        {
+          "meal": "Lunch",
+          "observation_count": 45,
+          "median_lead_days": 31.0,
+          "lead_days_min": 1,
+          "lead_days_max": 61,
+          "typical_first_seen_sgt": "12:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2026-12-14T04:33:18Z"
         }
       ],
       "explorer_route": "#/table-for-two?venue=tft-polo-bar-steakhouse",
@@ -6487,8 +6509,42 @@
         "terms_current": true,
         "observed_meals": [
           {
+            "meal": "Lunch",
+            "dates_seen": 45,
+            "days": [
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat"
+            ],
+            "days_label": "Tue–Sat",
+            "rare_days": [],
+            "never_days": [
+              "Mon",
+              "Sun"
+            ]
+          },
+          {
+            "meal": "Afternoon Tea",
+            "dates_seen": 45,
+            "days": [
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat"
+            ],
+            "days_label": "Tue–Sat",
+            "rare_days": [],
+            "never_days": [
+              "Mon",
+              "Sun"
+            ]
+          },
+          {
             "meal": "Dinner",
-            "dates_seen": 88,
+            "dates_seen": 123,
             "days": [
               "Tue",
               "Wed",
@@ -6605,8 +6661,8 @@
         ]
       },
       "release": {
-        "new_dates": 31,
-        "precise_sightings": 23,
+        "new_dates": 156,
+        "precise_sightings": 148,
         "hour_counts": [
           5,
           0,
@@ -6620,7 +6676,7 @@
           0,
           0,
           0,
-          0,
+          125,
           0,
           15,
           0,
@@ -6647,7 +6703,7 @@
           0,
           0,
           15,
-          0,
+          125,
           0,
           0,
           0,
@@ -6668,29 +6724,64 @@
         ],
         "meals": [
           {
-            "meal": "Dinner",
-            "new_dates": 31,
+            "meal": "Lunch",
+            "new_dates": 45,
             "rolling_lead_days": null,
-            "lead_share": 0.48,
-            "precise_sightings": 23,
+            "lead_share": 0.02,
+            "precise_sightings": 45,
             "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.65,
-              "label": "between 1 pm and 3 pm"
+              "start_hour": 11,
+              "end_hour": 13,
+              "share": 1.0,
+              "label": "between 11 am and 1 pm"
             },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 30
+            "last_new_date_at": "2026-12-14T04:33:18Z",
+            "quiet_days": -1
+          },
+          {
+            "meal": "Afternoon Tea",
+            "new_dates": 45,
+            "rolling_lead_days": null,
+            "lead_share": 0.02,
+            "precise_sightings": 45,
+            "time_of_day": {
+              "start_hour": 11,
+              "end_hour": 13,
+              "share": 1.0,
+              "label": "between 11 am and 1 pm"
+            },
+            "last_new_date_at": "2026-12-14T04:33:18Z",
+            "quiet_days": -1
+          },
+          {
+            "meal": "Dinner",
+            "new_dates": 66,
+            "rolling_lead_days": null,
+            "lead_share": 0.23,
+            "precise_sightings": 58,
+            "time_of_day": {
+              "start_hour": 11,
+              "end_hour": 13,
+              "share": 0.6,
+              "label": "between 11 am and 1 pm"
+            },
+            "last_new_date_at": "2026-12-14T04:33:18Z",
+            "quiet_days": -1
           }
         ],
         "batches": [
           {
             "at": "2026-11-13T06:35:11Z",
             "dates": 15
+          },
+          {
+            "at": "2026-12-14T04:33:18Z",
+            "dates": 125
           }
         ],
         "lines": [
-          "15 new dates appeared at once on 13 Nov."
+          "15 new dates appeared at once on 13 Nov.",
+          "125 new dates appeared at once on 14 Dec."
         ],
         "best_time": null,
         "furthest_open_dates": {}
