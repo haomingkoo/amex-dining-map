@@ -1,7 +1,87 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T15:20:07Z",
+  "updated_at": "2026-12-15T15:45:48Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "details_updated",
+      "subject": "The Cliff / Singapore",
+      "detected_at": "2026-12-15T15:45:48Z",
+      "status": "review_required",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "The Cliff",
+          "Type": "restaurant",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "Sofitel Singapore Sentosa, 2 Bukit Manis Road, Sentosa, Singapore 099891",
+          "Cuisine": "Southern Italian",
+          "Cuisine category": "Western",
+          "Notes": "Please note that The Cliff will be temporarily closed for renovation works from 24 September 2026 to 6 December 2026. During this time, Love Dining privileges will not be eligible at The Cliff."
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "The Cliff",
+          "Type": "restaurant",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "Sofitel Singapore Sentosa, 2 Bukit Manis Road, Sentosa, Singapore 099891",
+          "Cuisine": "Southern Italian",
+          "Cuisine category": "Western",
+          "Notes": "Please note that The Cliff will be temporarily closed for renovation works from 24 September 2026 until further notice. During this time, Love Dining privileges will not be eligible at The Cliff."
+        }
+      },
+      "changes": [
+        {
+          "field": "Notes",
+          "before": "Please note that The Cliff will be temporarily closed for renovation works from 24 September 2026 to 6 December 2026. During this time, Love Dining privileges will not be eligible at The Cliff.",
+          "after": "Please note that The Cliff will be temporarily closed for renovation works from 24 September 2026 until further notice. During this time, Love Dining privileges will not be eligible at The Cliff."
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "2c32ccc0d1fc00df8166",
+      "stream_id": "93a3191d48f7ba104d24",
+      "occurrence": 1,
+      "id": "b1e521fadf049beeed96"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2026-12-15T15:45:48Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Restaurant T&C PDF hash": "3227e2251d46"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Restaurant T&C PDF hash": "7da6c553974d"
+        }
+      },
+      "changes": [
+        {
+          "field": "Restaurant T&C PDF hash",
+          "before": "3227e2251d46",
+          "after": "7da6c553974d"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "2cdee60186655c54ee4e",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "600c06caba0e17fd8b95"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -425,7 +505,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-12-14T09:42:55Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -463,7 +543,9 @@
       "transition_id": "6c45146661a55e6f2250",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "f5f3c0fc93d30402e9c7"
+      "id": "f5f3c0fc93d30402e9c7",
+      "reviewed_at": "2026-12-15T15:45:48Z",
+      "review_note": "Superseded by 600c06caba0e17fd8b95 before review."
     },
     {
       "program": "Love Dining",
@@ -22724,86 +22806,6 @@
       "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
     },
     {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Saké Restaurant & Bar Hammer Hall / Victoria",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Saké Restaurant & Bar Hammer Hall",
-          "Country": "Australia",
-          "Region": "Victoria",
-          "City": "Victoria",
-          "Address": "Hamer Hall Precinct, Southbank Promenade, Southbank, Victoria, 3006, Australia",
-          "Cuisine": [
-            "Japanese"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "3b56da6933d2533cb6d7",
-      "stream_id": "68b2259e0e3ddd5f3ca7",
-      "occurrence": 1,
-      "id": "8a9ffe1a499c9e19ab9e",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Via Monte Napoleone / Frankfurt am Main",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Via Monte Napoleone",
-          "Country": "Germany",
-          "Region": "Frankfurt am Main",
-          "City": "Frankfurt am Main",
-          "Address": "Bockenheimer Landstraße 55, Frankfurt am Main, 60325, Germany",
-          "Cuisine": [
-            "Italian"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "d701fb03c7a5c6f84835",
-      "stream_id": "547eceb444ea18e30b34",
-      "occurrence": 1,
-      "id": "7f3e36bdaf333d8dd239",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24448,10 +24450,11 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "6c45146661a55e6f2250",
+        "latest_transition_id": "2cdee60186655c54ee4e",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
           "2c3e1d4065b1540f3cf7": 1,
+          "2cdee60186655c54ee4e": 1,
           "3ff929d2fb97e0ab544e": 1,
           "529bca112c6849717caa": 1,
           "6c45146661a55e6f2250": 1,
@@ -24481,6 +24484,12 @@
         "latest_transition_id": "5469c571e94fcbefbb56",
         "occurrences": {
           "5469c571e94fcbefbb56": 1
+        }
+      },
+      "93a3191d48f7ba104d24": {
+        "latest_transition_id": "2c32ccc0d1fc00df8166",
+        "occurrences": {
+          "2c32ccc0d1fc00df8166": 1
         }
       },
       "93a698427bdd4b026c58": {
