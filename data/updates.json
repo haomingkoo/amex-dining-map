@@ -1,7 +1,231 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T23:54:56Z",
+  "updated_at": "2026-12-15T15:20:02Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-15T15:20:02Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "769/890 (86.4%), 121 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "767/888 (86.4%), 121 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "769/890 (86.4%), 121 unavailable",
+          "after": "767/888 (86.4%), 121 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "af3e7430805ea6d87691",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "a952f98f38f2662ce441"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-15T15:20:02Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3024/3027 (99.9%), 3 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3022/3025 (99.9%), 3 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3024/3027 (99.9%), 3 unavailable",
+          "after": "3022/3025 (99.9%), 3 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "3e3ac64122819efefc68",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "8a414664bf54b2058087"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-15T15:20:02Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "890/890 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "888/888 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "890/890 (100%), 0 unavailable",
+          "after": "888/888 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "cdfbe28dacbf07f6a9fe",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 2,
+      "id": "2d6f8b71d3ff46968798"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Aji Arai / Nakatsu",
+      "detected_at": "2026-12-15T15:20:00Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Aji Arai",
+          "Country": "Japan",
+          "Region": "Kyushu/Okinawa",
+          "City": "Nakatsu",
+          "District": "Kamihakatamachi",
+          "Address": "2001, Kamihakatamachi, Nakatsu-shi, Oita",
+          "Cuisine": [
+            "Japanese, Kaiseki, Washoku"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244748/",
+      "transition_id": "7929dd7f0a073aaf9e0e",
+      "stream_id": "4c14c62cb4878ba6249b",
+      "occurrence": 1,
+      "id": "fe5dc8aaf178f7a72f10"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Yakiniku Setsugekka Ginza / Tokyo",
+      "detected_at": "2026-12-15T15:20:00Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Yakiniku Setsugekka Ginza",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Ginza",
+          "Address": "9F, GICROS GINZA GEMS, 6-4-3, Ginza, Chuo-ku, Tokyo",
+          "Cuisine": [
+            "Yakiniku"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245024/",
+      "transition_id": "baffa0ecce3565155cf5",
+      "stream_id": "69ea7edc12104cae25d1",
+      "occurrence": 1,
+      "id": "beabcf3d8efb69b30c9a"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-15T15:20:00Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 890,
+          "Mapped count": 890,
+          "City count": 98
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 888,
+          "Mapped count": 888,
+          "City count": 97
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 890,
+          "after": 888
+        },
+        {
+          "field": "Mapped count",
+          "before": 890,
+          "after": 888
+        },
+        {
+          "field": "City count",
+          "before": 98,
+          "after": 97
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "300f9d47a4bd7e39a658",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 1,
+      "id": "3db23fd5cf6af24ddd38"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -22568,236 +22792,6 @@
       "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
     },
     {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Pompette / Toronto",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Pompette",
-          "Country": "Canada",
-          "Region": "Toronto",
-          "City": "Toronto",
-          "Address": "597 College St, Toronto, M6G 1B5, Canada",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "71fb13bc86c5aaf7fecd",
-      "stream_id": "7a8f69b94b08ffadcd17",
-      "occurrence": 1,
-      "id": "59e32121b32a3b8a2612",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Gucci Osteria Da Massimo Bottura / Firenze",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Gucci Osteria Da Massimo Bottura",
-          "Country": "Italy",
-          "Region": "Firenze",
-          "City": "Firenze",
-          "Address": "Piazza Della Signoria 10, Firenze, 50122, Italy",
-          "Cuisine": [
-            "Italian"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "5fdba3aeb4f0f05779a5",
-      "stream_id": "077d8f1fe23b4b7c03d0",
-      "occurrence": 1,
-      "id": "591c613867e0ce094d17",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "The Sky Boss / Tsim Sha Tsui",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "The Sky Boss",
-          "Country": "Hong Kong",
-          "Region": "Tsim Sha Tsui",
-          "City": "Tsim Sha Tsui",
-          "Address": "Shop B2, 101/F, International Commerce Centre, 1 Austin Road West, Tsim Sha Tsui, Hong Kong",
-          "Cuisine": [
-            "Chinese"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "d0e7bc1a1df55cad6744",
-      "stream_id": "06b2ce273acb807c935c",
-      "occurrence": 1,
-      "id": "55b03930e8e5082ddf93",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Brasserie Stadthaus / Düsseldorf",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Brasserie Stadthaus",
-          "Country": "Germany",
-          "Region": "Düsseldorf",
-          "City": "Düsseldorf",
-          "Address": "Mühlenstr. 31, Düsseldorf, 40213, Germany",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "d91edf58f9a4e00f7ff6",
-      "stream_id": "83106dea7697dbc77411",
-      "occurrence": 1,
-      "id": "3b0156c00df65494b264",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Japan Dining",
-      "detected_at": "2026-10-27T00:16:47Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "861/861 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "863/863 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "861/861 (100%), 0 unavailable",
-          "after": "863/863 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "79aaada59d36dbc4e171",
-      "stream_id": "2815ef390a27dbc3e9e6",
-      "occurrence": 1,
-      "id": "55b3b617b1affafa753d",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:16:55Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-10-27T00:16:47Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "774/861 (89.9%), 87 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "774/863 (89.7%), 89 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "774/861 (89.9%), 87 unavailable",
-          "after": "774/863 (89.7%), 89 unavailable"
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "bc58dd4059a032a58035",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 1,
-      "id": "2b4574f55c2b3ba037cc",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:16:55Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23156,7 +23150,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "23a12308d3e302600301",
+        "latest_transition_id": "af3e7430805ea6d87691",
         "occurrences": {
           "18bdc569ef02dcd73162": 1,
           "1f8ff4070cf35b4b4a5f": 3,
@@ -23171,6 +23165,7 @@
           "9232f4fa95e771d20f31": 1,
           "95c6d44cb209c0ce8da2": 1,
           "aef9417bcc61c6ce947a": 1,
+          "af3e7430805ea6d87691": 1,
           "bc58dd4059a032a58035": 1,
           "c71221b60e79d8211596": 1,
           "ca38613600565cd68c7d": 1,
@@ -23191,13 +23186,14 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "ecfcad099687ccb6b871",
+        "latest_transition_id": "300f9d47a4bd7e39a658",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 1,
           "16046de0225f04d3667c": 1,
           "2e38c0b153373c1aac9c": 1,
           "2f17a6637a71196d5f76": 1,
+          "300f9d47a4bd7e39a658": 1,
           "36c0c3c0c034ae3cd067": 1,
           "43aff7ccfa2d78995407": 1,
           "4720e933f17e0285f607": 1,
@@ -23497,7 +23493,7 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "6db88325a094505c473c",
+        "latest_transition_id": "cdfbe28dacbf07f6a9fe",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "2895413af2cfdf788408": 1,
@@ -23513,7 +23509,7 @@
           "8705794354278b532c42": 1,
           "951fc017d5e31f520818": 2,
           "ccaf4e04fbe0ef6574f5": 1,
-          "cdfbe28dacbf07f6a9fe": 1,
+          "cdfbe28dacbf07f6a9fe": 2,
           "d313fd2974456f7523f0": 1,
           "da668e638e0d5b19646c": 1,
           "ddbfe5f24e0ab00155ba": 1
@@ -23819,6 +23815,12 @@
           "ab40537285fc2e25ea76": 1
         }
       },
+      "4c14c62cb4878ba6249b": {
+        "latest_transition_id": "7929dd7f0a073aaf9e0e",
+        "occurrences": {
+          "7929dd7f0a073aaf9e0e": 1
+        }
+      },
       "4c5a0d968fb9cdb88365": {
         "latest_transition_id": "fd542adacaea97c9991b",
         "occurrences": {
@@ -24019,8 +24021,9 @@
         }
       },
       "69ea7edc12104cae25d1": {
-        "latest_transition_id": "c01369394434a0f9f961",
+        "latest_transition_id": "baffa0ecce3565155cf5",
         "occurrences": {
+          "baffa0ecce3565155cf5": 1,
           "c01369394434a0f9f961": 1
         }
       },
@@ -24109,7 +24112,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "c0de52f1e64a88f5e668",
+        "latest_transition_id": "3e3ac64122819efefc68",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24122,6 +24125,7 @@
           "3031e98ad62e4c0de17e": 1,
           "314406e0de066a87904a": 1,
           "37ba731247907465333f": 1,
+          "3e3ac64122819efefc68": 1,
           "45fbeae50e4fbb48dc4e": 1,
           "489ed270e264dd4bb1f9": 1,
           "4c887f899d62011487aa": 1,

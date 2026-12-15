@@ -698,3 +698,12 @@ Source: `data/japan-restaurants.json`
   - Bifuteki Kawamura Himeji / Himeji
 - **Removed (1)**
   -  l’élan / Tokyo
+
+<!-- source-change:d189f36427f95b39b7c74a2c2afb02a51931db5254a0eb772cdb20ed24fa5186 -->
+## 2026-12-15 15:20 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (2)**
+  - Aji Arai / Nakatsu
+  - Yakiniku Setsugekka Ginza / Tokyo
