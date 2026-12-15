@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T15:45:48Z",
+  "updated_at": "2026-12-15T15:57:08Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_updated",
+      "subject": "Table for Two source",
+      "detected_at": "2026-12-15T15:57:08Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Booking-project membership fingerprint": "d09dc0f4f7db",
+          "Centurion booking-project membership fingerprint": "c43b84846925"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Booking-project membership fingerprint": "17951a2fadda",
+          "Centurion booking-project membership fingerprint": "a9eac7359cbd"
+        }
+      },
+      "changes": [
+        {
+          "field": "Booking-project membership fingerprint",
+          "before": "d09dc0f4f7db",
+          "after": "17951a2fadda"
+        },
+        {
+          "field": "Centurion booking-project membership fingerprint",
+          "before": "c43b84846925",
+          "after": "a9eac7359cbd"
+        }
+      ],
+      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
+      "transition_id": "18e8346ba04e1a20376e",
+      "stream_id": "5a285967ca2795c90124",
+      "occurrence": 1,
+      "id": "e030e1a550c010b0ca65"
+    },
     {
       "program": "Love Dining",
       "program_id": "love-dining",
@@ -465,7 +505,7 @@
       "kind": "source_updated",
       "subject": "Table for Two source",
       "detected_at": "2026-12-14T09:51:55Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -496,7 +536,9 @@
       "transition_id": "aae13d8b3c34600d67a9",
       "stream_id": "5a285967ca2795c90124",
       "occurrence": 1,
-      "id": "5e998b76256233a60faf"
+      "id": "5e998b76256233a60faf",
+      "reviewed_at": "2026-12-15T15:57:08Z",
+      "review_note": "Superseded by e030e1a550c010b0ca65 before review."
     },
     {
       "program": "Love Dining",
@@ -22766,46 +22808,6 @@
       "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
     },
     {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Porfirios Toreo / Estado de México",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Porfirios Toreo",
-          "Country": "Mexico",
-          "Region": "Estado de México",
-          "City": "Estado de México",
-          "Address": "Blvd Manuel Avila Camacho 5 Pb L 01, Lomas De Sotelo. Naucalpan De Juarez, Estado de México, 53390, Mexico",
-          "Cuisine": [
-            "Mexican"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "5ec47ea040e7bb0e4ebd",
-      "stream_id": "5ab20dc22088ab05c407",
-      "occurrence": 1,
-      "id": "8c03feb356b7d0a6803d",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23903,8 +23905,9 @@
         }
       },
       "5a285967ca2795c90124": {
-        "latest_transition_id": "aae13d8b3c34600d67a9",
+        "latest_transition_id": "18e8346ba04e1a20376e",
         "occurrences": {
+          "18e8346ba04e1a20376e": 1,
           "2f8d30abd846b97eaa07": 1,
           "34e03aab93764bb30b87": 1,
           "3ff80c44f12b2c1a3d01": 1,
