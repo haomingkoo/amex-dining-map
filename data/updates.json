@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:08:25Z",
+  "updated_at": "2026-12-18T01:14:37Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_updated",
+      "subject": "Table for Two source",
+      "detected_at": "2026-12-18T01:14:37Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Booking-project membership fingerprint": "17951a2fadda",
+          "Centurion booking-project membership fingerprint": "a9eac7359cbd"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Booking-project membership fingerprint": "d09dc0f4f7db",
+          "Centurion booking-project membership fingerprint": "7502f7c359db"
+        }
+      },
+      "changes": [
+        {
+          "field": "Booking-project membership fingerprint",
+          "before": "17951a2fadda",
+          "after": "d09dc0f4f7db"
+        },
+        {
+          "field": "Centurion booking-project membership fingerprint",
+          "before": "a9eac7359cbd",
+          "after": "7502f7c359db"
+        }
+      ],
+      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
+      "transition_id": "dfb60a5aa8c6e6558734",
+      "stream_id": "5a285967ca2795c90124",
+      "occurrence": 1,
+      "id": "c35d119dbf4a9d82a699"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -204,7 +244,7 @@
       "kind": "source_updated",
       "subject": "Table for Two source",
       "detected_at": "2026-12-15T15:57:08Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -235,7 +275,9 @@
       "transition_id": "18e8346ba04e1a20376e",
       "stream_id": "5a285967ca2795c90124",
       "occurrence": 1,
-      "id": "e030e1a550c010b0ca65"
+      "id": "e030e1a550c010b0ca65",
+      "reviewed_at": "2026-12-18T01:14:37Z",
+      "review_note": "Superseded by c35d119dbf4a9d82a699 before review."
     },
     {
       "program": "Love Dining",
@@ -22771,41 +22813,6 @@
       "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
     },
     {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Global Dining",
-      "detected_at": "2026-10-27T00:40:08Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "1972/1972 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "1964/1964 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "1972/1972 (100%), 0 unavailable",
-          "after": "1964/1964 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "c81c7287d14a3f1082ae",
-      "stream_id": "d03cc6f867310ca61cf7",
-      "occurrence": 1,
-      "id": "7e2760879b8ac3bf3a00",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23906,7 +23913,7 @@
         }
       },
       "5a285967ca2795c90124": {
-        "latest_transition_id": "18e8346ba04e1a20376e",
+        "latest_transition_id": "dfb60a5aa8c6e6558734",
         "occurrences": {
           "18e8346ba04e1a20376e": 1,
           "2f8d30abd846b97eaa07": 1,
@@ -23919,6 +23926,7 @@
           "b52d191286d1bfb2d8cf": 1,
           "bd10dcf28211254538e8": 1,
           "c4c12d214e7857dd00d3": 3,
+          "dfb60a5aa8c6e6558734": 1,
           "f6a2789274aed0ca7342": 4
         }
       },
