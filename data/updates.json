@@ -1,7 +1,192 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T15:57:08Z",
+  "updated_at": "2026-12-18T00:08:20Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-18T00:08:20Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3022/3025 (99.9%), 3 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3021/3024 (99.9%), 3 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3022/3025 (99.9%), 3 unavailable",
+          "after": "3021/3024 (99.9%), 3 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "e7e028d85047bb6b9659",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "f47408450dae7488de92"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-18T00:08:20Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "767/888 (86.4%), 121 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "766/887 (86.4%), 121 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "767/888 (86.4%), 121 unavailable",
+          "after": "766/887 (86.4%), 121 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "f789dd4662990eea81ba",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "e284e097140514501ea6"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-18T00:08:20Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "888/888 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "887/887 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "888/888 (100%), 0 unavailable",
+          "after": "887/887 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "5a048810ce0715037603",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 1,
+      "id": "24c747b136e6e2f4a689"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "CUCINA / Ogaki",
+      "detected_at": "2026-12-18T00:08:19Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "CUCINA",
+          "Country": "Japan",
+          "Region": "Chubu/Tokai/Karuizawa",
+          "City": "Ogaki",
+          "District": "Kuruwamachi",
+          "Address": "1-48-1, Kuruwamachi, Ogaki-shi, Gifu",
+          "Cuisine": [
+            "Italian"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244815/",
+      "transition_id": "e01d9bc3e29904d9b66d",
+      "stream_id": "6f1909ac670481cad966",
+      "occurrence": 1,
+      "id": "62ea5f144c46f66904bf"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-18T00:08:19Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 888,
+          "Mapped count": 888,
+          "City count": 97
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 887,
+          "Mapped count": 887,
+          "City count": 96
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 888,
+          "after": 887
+        },
+        {
+          "field": "Mapped count",
+          "before": 888,
+          "after": 887
+        },
+        {
+          "field": "City count",
+          "before": 97,
+          "after": 96
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "99bd4001f1551f9a0dc8",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 1,
+      "id": "5ee7965556c622adbd5a"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -22611,203 +22796,6 @@
       "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-27T00:40:08Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3010/3019 (99.7%), 9 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3000/3011 (99.6%), 11 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3010/3019 (99.7%), 9 unavailable",
-          "after": "3000/3011 (99.6%), 11 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "3031e98ad62e4c0de17e",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "53cb7c4dd0d5a7dd2d51",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "Yauatcha Soho / London",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Yauatcha Soho",
-          "Country": "United Kingdom",
-          "Region": "London",
-          "City": "London",
-          "Address": "15-17 Broadwick Street, London, W1F 0DL, United Kingdom",
-          "Cuisine": [
-            "Cantonese"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "e087bca9bb84ef5300d4",
-      "stream_id": "62c1d39e2d5cee13ea02",
-      "occurrence": 1,
-      "id": "eec3872f8109adac20ca",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "source_updated",
-      "subject": "Global Dining source",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 1972,
-          "Mapped count": 1914
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 1964,
-          "Mapped count": 1906
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 1972,
-          "after": 1964
-        },
-        {
-          "field": "Mapped count",
-          "before": 1914,
-          "after": 1906
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "4cadef5f63f5acf8dfcf",
-      "stream_id": "128d0d698ba4426680b0",
-      "occurrence": 1,
-      "id": "e8e8e0e89f0837f3a6e4",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "added",
-      "subject": "Maison Roland / Paris",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Maison Roland",
-          "Country": "France",
-          "Region": "Paris",
-          "City": "Paris",
-          "Address": "10 avenue d'Iéna, Paris, 75116, France",
-          "Cuisine": [
-            "Asian"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "a9118101ccd9c8ee97ad",
-      "stream_id": "70ffdc24b582dd0648de",
-      "occurrence": 1,
-      "id": "b8171494bf4050900915",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "removed",
-      "subject": "National Kitchen by Violet Oon Singapore / Singapore",
-      "detected_at": "2026-10-27T00:40:07Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "National Kitchen by Violet Oon Singapore",
-          "Country": "Singapore",
-          "Region": "Singapore",
-          "City": "Singapore",
-          "Address": "1 St. Andrew Road #02-01 National Gallery Singapore, Singapore, 178957, Singapore",
-          "Cuisine": [
-            "Western"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "e09d832a700d5aef64f6",
-      "stream_id": "1aadaa664581f008c244",
-      "occurrence": 1,
-      "id": "ae121439b8cdf7a00e67",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-27T00:40:21Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23166,7 +23154,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "af3e7430805ea6d87691",
+        "latest_transition_id": "f789dd4662990eea81ba",
         "occurrences": {
           "18bdc569ef02dcd73162": 1,
           "1f8ff4070cf35b4b4a5f": 3,
@@ -23190,6 +23178,7 @@
           "e62dcfa500c6a55a6265": 1,
           "e787b310f7a4ab6b1dd1": 1,
           "ef6a1e17c736bd2b314f": 1,
+          "f789dd4662990eea81ba": 1,
           "fb4e3e5726a57f8c4730": 1
         }
       },
@@ -23202,7 +23191,7 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "300f9d47a4bd7e39a658",
+        "latest_transition_id": "99bd4001f1551f9a0dc8",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 1,
@@ -23224,6 +23213,7 @@
           "8ccb2ae7c2647d29744b": 1,
           "910626fba4e9c94678da": 1,
           "94b84e3c06290be15bb7": 1,
+          "99bd4001f1551f9a0dc8": 1,
           "9af52faf5cb15470d505": 1,
           "9bddd9c2df6c7705f33d": 1,
           "a2397da1bb4467625e7e": 1,
@@ -23509,13 +23499,14 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "cdfbe28dacbf07f6a9fe",
+        "latest_transition_id": "5a048810ce0715037603",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "2895413af2cfdf788408": 1,
           "292cf440ffcd6068a4bb": 1,
           "2c631570ffcb1ddf6ff0": 1,
           "2dec8dfceea0f3dd8f7c": 2,
+          "5a048810ce0715037603": 1,
           "5cf95be028ceef089944": 1,
           "6db88325a094505c473c": 3,
           "77c84cfff3a88511a6cf": 1,
@@ -24080,6 +24071,12 @@
           "1baa70063319f6d5cb99": 1
         }
       },
+      "6f1909ac670481cad966": {
+        "latest_transition_id": "e01d9bc3e29904d9b66d",
+        "occurrences": {
+          "e01d9bc3e29904d9b66d": 1
+        }
+      },
       "6f6cd3a9002891501f6f": {
         "latest_transition_id": "27aacc7233d2ffa7271b",
         "occurrences": {
@@ -24129,7 +24126,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "3e3ac64122819efefc68",
+        "latest_transition_id": "e7e028d85047bb6b9659",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24185,6 +24182,7 @@
           "d9636d4adea01248432e": 1,
           "e1dcf9fdd357385c42c3": 1,
           "e4b6b11bbf7217472288": 1,
+          "e7e028d85047bb6b9659": 1,
           "ef810d84b04b3f19668c": 1,
           "f7cff94e69dbc8c4738e": 1,
           "fa2a46e6b05082567400": 1

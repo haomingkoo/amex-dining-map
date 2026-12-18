@@ -707,3 +707,11 @@ Source: `data/japan-restaurants.json`
 - **Removed (2)**
   - Aji Arai / Nakatsu
   - Yakiniku Setsugekka Ginza / Tokyo
+
+<!-- source-change:699d46954a9358e8cf9b76ced278ff5bcc3c6ebdf67b573c39c6168847df2687 -->
+## 2026-12-18 00:08 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (1)**
+  - CUCINA / Ogaki
