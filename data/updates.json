@@ -1,7 +1,89 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T01:14:37Z",
+  "updated_at": "2026-12-19T00:08:30Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-19T00:08:30Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 27
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 265
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 27,
+          "after": 265
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "b44d131b94b299508328",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "b9e3c61d201f7fd4427e"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "details_updated",
+      "subject": "Chourakukan French Le Chene / Kyoto",
+      "detected_at": "2026-12-19T00:08:29Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Chourakukan LE CHENE",
+          "Country": "Japan",
+          "Region": "Kyoto/Osaka/Nara",
+          "City": "Kyoto",
+          "District": "Maruyamacho",
+          "Address": "Chourakukan, 604, Maruyamacho, Higashiyama-ku, Kyoto-shi, Kyoto",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Chourakukan French Le Chene",
+          "Country": "Japan",
+          "Region": "Kyoto/Osaka/Nara",
+          "City": "Kyoto",
+          "District": "Maruyamacho",
+          "Address": "Chourakukan, 604, Maruyamacho, Higashiyama-ku, Kyoto-shi, Kyoto",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Name",
+          "before": "Chourakukan LE CHENE",
+          "after": "Chourakukan French Le Chene"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245516/",
+      "transition_id": "e2714fb444802a74ee62",
+      "stream_id": "e8fd85a694f6389b6268",
+      "occurrence": 1,
+      "id": "fd71f6493aa00e78c8c3"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -22722,100 +22804,6 @@
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
-      "kind": "removed",
-      "subject": "Café 2000 / Singapore",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Café 2000",
-          "Hotel": "M Hotel Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "81 Anson Road, Singapore 079908",
-          "Cuisine": "International Buffet",
-          "Notes": "Advanced reservations are required. Please make your reservations here and indicate \"AmexLD\" under the Request field.",
-          "Opening hours": "Mon – Sun:; 12PM – 10PM"
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "fd5ffed0a9ea5901893a",
-      "stream_id": "11c58ae15ff238ad9dbe",
-      "occurrence": 1,
-      "id": "227ca77e3e2df5dd8a31",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "details_updated",
-      "subject": "The Stamford Brasserie / Singapore",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "The Stamford Brasserie",
-          "Hotel": "Swissôtel The Stamford",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "2 Stamford Rd, Singapore 178882",
-          "Cuisine": "Bistro Fare & Craft Beers",
-          "Opening hours": "Mon - Sun:; 8AM - 5PM"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "The Stamford Brasserie",
-          "Hotel": "Swissôtel The Stamford",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "2 Stamford Rd, Singapore 178882",
-          "Cuisine": "Bistro Fare & Craft Beers",
-          "Opening hours": "Mon - Sun:; 12PM - 12.30AM"
-        }
-      },
-      "changes": [
-        {
-          "field": "Opening hours",
-          "before": "Mon - Sun:; 8AM - 5PM",
-          "after": "Mon - Sun:; 12PM - 12.30AM"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "f1b0afedad5aacd80691",
-      "stream_id": "b2d04f9c9c2c18563c8a",
-      "occurrence": 1,
-      "id": "19d286c2b83406c44eff",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
       "kind": "added",
       "subject": "LUCE / Singapore",
       "detected_at": "2026-08-29T23:16:00Z",
@@ -24144,7 +24132,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "e7e028d85047bb6b9659",
+        "latest_transition_id": "b44d131b94b299508328",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24187,6 +24175,7 @@
           "a7bf359693c9e37306d3": 1,
           "b0e8e0b67a7b8ca47adc": 1,
           "b2749eb91b5924bd6997": 1,
+          "b44d131b94b299508328": 1,
           "b5dbad0d11172040bbc4": 1,
           "b64808a303a3cfb34519": 2,
           "bbce1c70e57b7284b369": 1,
@@ -25391,6 +25380,12 @@
         "latest_transition_id": "b4fe3fb432228011fd98",
         "occurrences": {
           "b4fe3fb432228011fd98": 1
+        }
+      },
+      "e8fd85a694f6389b6268": {
+        "latest_transition_id": "e2714fb444802a74ee62",
+        "occurrences": {
+          "e2714fb444802a74ee62": 1
         }
       },
       "ea75bc70ac208ccdbca1": {
