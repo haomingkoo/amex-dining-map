@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T00:55:10Z",
+  "updated_at": "2026-12-19T01:03:02Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_updated",
+      "subject": "Table for Two source",
+      "detected_at": "2026-12-19T01:03:02Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Centurion booking-project membership fingerprint": "7502f7c359db"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Centurion booking-project membership fingerprint": "c43b84846925"
+        }
+      },
+      "changes": [
+        {
+          "field": "Centurion booking-project membership fingerprint",
+          "before": "7502f7c359db",
+          "after": "c43b84846925"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "3ef5b3601fcb3f6b084c",
+      "stream_id": "5a285967ca2795c90124",
+      "occurrence": 1,
+      "id": "d6b6a35ca436bea08c0e"
+    },
     {
       "program": "Love Dining",
       "program_id": "love-dining",
@@ -257,7 +290,7 @@
       "kind": "source_updated",
       "subject": "Table for Two source",
       "detected_at": "2026-12-18T01:14:37Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -288,7 +321,9 @@
       "transition_id": "dfb60a5aa8c6e6558734",
       "stream_id": "5a285967ca2795c90124",
       "occurrence": 1,
-      "id": "c35d119dbf4a9d82a699"
+      "id": "c35d119dbf4a9d82a699",
+      "reviewed_at": "2026-12-19T01:03:02Z",
+      "review_note": "Superseded by d6b6a35ca436bea08c0e before review."
     },
     {
       "program": "Explorer ratings",
@@ -18813,41 +18848,6 @@
       "program": "Japan Dining",
       "program_id": "japan-dining",
       "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-28T00:15:15Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "7ba16603e169"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "4ce966fa3074"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "7ba16603e169",
-          "after": "4ce966fa3074"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "a8f7a2ed48f9d90d9e51",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "95ce4031f9392db389ae",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-28T00:47:02Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
       "kind": "details_updated",
       "subject": "おにく花柳 / Tokyo",
       "detected_at": "2026-10-28T00:15:15Z",
@@ -23899,11 +23899,12 @@
         }
       },
       "5a285967ca2795c90124": {
-        "latest_transition_id": "dfb60a5aa8c6e6558734",
+        "latest_transition_id": "3ef5b3601fcb3f6b084c",
         "occurrences": {
           "18e8346ba04e1a20376e": 1,
           "2f8d30abd846b97eaa07": 1,
           "34e03aab93764bb30b87": 1,
+          "3ef5b3601fcb3f6b084c": 1,
           "3ff80c44f12b2c1a3d01": 1,
           "41ca6e1d50b46b15bb7b": 1,
           "725f4d41dd42c33eadb5": 1,
