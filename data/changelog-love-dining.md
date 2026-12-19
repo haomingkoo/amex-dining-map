@@ -192,3 +192,11 @@ Source: `data/love-dining.json`
 
 - **Added (1)**
   - Jeju Haenyeo / Singapore
+
+<!-- source-change:04a9e053b139aa82b62b26d3518ba5172837d0965276f732a94b93f2474c545d -->
+## 2026-12-19 00:55 UTC — Love Dining
+
+Source: `data/love-dining.json`
+
+- **Added (1)**
+  - Kakushin / Singapore

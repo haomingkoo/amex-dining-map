@@ -1,7 +1,165 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T00:08:36Z",
+  "updated_at": "2026-12-19T00:55:07Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2026-12-19T00:55:07Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 78,
+          "Restaurant count": 30,
+          "Restaurant T&C PDF hash": "7da6c553974d",
+          "Hotel T&C PDF hash": "06ca327533ec"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 79,
+          "Restaurant count": 31,
+          "Restaurant T&C PDF hash": "c69b577b03af",
+          "Hotel T&C PDF hash": "3fbb54741bf4"
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 78,
+          "after": 79
+        },
+        {
+          "field": "Restaurant count",
+          "before": 30,
+          "after": 31
+        },
+        {
+          "field": "Restaurant T&C PDF hash",
+          "before": "7da6c553974d",
+          "after": "c69b577b03af"
+        },
+        {
+          "field": "Hotel T&C PDF hash",
+          "before": "06ca327533ec",
+          "after": "3fbb54741bf4"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "0dc399314c974ca43b3a",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "a5d9ae38c2ee24d1046f"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "added",
+      "subject": "Kakushin / Singapore",
+      "detected_at": "2026-12-19T00:55:07Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Kakushin",
+          "Type": "restaurant",
+          "Country": "Singapore",
+          "City": "Singapore",
+          "Address": "6 Scotts Road, #02-03 Scotts Square, Singapore 228209",
+          "Cuisine": "Japanese, Omakase",
+          "Cuisine category": "Asian",
+          "Notes": "Advanced reservations are required. Please make your reservation at least 1 day in advance here and indicate \"AmexLD” under the Note field."
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "4436929ff87368963b55",
+      "stream_id": "953c4fcb23b8a2bc8282",
+      "occurrence": 1,
+      "id": "5d7394e9d04a04d4ea29"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-19T00:55:07Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3021/3024 (99.9%), 3 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3021/3025 (99.9%), 4 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3021/3024 (99.9%), 3 unavailable",
+          "after": "3021/3025 (99.9%), 4 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "fea6760b9d51100d711b",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "2627e6ba3f1dc1a35fde"
+    },
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_health_changed",
+      "subject": "Love Dining",
+      "detected_at": "2026-12-19T00:55:07Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "78/78 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "79/79 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "78/78 (100%), 0 unavailable",
+          "after": "79/79 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "977345f12536654ceeab",
+      "stream_id": "325506f85300a0ec65a3",
+      "occurrence": 1,
+      "id": "10d4798a399d91e81ba5"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -419,7 +577,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-12-15T15:45:48Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -443,7 +601,9 @@
       "transition_id": "2cdee60186655c54ee4e",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "600c06caba0e17fd8b95"
+      "id": "600c06caba0e17fd8b95",
+      "reviewed_at": "2026-12-19T00:55:07Z",
+      "review_note": "Superseded by a5d9ae38c2ee24d1046f before review."
     },
     {
       "program": "Explorer ratings",
@@ -22637,177 +22797,6 @@
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
-      "kind": "details_updated",
-      "subject": "SKAI Bar / Singapore",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "SKAI Bar",
-          "Hotel": "Swissôtel The Stamford",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "2 Stamford Rd, Singapore 178882",
-          "Cuisine": "Vibrant Craft Cocktails",
-          "Opening hours": "Wed - Fri:; 4PM - 11PM; Sat & Sun:; 3PM - 11PM; Closed on Mondays & Tuesdays"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "SKAI Bar",
-          "Hotel": "Swissôtel The Stamford",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "2 Stamford Rd, Singapore 178882",
-          "Cuisine": "Vibrant Craft Cocktails",
-          "Opening hours": "Mon - Sun:; 5PM - 1AM"
-        }
-      },
-      "changes": [
-        {
-          "field": "Opening hours",
-          "before": "Wed - Fri:; 4PM - 11PM; Sat & Sun:; 3PM - 11PM; Closed on Mondays & Tuesdays",
-          "after": "Mon - Sun:; 5PM - 1AM"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "3c085e22c731f43af759",
-      "stream_id": "ef73659a122d64d12cb2",
-      "occurrence": 1,
-      "id": "d94391cd704c453910b0",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "added",
-      "subject": "earthember / Singapore",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "earthember",
-          "Hotel": "M Hotel Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "81 Anson Road, Singapore 079908",
-          "Cuisine": "Asian/Western Fusion",
-          "Notes": "Advanced reservations are required. Please make your reservations here and indicate \"AmexLD\" under the Request field.",
-          "Opening hours": "Mon – Sun:; 12PM – 10PM"
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "a39e740a94a00fb9f66e",
-      "stream_id": "efaf481fa19a57d55f9a",
-      "occurrence": 1,
-      "id": "7e32b13e21aa24d42252",
-      "reviewed_at": "2026-10-30T02:10:00Z",
-      "review_note": "Checked against the official hotels page on 2026-10-30. CHIFA! and Soi Social at Resorts World Sentosa and Café 2000 at M Hotel are no longer listed, and the hotel T&C drops the RWS section. M Hotel now lists earthember (Mon–Sun 12PM–10PM). SKAI Bar now opens Mon–Sun 5PM–1AM and The Stamford Brasserie Mon–Sun 12PM–12.30AM.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_updated",
-      "subject": "Love Dining source",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "a01f3ae586a3",
-          "Hotel T&C PDF hash": "0d32857cf380"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "6c962542b577",
-          "Hotel T&C PDF hash": "040b0e309127"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "a01f3ae586a3",
-          "after": "6c962542b577"
-        },
-        {
-          "field": "Hotel T&C PDF hash",
-          "before": "0d32857cf380",
-          "after": "040b0e309127"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "a6174dfe21f75adf647b",
-      "stream_id": "915d672147e8dd8f713f",
-      "occurrence": 1,
-      "id": "7765b85c55f8c6ca492b",
-      "reviewed_at": "2026-10-30T02:20:00Z",
-      "review_note": "Roster changes were superseded by reviewed correction events. Current T&C versions are approved as baselines only; prior PDF content was not retained, so no retroactive clause-level change is claimed."
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-10-27T00:52:29Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3000/3011 (99.6%), 11 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "2999/3011 (99.6%), 12 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3000/3011 (99.6%), 11 unavailable",
-          "after": "2999/3011 (99.6%), 12 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "07f988256e94c4968634",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "26dcadf38c6bea90e29e",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-27T00:52:31Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
       "kind": "added",
       "subject": "LUCE / Singapore",
       "detected_at": "2026-08-29T23:16:00Z",
@@ -23605,7 +23594,7 @@
         }
       },
       "325506f85300a0ec65a3": {
-        "latest_transition_id": "cd435cadd203ae0de026",
+        "latest_transition_id": "977345f12536654ceeab",
         "occurrences": {
           "16c453cb7d699ae3f099": 1,
           "1c8df4fd52645201aa50": 1,
@@ -23613,6 +23602,7 @@
           "88bbbac82ec0b9b3631c": 1,
           "8f89d57217161da1ee19": 1,
           "940ba3137596e5f93416": 1,
+          "977345f12536654ceeab": 1,
           "ab244c46ef6314b3e93a": 1,
           "ba499295bcfcc8416cad": 1,
           "cd435cadd203ae0de026": 1,
@@ -24136,7 +24126,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "b44d131b94b299508328",
+        "latest_transition_id": "fea6760b9d51100d711b",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24196,7 +24186,8 @@
           "e7e028d85047bb6b9659": 1,
           "ef810d84b04b3f19668c": 1,
           "f7cff94e69dbc8c4738e": 1,
-          "fa2a46e6b05082567400": 1
+          "fa2a46e6b05082567400": 1,
+          "fea6760b9d51100d711b": 1
         }
       },
       "773c5ce1c33409b7956e": {
@@ -24462,9 +24453,10 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "2cdee60186655c54ee4e",
+        "latest_transition_id": "0dc399314c974ca43b3a",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
+          "0dc399314c974ca43b3a": 1,
           "2c3e1d4065b1540f3cf7": 1,
           "2cdee60186655c54ee4e": 1,
           "3ff929d2fb97e0ab544e": 1,
@@ -24533,6 +24525,12 @@
         "latest_transition_id": "a642c2c6acab760554b7",
         "occurrences": {
           "a642c2c6acab760554b7": 1
+        }
+      },
+      "953c4fcb23b8a2bc8282": {
+        "latest_transition_id": "4436929ff87368963b55",
+        "occurrences": {
+          "4436929ff87368963b55": 1
         }
       },
       "96d01f7a14c91c3418c0": {
