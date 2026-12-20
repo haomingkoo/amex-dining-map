@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:03:02Z",
+  "updated_at": "2026-12-20T08:02:39Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-20T08:02:39Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 265,
+          "Coverage": "3021/3025 (99.9%), 4 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 10,
+          "Coverage": "3024/3025 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 265,
+          "after": 10
+        },
+        {
+          "field": "Coverage",
+          "before": "3021/3025 (99.9%), 4 unavailable",
+          "after": "3024/3025 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "e3fc7cd204576e04ab9e",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "a5e4f61d7f7205d3002a"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -16049,55 +16089,6 @@
       "owner_delivery_recorded_at": "2026-10-28T11:38:23Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_recovered",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-10-28T09:41:49Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Source state": "mixed_age",
-          "Freshness": "mixed_age",
-          "Stale records": 1
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "mixed_age",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "mixed_age",
-          "after": "current"
-        },
-        {
-          "field": "Stale records",
-          "before": 1,
-          "after": 0
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "1f8ff4070cf35b4b4a5f",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 2,
-      "id": "d03da4c84727e0b96885",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-28T09:41:52Z"
-    },
-    {
       "program": "Japan Dining",
       "program_id": "japan-dining",
       "route": "#/dining/japan/top",
@@ -24131,7 +24122,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "fea6760b9d51100d711b",
+        "latest_transition_id": "e3fc7cd204576e04ab9e",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24187,6 +24178,7 @@
           "d06f6ed25e910e2c1cab": 1,
           "d9636d4adea01248432e": 1,
           "e1dcf9fdd357385c42c3": 1,
+          "e3fc7cd204576e04ab9e": 1,
           "e4b6b11bbf7217472288": 1,
           "e7e028d85047bb6b9659": 1,
           "ef810d84b04b3f19668c": 1,
