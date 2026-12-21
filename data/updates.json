@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:02:43Z",
+  "updated_at": "2026-12-21T00:34:28Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_updated",
+      "subject": "Global Dining source",
+      "detected_at": "2026-12-21T00:34:28Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1916
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1919
+        }
+      },
+      "changes": [
+        {
+          "field": "Mapped count",
+          "before": 1916,
+          "after": 1919
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "aec28b167a745e02b09b",
+      "stream_id": "128d0d698ba4426680b0",
+      "occurrence": 1,
+      "id": "4995b5e14b2427d93250"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -16053,47 +16086,6 @@
       "program": "Japan Dining",
       "program_id": "japan-dining",
       "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": "Rikki Kako176 / Hagi",
-      "detected_at": "2026-10-28T11:38:14Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Rikki Kako176",
-          "Country": "Japan",
-          "Region": "Chugoku/Shikoku",
-          "City": "Hagi",
-          "District": "Hamasaki-cho",
-          "Address": "176, Hamasaki-cho, Hagi-shi, Yamaguchi",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245690/",
-      "transition_id": "af30b163376dcc816a1a",
-      "stream_id": "dffe3d0aa41ff19c032a",
-      "occurrence": 1,
-      "id": "52048dc25caf5abe339d",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-28T11:38:23Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
       "kind": "details_updated",
       "subject": "南青山エッセンス / Tokyo",
       "detected_at": "2026-10-28T00:15:15Z",
@@ -23129,7 +23121,7 @@
         }
       },
       "128d0d698ba4426680b0": {
-        "latest_transition_id": "869772164701760edb70",
+        "latest_transition_id": "aec28b167a745e02b09b",
         "occurrences": {
           "169e0a4cd65f0463852d": 1,
           "2c530516e501263f7cdd": 1,
@@ -23142,6 +23134,7 @@
           "7fdc71a5a4f3bb71f791": 1,
           "869772164701760edb70": 1,
           "a659df9da81648299e30": 1,
+          "aec28b167a745e02b09b": 1,
           "ba7c3f1e926be10cd52c": 1,
           "bd27f3f0c5b774d75975": 1,
           "e446e90c4d3149b306b4": 1,
