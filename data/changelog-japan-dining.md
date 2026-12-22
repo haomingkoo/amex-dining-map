@@ -715,3 +715,11 @@ Source: `data/japan-restaurants.json`
 
 - **Removed (1)**
   - CUCINA / Ogaki
+
+<!-- source-change:ecd224570b4447c426285bb60cb5900a14a6c8d008634a5121aa1fb0ba4f4c0f -->
+## 2026-12-22 02:37 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (1)**
+  - Shirokanetei Ishinabe Noguchi / Tokyo
