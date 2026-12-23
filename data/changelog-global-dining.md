@@ -304,3 +304,61 @@ Source: `data/global-restaurants.json`
   - Restaurant Obauer / Werfen
   - Simpsons / Birmingham
   - The Raven Room / Whistler
+
+<!-- source-change:9850b2130a67635ce77854b537cf8e9fe453fd295e3e33165794fc3385c0bc2e -->
+## 2026-12-23 01:32 UTC — Global Dining
+
+Source: `data/global-restaurants.json`
+
+- **Removed (136)**
+  - Alfonsina / Oaxaca
+  - Amaterasu / San Pedro Garza García
+  - Anonimo / Ciudad de México
+  - Arca Tulum / Tulum
+  - Augurio / Puebla
+  - Azotea / La Paz
+  - Azulisimo / Ciudad de México
+  - Bagatelle Beach / Tulum
+  - Bak / Tulum
+  - Bandoneon / Cancún
+  - Bardot Cocina Francesa / Monterrey
+  - Barrica De Fuego / San Miguel de Allende
+  - Bella Aurora / Ciudad de México
+  - Blanco Bistro Bosques / Ciudad de México
+  - Blanco Bistro Interlomas / Estado de México
+  - Botanico / Ciudad de México
+  - Bovine / San Miguel de Allende
+  - Buca King Street West / Toronto
+  - Cachava / Ciudad de México
+  - Cafe Nin / Ciudad de México
+  - Café Laurel Arboleda / San Pedro Garza García
+  - Café Laurel Armida / San Pedro Garza García
+  - Cantinetta Del Becco / Ciudad de México
+  - Casa Portuguesa / Ciudad de México
+  - Cervo / Mérida
+  - Chapulin / Ciudad de México
+  - Conchas de Piedra / Francisco Zarco, Baja California
+  - Confessions Cancun / Cancún
+  - Confessions Tulum / Tulum
+  - Contramar / Ciudad de México
+  - Craft San Jose / San José del Cabo
+  - Cuerno Mty / Monterrey
+  - Cuerno San Pedro Garza / San Pedro Garza García
+  - Dante Brasa y Fuego / Ciudad de México
+  - Deckman's / Ensenada
+  - Eloise Chic Cuisine / Ciudad de México
+  - Entre Fuegos Santa Fe / Ciudad de México
+  - Entre Fuegos Satélite / Estado de México
+  - Entremar / Ciudad de México
+  - Farina Chihuahua / Ciudad de México
+  - Farina Interlomas / Estado de México
+  - Farina Lomas / Ciudad de México
+  - Farina Polanco / Ciudad de México
+  - Farina San Angel / Ciudad de México
+  - Fauna / Ensenada
+  - Fogo De Chao Metepec / Metepec
+  - Fonico / Ciudad de México
+  - Forneria Il Becco / Ciudad de México
+  - Fratelli La Bufala / Ciudad de México
+  - Freds House / Cancún
+  - ... and 86 more
