@@ -1,7 +1,224 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:37:20Z",
+  "updated_at": "2026-12-23T00:59:48Z",
   "updates": [
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-23T00:59:48Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "886/886 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "884/884 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "886/886 (100%), 0 unavailable",
+          "after": "884/884 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "0467ec48888ddc05f817",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 1,
+      "id": "8a9557cd18e6314e28c9"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-23T00:59:48Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3023/3024 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "3021/3022 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "3023/3024 (100%), 1 unavailable",
+          "after": "3021/3022 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "7f1ffb6646d0e4a4a631",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "50210de308673e6e2c01"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-23T00:59:48Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "765/886 (86.3%), 121 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "763/884 (86.3%), 121 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "765/886 (86.3%), 121 unavailable",
+          "after": "763/884 (86.3%), 121 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "76f21cbe527ffe0b2c63",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "321e114ce5f9e021c630"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Tempura Yamanoue Ginza / Tokyo",
+      "detected_at": "2026-12-23T00:59:47Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Tempura Yamanoue Ginza",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Ginza",
+          "Address": "13F, GINZA SIX , 6-10-1, Ginza, Chuo-ku, Tokyo",
+          "Cuisine": [
+            "Tempura"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244686/",
+      "transition_id": "a617d27290d0fceaebc2",
+      "stream_id": "b1f7a172c4300be72edb",
+      "occurrence": 1,
+      "id": "fd4c30db95ffc7edfd7f"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Tempura Yamanoue Roppongi / Tokyo",
+      "detected_at": "2026-12-23T00:59:47Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Tempura Yamanoue Roppongi",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Akasaka",
+          "Address": "3F, Tokyo Midtown Galleria Garden Terrace, 9-7-4, Akasaka, Minato-ku, Tokyo",
+          "Cuisine": [
+            "Tempura"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244993/",
+      "transition_id": "9152f04fc66498670faa",
+      "stream_id": "95986304da634cadefd2",
+      "occurrence": 1,
+      "id": "ebd583936eeb8e2dadf6"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-23T00:59:47Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 886,
+          "Mapped count": 886
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 884,
+          "Mapped count": 884
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 886,
+          "after": 884
+        },
+        {
+          "field": "Mapped count",
+          "before": 886,
+          "after": 884
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "b4a0e4228e34ad6f4a46",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 1,
+      "id": "acd5e65e995a9016e5bc"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -15797,280 +16014,6 @@
       "owner_delivery_recorded_at": "2026-10-30T04:00:18Z"
     },
     {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "details_updated",
-      "subject": "Tien Court Restaurant / Singapore",
-      "detected_at": "2026-10-30T03:44:34Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Tien Court Restaurant",
-          "Hotel": "Copthorne King’s Hotel Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "403 Havelock Road, Singapore 169632",
-          "Cuisine": "Chinese",
-          "Notes": "Advanced reservations are required. Please make your reservations here. Kindly refer to Terms and Conditions for dining privilege details.",
-          "Opening hours": "Mon – Sun:; 12PM – 2.30PM; 6PM – 10PM"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Tien Court Restaurant",
-          "Hotel": "Copthorne King’s Hotel Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "403 Havelock Road, Singapore 169632",
-          "Cuisine": "Chinese",
-          "Notes": "Advanced reservations are required. Please make your reservations here. Kindly refer to Terms and Conditions for dining privilege details.",
-          "Opening hours": "Mon – Sun:; 12PM – 2.30PM; 6PM – 10PM",
-          "Fixed discount": 35
-        }
-      },
-      "changes": [
-        {
-          "field": "Fixed discount",
-          "before": null,
-          "after": 35
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "49883884835bdb58992b",
-      "stream_id": "885d56e6427652651567",
-      "occurrence": 1,
-      "id": "3b4f4b45812707af026a",
-      "reviewed_at": "2026-10-30T04:30:00Z",
-      "review_note": "Checked against each outlet's terms on the official hotels page on 2026-10-30: SKAI Bar and Crossroads Bar give a fixed 20% off the total bill; Connections Lounge, Tien Court Restaurant and Hua Ting Restaurant give a fixed 35% off the total food bill.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T04:00:18Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "details_updated",
-      "subject": "Crossroads Bar / Singapore",
-      "detected_at": "2026-10-30T03:44:34Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Crossroads Bar",
-          "Hotel": "Paradox Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "20 Merchant Rd, Singapore 058281",
-          "Cuisine": "Asian-Inspired Tapas & Afternoon Tea",
-          "Opening hours": "Mon - Sun:; 10AM - 12AM"
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Crossroads Bar",
-          "Hotel": "Paradox Singapore",
-          "Type": "hotel",
-          "Country": "Singapore",
-          "City": "Singapore",
-          "Address": "20 Merchant Rd, Singapore 058281",
-          "Cuisine": "Asian-Inspired Tapas & Afternoon Tea",
-          "Opening hours": "Mon - Sun:; 10AM - 12AM",
-          "Fixed discount": 20
-        }
-      },
-      "changes": [
-        {
-          "field": "Fixed discount",
-          "before": null,
-          "after": 20
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-dining-hotels.html",
-      "transition_id": "d672d516392e13cf3c78",
-      "stream_id": "ad2c04886d3be666fd13",
-      "occurrence": 1,
-      "id": "2077d6fd756cc2293aa2",
-      "reviewed_at": "2026-10-30T04:30:00Z",
-      "review_note": "Checked against each outlet's terms on the official hotels page on 2026-10-30: SKAI Bar and Crossroads Bar give a fixed 20% off the total bill; Connections Lounge, Tien Court Restaurant and Hua Ting Restaurant give a fixed 35% off the total food bill.",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T04:00:18Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_review_cleared",
-      "subject": "Love Dining",
-      "detected_at": "2026-10-30T02:33:31Z",
-      "status": "published",
-      "before": {
-        "state": "review_required",
-        "fields": {
-          "Source state": "review_required",
-          "Review": "required",
-          "Review items": 2
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Review": "clear",
-          "Review items": 0
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "review_required",
-          "after": "current"
-        },
-        {
-          "field": "Review",
-          "before": "required",
-          "after": "clear"
-        },
-        {
-          "field": "Review items",
-          "before": 2,
-          "after": 0
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "494c890d5cec9722be8e",
-      "stream_id": "325506f85300a0ec65a3",
-      "occurrence": 3,
-      "id": "ba4c11e37abb600e9859",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-10-30T02:33:35Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_review_required",
-      "subject": "Table for Two menus",
-      "detected_at": "2026-10-30T01:32:26Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Review": "clear",
-          "Review items": 8
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Source state": "review_required",
-          "Review": "required",
-          "Review items": 9
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "current",
-          "after": "review_required"
-        },
-        {
-          "field": "Review",
-          "before": "clear",
-          "after": "required"
-        },
-        {
-          "field": "Review items",
-          "before": 8,
-          "after": 9
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "0d4cb8e15db51802a35e",
-      "stream_id": "1d6c201fff0933553df2",
-      "occurrence": 4,
-      "id": "678572323880064d03f8",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T01:32:30Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-30T00:37:08Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "0721bc2d2b85"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "14871dc30d0f"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "0721bc2d2b85",
-          "after": "14871dc30d0f"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "e02946773a917a16e3de",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "7acf3a5a258d519a05e6",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-30T00:37:15Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-10-29T00:38:34Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "424a2d6a8ace"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Official records SHA-256": "0721bc2d2b85"
-        }
-      },
-      "changes": [
-        {
-          "field": "Official records SHA-256",
-          "before": "424a2d6a8ace",
-          "after": "0721bc2d2b85"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "87196ad55f3c55881873",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "4a7f0ba7b0ea8577505f",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-10-29T00:38:40Z"
-    },
-    {
       "program": "Japan Dining",
       "program_id": "japan-dining",
       "route": "#/dining/japan/top",
@@ -23130,7 +23073,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "0f965c88d6a411cb4293",
+        "latest_transition_id": "76f21cbe527ffe0b2c63",
         "occurrences": {
           "0f965c88d6a411cb4293": 1,
           "18bdc569ef02dcd73162": 1,
@@ -23141,6 +23084,7 @@
           "4a5039dd594e91ff2d6c": 1,
           "5563722b1a3f79feba9b": 1,
           "60a7b0c988f7cd5a3e55": 1,
+          "76f21cbe527ffe0b2c63": 1,
           "7b13a4aa17c3a8b51663": 1,
           "82ef1837347c3e285d2e": 1,
           "9232f4fa95e771d20f31": 1,
@@ -23168,7 +23112,7 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "e299cddfe06e8be76a25",
+        "latest_transition_id": "b4a0e4228e34ad6f4a46",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 1,
@@ -23198,6 +23142,7 @@
           "a8d8ccc3568ee52a7f4f": 1,
           "a8f7a2ed48f9d90d9e51": 1,
           "af1745554b2845798fab": 1,
+          "b4a0e4228e34ad6f4a46": 1,
           "bd4f80b3983c999c7a1d": 1,
           "c4c393198d45989a97ea": 1,
           "cad2db3c1df050a555fb": 1,
@@ -23477,9 +23422,10 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "11435a1feecb65828272",
+        "latest_transition_id": "0467ec48888ddc05f817",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
+          "0467ec48888ddc05f817": 1,
           "11435a1feecb65828272": 1,
           "2895413af2cfdf788408": 1,
           "292cf440ffcd6068a4bb": 1,
@@ -24108,7 +24054,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "80f975dd8dfcc81fc8b8",
+        "latest_transition_id": "7f1ffb6646d0e4a4a631",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24139,6 +24085,7 @@
           "6d7d42e7e1222be2fddf": 1,
           "7a339f20c5aef648dad7": 1,
           "7c8d923a77e466601235": 1,
+          "7f1ffb6646d0e4a4a631": 1,
           "80187da5ae500853d341": 1,
           "80f975dd8dfcc81fc8b8": 1,
           "8229b7465f6fdfb12628": 1,
@@ -24517,6 +24464,12 @@
           "4436929ff87368963b55": 1
         }
       },
+      "95986304da634cadefd2": {
+        "latest_transition_id": "9152f04fc66498670faa",
+        "occurrences": {
+          "9152f04fc66498670faa": 1
+        }
+      },
       "96d01f7a14c91c3418c0": {
         "latest_transition_id": "545cdb7055fb465668fd",
         "occurrences": {
@@ -24862,6 +24815,12 @@
         "latest_transition_id": "804abac24a93df1b982d",
         "occurrences": {
           "804abac24a93df1b982d": 1
+        }
+      },
+      "b1f7a172c4300be72edb": {
+        "latest_transition_id": "a617d27290d0fceaebc2",
+        "occurrences": {
+          "a617d27290d0fceaebc2": 1
         }
       },
       "b2d04f9c9c2c18563c8a": {

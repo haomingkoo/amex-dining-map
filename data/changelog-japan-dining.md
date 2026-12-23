@@ -723,3 +723,12 @@ Source: `data/japan-restaurants.json`
 
 - **Removed (1)**
   - Shirokanetei Ishinabe Noguchi / Tokyo
+
+<!-- source-change:eda745cc0d83f414cb0ec15464a96ff9f7f813d23109f969ff57c613db130b1c -->
+## 2026-12-23 00:59 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Removed (2)**
+  - Tempura Yamanoue Ginza / Tokyo
+  - Tempura Yamanoue Roppongi / Tokyo
