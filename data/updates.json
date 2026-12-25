@@ -1,7 +1,263 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:32:26Z",
+  "updated_at": "2026-12-25T01:07:05Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-25T01:07:05Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "763/884 (86.3%), 121 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "762/885 (86.1%), 123 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "763/884 (86.3%), 121 unavailable",
+          "after": "762/885 (86.1%), 123 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "dea7bcb2beb0ce8ca781",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "528dfa2faa5b10492aed"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-25T01:07:05Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2883/2886 (99.9%), 3 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2882/2887 (99.8%), 5 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "2883/2886 (99.9%), 3 unavailable",
+          "after": "2882/2887 (99.8%), 5 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "5c20f0edda09e470953e",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "3e68060c977b4748703d"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-25T01:07:05Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "884/884 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "885/885 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "884/884 (100%), 0 unavailable",
+          "after": "885/885 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "292cf440ffcd6068a4bb",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 2,
+      "id": "1d8595817fcdc84085d2"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Hinabe Mita / Tokyo",
+      "detected_at": "2026-12-25T01:07:03Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Hinabe Mita",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Mita",
+          "Address": "101, 5-4-6, Mita, Minato-ku, Tokyo",
+          "Cuisine": [
+            "Chinese"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244088/",
+      "transition_id": "aca1d2f9c34f5a8b4440",
+      "stream_id": "2ee966d4770c522f240f",
+      "occurrence": 1,
+      "id": "e3e581e1cb74e0300be6"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "added",
+      "subject": "Hiroo Obata / Tokyo",
+      "detected_at": "2026-12-25T01:07:03Z",
+      "status": "published",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Hiroo Obata",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Hiro",
+          "Address": "1F, 5-9-13, Hiro, Shibuya-ku, Tokyo",
+          "Cuisine": [
+            "Tempura"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245736/",
+      "transition_id": "e8c09a9967325db1f0cd",
+      "stream_id": "327c891959bf90c7d79d",
+      "occurrence": 1,
+      "id": "e25a2b774ae94f7a1c79"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "added",
+      "subject": "Hyakuyaku / Tokyo",
+      "detected_at": "2026-12-25T01:07:03Z",
+      "status": "published",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Hyakuyaku",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Ginza",
+          "Address": "9F, 4-4-2, Ginza, Chuo-ku, Tokyo",
+          "Cuisine": [
+            "Japanese, Kaiseki, Washoku"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245707/",
+      "transition_id": "b0415a77ec31ce0ad116",
+      "stream_id": "b57e05e7a6d8c168779d",
+      "occurrence": 1,
+      "id": "c003d5b8337dc4bc492d"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-25T01:07:03Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 884,
+          "Mapped count": 884
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 885,
+          "Mapped count": 885
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 884,
+          "after": 885
+        },
+        {
+          "field": "Mapped count",
+          "before": 884,
+          "after": 885
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "1427ce486e6c391887fb",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 2,
+      "id": "17aa19e49c30f761d588"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -12794,251 +13050,6 @@
       "owner_delivery_recorded_at": "2026-11-15T09:00:52Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-13T20:24:03Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "28/30 (93.3%), 2 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "0b6df8958ccf7a11fd87",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "8661c411fbae37b748b9",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T20:24:05Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-13T19:54:12Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "28/30 (93.3%), 2 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "7955007d04085329c68d",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "e4a8b6e22267e33a167f",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T19:54:15Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-11-13T18:23:49Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "2966/2973 (99.8%), 7 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3034/3041 (99.8%), 7 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "2966/2973 (99.8%), 7 unavailable",
-          "after": "3034/3041 (99.8%), 7 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "7a339f20c5aef648dad7",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "9cc2230668e28549ab69",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T18:23:51Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_health_changed",
-      "subject": "Love Dining",
-      "detected_at": "2026-11-13T18:23:49Z",
-      "status": "published",
-      "before": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "9/9 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "77/77 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "9/9 (100%), 0 unavailable",
-          "after": "77/77 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "e83b0dddb28e9db81362",
-      "stream_id": "325506f85300a0ec65a3",
-      "occurrence": 1,
-      "id": "51f2761444b9597620ee",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T18:23:51Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-13T18:23:49Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "b0c3ecbebd8a125011a0",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "452167c6b01959d63b86",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T18:23:51Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-13T17:54:08Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "abc5f68ce401cddb4414",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "d851a90ff2d1565d4191",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-13T17:54:11Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-12T20:36:07Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "28/30 (93.3%), 2 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "0b6df8958ccf7a11fd87",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "e75bdc778459a8d63958",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-12T20:36:10Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -22762,7 +22773,7 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "76f21cbe527ffe0b2c63",
+        "latest_transition_id": "dea7bcb2beb0ce8ca781",
         "occurrences": {
           "0f965c88d6a411cb4293": 1,
           "18bdc569ef02dcd73162": 1,
@@ -22785,6 +22796,7 @@
           "ca38613600565cd68c7d": 1,
           "cd0f40b7f8bde7820974": 1,
           "d8664b297ba0bb565385": 1,
+          "dea7bcb2beb0ce8ca781": 1,
           "e62dcfa500c6a55a6265": 1,
           "e787b310f7a4ab6b1dd1": 1,
           "ef6a1e17c736bd2b314f": 1,
@@ -22813,10 +22825,10 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "b4a0e4228e34ad6f4a46",
+        "latest_transition_id": "1427ce486e6c391887fb",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
-          "1427ce486e6c391887fb": 1,
+          "1427ce486e6c391887fb": 2,
           "16046de0225f04d3667c": 1,
           "2e38c0b153373c1aac9c": 1,
           "2f17a6637a71196d5f76": 1,
@@ -23201,13 +23213,13 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "0467ec48888ddc05f817",
+        "latest_transition_id": "292cf440ffcd6068a4bb",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "0467ec48888ddc05f817": 1,
           "11435a1feecb65828272": 1,
           "2895413af2cfdf788408": 1,
-          "292cf440ffcd6068a4bb": 1,
+          "292cf440ffcd6068a4bb": 2,
           "2c631570ffcb1ddf6ff0": 1,
           "2dec8dfceea0f3dd8f7c": 2,
           "5a048810ce0715037603": 1,
@@ -23311,8 +23323,9 @@
         }
       },
       "2ee966d4770c522f240f": {
-        "latest_transition_id": "c993e87c2dc1d9aff7e2",
+        "latest_transition_id": "aca1d2f9c34f5a8b4440",
         "occurrences": {
+          "aca1d2f9c34f5a8b4440": 1,
           "c993e87c2dc1d9aff7e2": 1
         }
       },
@@ -23373,6 +23386,12 @@
           "ba499295bcfcc8416cad": 1,
           "cd435cadd203ae0de026": 1,
           "e83b0dddb28e9db81362": 1
+        }
+      },
+      "327c891959bf90c7d79d": {
+        "latest_transition_id": "e8c09a9967325db1f0cd",
+        "occurrences": {
+          "e8c09a9967325db1f0cd": 1
         }
       },
       "3472e06c58d5c748d1c4": {
@@ -24091,7 +24110,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "6227a0c22b54d56023ba",
+        "latest_transition_id": "5c20f0edda09e470953e",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24113,6 +24132,7 @@
           "5852ab5ce4e4d11561b4": 1,
           "5b1256866a47d8460340": 1,
           "5b971d419ee7bb62b9a0": 1,
+          "5c20f0edda09e470953e": 1,
           "5f2bd18453dc87008d58": 1,
           "5ff54655f7197bc32812": 1,
           "6227a0c22b54d56023ba": 1,
@@ -25137,6 +25157,12 @@
         "latest_transition_id": "5df07366201787689e6d",
         "occurrences": {
           "5df07366201787689e6d": 1
+        }
+      },
+      "b57e05e7a6d8c168779d": {
+        "latest_transition_id": "b0415a77ec31ce0ad116",
+        "occurrences": {
+          "b0415a77ec31ce0ad116": 1
         }
       },
       "b5d642f11a444107199a": {

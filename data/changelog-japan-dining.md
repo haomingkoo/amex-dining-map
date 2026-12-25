@@ -732,3 +732,14 @@ Source: `data/japan-restaurants.json`
 - **Removed (2)**
   - Tempura Yamanoue Ginza / Tokyo
   - Tempura Yamanoue Roppongi / Tokyo
+
+<!-- source-change:5d0555c8bbf69775e27929562d2d80409512099b06e1354f3327835e3b15cb28 -->
+## 2026-12-25 01:07 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Added (2)**
+  - Hiroo Obata / Tokyo
+  - Hyakuyaku / Tokyo
+- **Removed (1)**
+  - Hinabe Mita / Tokyo
