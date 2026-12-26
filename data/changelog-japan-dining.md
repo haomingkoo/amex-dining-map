@@ -743,3 +743,11 @@ Source: `data/japan-restaurants.json`
   - Hyakuyaku / Tokyo
 - **Removed (1)**
   - Hinabe Mita / Tokyo
+
+<!-- source-change:2bd8d9f9fce9f8a9edc2b8505e1dea45af0d6e4787927587c719b9c7e75f90ce -->
+## 2026-12-26 00:52 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Added (1)**
+  - Gion Matayoshi  / Kyoto
