@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:04:01Z",
+  "updated_at": "2026-12-26T00:06:18Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-26T00:06:18Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2882/2887 (99.8%), 5 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2886/2887 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "2882/2887 (99.8%), 5 unavailable",
+          "after": "2886/2887 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "17ae254ea6089a6c98ab",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "e7147ffc7e10ff79e6d2"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -13029,41 +13062,6 @@
       "owner_delivery_recorded_at": "2026-11-15T17:46:53Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-15T17:16:41Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "28/30 (93.3%), 2 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "7955007d04085329c68d",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 3,
-      "id": "0df7eba391ee48ef30e3",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-15T17:16:43Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24124,7 +24122,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "1857bd33a6b1aae25b44",
+        "latest_transition_id": "17ae254ea6089a6c98ab",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24132,6 +24130,7 @@
           "100e3ae7acd0b039fde0": 1,
           "141fb2ff2e46935a0c7e": 1,
           "178d9adfea61af742442": 1,
+          "17ae254ea6089a6c98ab": 1,
           "1857bd33a6b1aae25b44": 1,
           "28926c4025a7e045954e": 1,
           "2e0896223097482f8813": 1,
