@@ -1,7 +1,87 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:36:59Z",
+  "updated_at": "2026-12-27T13:39:16Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_updated",
+      "subject": "Global Dining source",
+      "detected_at": "2026-12-27T13:39:16Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1787
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Mapped count": 1789
+        }
+      },
+      "changes": [
+        {
+          "field": "Mapped count",
+          "before": 1787,
+          "after": 1789
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "3c1b256da80d5f628037",
+      "stream_id": "128d0d698ba4426680b0",
+      "occurrence": 1,
+      "id": "6c0b7733219043463385"
+    },
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_recovered",
+      "subject": "Global Dining",
+      "detected_at": "2026-12-27T13:39:16Z",
+      "status": "published",
+      "before": {
+        "state": "stale",
+        "fields": {
+          "Source state": "stale",
+          "Freshness": "stale",
+          "Stale records": 1
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Source state": "current",
+          "Freshness": "current",
+          "Stale records": 0
+        }
+      },
+      "changes": [
+        {
+          "field": "Source state",
+          "before": "stale",
+          "after": "current"
+        },
+        {
+          "field": "Freshness",
+          "before": "stale",
+          "after": "current"
+        },
+        {
+          "field": "Stale records",
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "9ac25d1b23ff1ae79b95",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "0b891b88d4e2eb50f3b9"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -12943,90 +13023,6 @@
       "owner_delivery_recorded_at": "2026-11-19T21:28:58Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-19T20:58:45Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "29/30 (96.7%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "abc5f68ce401cddb4414",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "e1ae47cfd3e5c8d39889",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-19T20:58:48Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_recovered",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-11-18T11:36:49Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Source state": "mixed_age",
-          "Freshness": "mixed_age",
-          "Stale records": 1
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Stale records": 0
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "mixed_age",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "mixed_age",
-          "after": "current"
-        },
-        {
-          "field": "Stale records",
-          "before": 1,
-          "after": 0
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "1f8ff4070cf35b4b4a5f",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 3,
-      "id": "8d92a6503efcf0bf6013",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-18T11:36:52Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -22765,10 +22761,11 @@
         }
       },
       "128d0d698ba4426680b0": {
-        "latest_transition_id": "64143330ed2dd94d68ef",
+        "latest_transition_id": "3c1b256da80d5f628037",
         "occurrences": {
           "169e0a4cd65f0463852d": 1,
           "2c530516e501263f7cdd": 1,
+          "3c1b256da80d5f628037": 1,
           "44a7b1e2dc2c865eba80": 1,
           "48bcef3cd18468ae27c1": 1,
           "4cadef5f63f5acf8dfcf": 1,
@@ -25517,12 +25514,13 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "4b42774225bdeb407c7d",
+        "latest_transition_id": "9ac25d1b23ff1ae79b95",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
           "4b42774225bdeb407c7d": 1,
+          "9ac25d1b23ff1ae79b95": 1,
           "a20ff02a298973b75640": 1,
           "c81c7287d14a3f1082ae": 1,
           "ce56851cf9646f5c6d61": 1,
