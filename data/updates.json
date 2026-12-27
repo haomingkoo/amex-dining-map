@@ -1,7 +1,101 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:37:46Z",
+  "updated_at": "2026-12-27T13:06:54Z",
   "updates": [
+    {
+      "program": "Plat Stay",
+      "program_id": "plat-stay",
+      "route": "#/stays",
+      "kind": "source_stale",
+      "subject": "Plat Stay",
+      "detected_at": "2026-12-27T13:06:54Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Source state": "current",
+          "Freshness": "current",
+          "Stale records": 0
+        }
+      },
+      "after": {
+        "state": "stale",
+        "fields": {
+          "Source state": "stale",
+          "Freshness": "stale",
+          "Stale records": 1
+        }
+      },
+      "changes": [
+        {
+          "field": "Source state",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Freshness",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Stale records",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/platstay.pdf?extlink=SG",
+      "transition_id": "06d66f94fa73a9e62815",
+      "stream_id": "81f43cf088be994e2ef7",
+      "occurrence": 1,
+      "id": "fd013b92c538da806021"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_stale",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-27T13:06:54Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Source state": "current",
+          "Freshness": "current",
+          "Stale records": 0
+        }
+      },
+      "after": {
+        "state": "stale",
+        "fields": {
+          "Source state": "stale",
+          "Freshness": "stale",
+          "Stale records": 1
+        }
+      },
+      "changes": [
+        {
+          "field": "Source state",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Freshness",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Stale records",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "df7a689c32e730fbcfc0",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 1,
+      "id": "70d4961c7e090e2fa117"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -12938,90 +13032,6 @@
       "id": "5c8a1bf93b60b982a98f"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-11-18T03:00:27Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3040/3042 (99.9%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3039/3042 (99.9%), 3 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3040/3042 (99.9%), 2 unavailable",
-          "after": "3039/3042 (99.9%), 3 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "178d9adfea61af742442",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "90e43bea2aa1c1508645",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-18T03:00:31Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "renamed",
-      "subject": "FRANK's / Düsseldorf",
-      "detected_at": "2026-11-18T03:00:26Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Mbassy",
-          "Country": "Germany",
-          "Region": "Düsseldorf",
-          "City": "Düsseldorf",
-          "Address": "Ratinger Straße 9, Düsseldorf, 40213, Germany",
-          "Cuisine": [
-            "International"
-          ]
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "FRANK's",
-          "Country": "Germany",
-          "Region": "Düsseldorf",
-          "City": "Düsseldorf",
-          "Address": "Ratinger Straße 9, Düsseldorf, 40213, Germany",
-          "Cuisine": [
-            "International"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Name",
-          "before": "Mbassy",
-          "after": "FRANK's"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "80d67ce45de79cc7466e",
-      "stream_id": "cc9bc61aee18460f92a2",
-      "occurrence": 1,
-      "id": "b32cc415abf9203c5740",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-18T03:00:31Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23186,7 +23196,7 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "ccaf4e04fbe0ef6574f5",
+        "latest_transition_id": "df7a689c32e730fbcfc0",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
           "0467ec48888ddc05f817": 1,
@@ -23208,7 +23218,8 @@
           "cdfbe28dacbf07f6a9fe": 2,
           "d313fd2974456f7523f0": 1,
           "da668e638e0d5b19646c": 1,
-          "ddbfe5f24e0ab00155ba": 1
+          "ddbfe5f24e0ab00155ba": 1,
+          "df7a689c32e730fbcfc0": 1
         }
       },
       "2926baa1a93893717a1c": {
@@ -24296,6 +24307,12 @@
         "latest_transition_id": "47c8d0bc48db48aa7f8f",
         "occurrences": {
           "47c8d0bc48db48aa7f8f": 1
+        }
+      },
+      "81f43cf088be994e2ef7": {
+        "latest_transition_id": "06d66f94fa73a9e62815",
+        "occurrences": {
+          "06d66f94fa73a9e62815": 1
         }
       },
       "824c900fbdb15e0b8695": {
