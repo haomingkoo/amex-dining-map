@@ -1,7 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:17:07Z",
+  "updated_at": "2026-12-27T13:36:56Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_stale",
+      "subject": "Global Dining",
+      "detected_at": "2026-12-27T13:36:56Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Source state": "current",
+          "Freshness": "current",
+          "Stale records": 0
+        }
+      },
+      "after": {
+        "state": "stale",
+        "fields": {
+          "Source state": "stale",
+          "Freshness": "stale",
+          "Stale records": 1
+        }
+      },
+      "changes": [
+        {
+          "field": "Source state",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Freshness",
+          "before": "current",
+          "after": "stale"
+        },
+        {
+          "field": "Stale records",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "4b42774225bdeb407c7d",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "a9c0e00c5915d667ffb7"
+    },
     {
       "program": "Plat Stay",
       "program_id": "plat-stay",
@@ -12978,41 +13025,6 @@
       "owner_delivery_recorded_at": "2026-11-18T11:36:52Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-11-18T03:11:00Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3039/3042 (99.9%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3040/3043 (99.9%), 3 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3039/3042 (99.9%), 3 unavailable",
-          "after": "3040/3043 (99.9%), 3 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "4c887f899d62011487aa",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "dc46daa3dd1ac3733726",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-18T03:11:02Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -25503,11 +25515,12 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "441ea4d4f5e408083727",
+        "latest_transition_id": "4b42774225bdeb407c7d",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
+          "4b42774225bdeb407c7d": 1,
           "a20ff02a298973b75640": 1,
           "c81c7287d14a3f1082ae": 1,
           "ce56851cf9646f5c6d61": 1,
