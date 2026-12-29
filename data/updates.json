@@ -1,7 +1,351 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:39:20Z",
+  "updated_at": "2026-12-29T03:31:32Z",
   "updates": [
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Japan Dining",
+      "detected_at": "2026-12-29T03:31:32Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "886/886 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "884/884 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "886/886 (100%), 0 unavailable",
+          "after": "884/884 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "0467ec48888ddc05f817",
+      "stream_id": "2815ef390a27dbc3e9e6",
+      "occurrence": 2,
+      "id": "a3405e0c1ead1a6aa4dc"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/japan/top",
+      "kind": "source_health_changed",
+      "subject": "Tabelog ratings",
+      "detected_at": "2026-12-29T03:31:32Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "762/886 (86%), 124 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "761/884 (86.1%), 123 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "762/886 (86%), 124 unavailable",
+          "after": "761/884 (86.1%), 123 unavailable"
+        }
+      ],
+      "source_url": "https://tabelog.com/en/",
+      "transition_id": "12bfd921081738c6af51",
+      "stream_id": "1343644c36ca05961a55",
+      "occurrence": 1,
+      "id": "620b969fffb0942e313e"
+    },
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2026-12-29T03:31:32Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2887/2888 (100%), 1 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2885/2886 (100%), 1 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "2887/2888 (100%), 1 unavailable",
+          "after": "2885/2886 (100%), 1 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "b1f4b1e7e4d0fa399bef",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "59be208270a0934434b0"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "added",
+      "subject": "Tempura Yamanoue Roppongi / Tokyo",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Tempura Yamanoue Roppongi",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Akasaka",
+          "Address": "3F, Tokyo Midtown Galleria Garden Terrace, 9-7-4, Akasaka, Minato-ku, Tokyo",
+          "Cuisine": [
+            "Tempura"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244993/",
+      "transition_id": "61c8b9e7aa3fa377f203",
+      "stream_id": "95986304da634cadefd2",
+      "occurrence": 1,
+      "id": "c76563df48a2525e247c"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Nakameguro Iguchi Agaru Ebisu / Tokyo",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Nakameguro Iguchi Agaru Ebisu",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Higashi",
+          "Address": "5F, 3-25-6, Higashi, Shibuya-ku, Tokyo",
+          "Cuisine": [
+            "Tempura"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/245709/",
+      "transition_id": "f08538ec2a31a3ad1486",
+      "stream_id": "3f693f47c53412ada067",
+      "occurrence": 1,
+      "id": "8e25769a2e62930317d5"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "details_updated",
+      "subject": "Unagi Yondaime Kikukawa  Global Gate Branch / Nagoya",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Unagi Yondaime Kikukawa",
+          "Country": "Japan",
+          "Region": "Chubu/Tokai/Karuizawa",
+          "City": "Nagoya",
+          "District": "Hiraikecho",
+          "Address": "3F, Global Gate, 4, Hiraikecho, Nakamura-ku, Nagoya-shi, Aichi",
+          "Cuisine": [
+            "Japanese, Kaiseki, Washoku"
+          ]
+        }
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Unagi Yondaime Kikukawa  Global Gate Branch",
+          "Country": "Japan",
+          "Region": "Chubu/Tokai/Karuizawa",
+          "City": "Nagoya",
+          "District": "Hiraikecho",
+          "Address": "3F, Global Gate, 4, Hiraikecho, Nakamura-ku, Nagoya-shi, Aichi",
+          "Cuisine": [
+            "Japanese, Kaiseki, Washoku"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Name",
+          "before": "Unagi Yondaime Kikukawa",
+          "after": "Unagi Yondaime Kikukawa  Global Gate Branch"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/244478/",
+      "transition_id": "e67a4ff3eceb53f38f07",
+      "stream_id": "d466ef5b6ecb7ae92ad8",
+      "occurrence": 1,
+      "id": "78e8f0eadc3f5f98a1ae"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "source_updated",
+      "subject": "Japan Dining source",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Record count": 886,
+          "Mapped count": 886
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Record count": 884,
+          "Mapped count": 884
+        }
+      },
+      "changes": [
+        {
+          "field": "Record count",
+          "before": 886,
+          "after": 884
+        },
+        {
+          "field": "Mapped count",
+          "before": 886,
+          "after": 884
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/",
+      "transition_id": "b4a0e4228e34ad6f4a46",
+      "stream_id": "144a07273fbc23853124",
+      "occurrence": 2,
+      "id": "4719d183e63c3556e20b"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Sasuga Le Kura / Tokyo",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Sasuga Le Kura",
+          "Country": "Japan",
+          "Region": "Tokyo",
+          "City": "Tokyo",
+          "District": "Ginza",
+          "Address": "6F, 8-7-7, Ginza, Chuo-ku, Tokyo",
+          "Cuisine": [
+            "Soba"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/243864/",
+      "transition_id": "37887a67aa42d469465f",
+      "stream_id": "582727fd8f353b292e30",
+      "occurrence": 1,
+      "id": "34fb26dd3a90d37504dc"
+    },
+    {
+      "program": "Japan Dining",
+      "program_id": "japan-dining",
+      "route": "#/dining/japan/top",
+      "kind": "removed",
+      "subject": "Tatsuki / Kyoto",
+      "detected_at": "2026-12-29T03:31:30Z",
+      "status": "published",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Tatsuki",
+          "Country": "Japan",
+          "Region": "Kyoto/Osaka/Nara",
+          "City": "Kyoto",
+          "District": "Kitashirakawa Kubotacho",
+          "Address": "1F, 16-1, Kitashirakawa Kubotacho, Sakyo-ku, Kyoto-shi, Kyoto",
+          "Cuisine": [
+            "French"
+          ]
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Listed",
+          "after": "Not listed"
+        }
+      ],
+      "source_url": "https://pocket-concierge.jp/en/restaurants/243918/",
+      "transition_id": "a859a4b6725318b065e0",
+      "stream_id": "6f146dd8fbce2b27b0b3",
+      "occurrence": 1,
+      "id": "34a96d76bd5d301ce8ea"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -12699,334 +13043,6 @@
       "owner_delivery_recorded_at": "2026-11-20T20:57:03Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-20T20:16:32Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "27/30 (90%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "27/30 (90%), 3 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "eae8da581c4bb3e673e9",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "b0483d0f06b510c5be51",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T20:16:35Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-20T19:46:25Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "27/30 (90%), 3 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "28/30 (93.3%), 2 unavailable",
-          "after": "27/30 (90%), 3 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "82b2e7b7246bf6ce7003",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "ec2e2876468b890deea1",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T19:46:28Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-20T19:16:21Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "28/30 (93.3%), 2 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "30/30 (100%), 0 unavailable",
-          "after": "28/30 (93.3%), 2 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "7955007d04085329c68d",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 4,
-      "id": "dbd0e0c66b7e9dede099",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T19:16:24Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Japan Dining",
-      "detected_at": "2026-11-20T02:06:19Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "885/885 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "886/886 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "885/885 (100%), 0 unavailable",
-          "after": "886/886 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "ccaf4e04fbe0ef6574f5",
-      "stream_id": "2815ef390a27dbc3e9e6",
-      "occurrence": 1,
-      "id": "fdab4bc74a53e0e7cf35",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T02:06:26Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-11-20T02:06:19Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "775/885 (87.6%), 110 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "775/886 (87.5%), 111 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "775/885 (87.6%), 110 unavailable",
-          "after": "775/886 (87.5%), 111 unavailable"
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "4a5039dd594e91ff2d6c",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 1,
-      "id": "b6422814f815c7660a16",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T02:06:26Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-11-20T02:06:19Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3040/3043 (99.9%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3040/3044 (99.9%), 4 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3040/3043 (99.9%), 3 unavailable",
-          "after": "3040/3044 (99.9%), 4 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "a574da6037c9a17bef1e",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "9ac2009a3ffbd8268a3d",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T02:06:26Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-11-20T02:06:17Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 885,
-          "Mapped count": 885
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 886,
-          "Mapped count": 886
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 885,
-          "after": 886
-        },
-        {
-          "field": "Mapped count",
-          "before": 885,
-          "after": 886
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "7675a411661b7d30f2bc",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "eb3742b1f188cdbdcb05",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-20T02:06:26Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": "RODEO & Cafe SHIBUYA / Tokyo",
-      "detected_at": "2026-11-20T02:06:17Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "RODEO & Cafe SHIBUYA",
-          "Country": "Japan",
-          "Region": "Tokyo",
-          "City": "Tokyo",
-          "District": "Udagawacho",
-          "Address": "35-1, Udagawacho, Shibuya-ku, Tokyo",
-          "Cuisine": [
-            "Italian"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245708/",
-      "transition_id": "876c71d027c94a9a67d9",
-      "stream_id": "cfc591fecaf419292230",
-      "occurrence": 1,
-      "id": "55628c79b81ad8233c59",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-20T02:06:26Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-19T21:28:55Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "b0c3ecbebd8a125011a0",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 2,
-      "id": "6f00d3e64c579bfcab6e",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-19T21:28:58Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -22788,9 +22804,10 @@
         }
       },
       "1343644c36ca05961a55": {
-        "latest_transition_id": "630ca4ff4c037ac2f52c",
+        "latest_transition_id": "12bfd921081738c6af51",
         "occurrences": {
           "0f965c88d6a411cb4293": 1,
+          "12bfd921081738c6af51": 1,
           "18bdc569ef02dcd73162": 1,
           "1f8ff4070cf35b4b4a5f": 3,
           "23a12308d3e302600301": 1,
@@ -22841,7 +22858,7 @@
         }
       },
       "144a07273fbc23853124": {
-        "latest_transition_id": "7675a411661b7d30f2bc",
+        "latest_transition_id": "b4a0e4228e34ad6f4a46",
         "occurrences": {
           "0d2c70320c797e6dcd2f": 1,
           "1427ce486e6c391887fb": 2,
@@ -22871,7 +22888,7 @@
           "a8d8ccc3568ee52a7f4f": 1,
           "a8f7a2ed48f9d90d9e51": 1,
           "af1745554b2845798fab": 1,
-          "b4a0e4228e34ad6f4a46": 1,
+          "b4a0e4228e34ad6f4a46": 2,
           "bd4f80b3983c999c7a1d": 1,
           "c4c393198d45989a97ea": 1,
           "cad2db3c1df050a555fb": 1,
@@ -23229,10 +23246,10 @@
         }
       },
       "2815ef390a27dbc3e9e6": {
-        "latest_transition_id": "76e21c493c0582d401e5",
+        "latest_transition_id": "0467ec48888ddc05f817",
         "occurrences": {
           "023dbb9237dd583b8431": 1,
-          "0467ec48888ddc05f817": 1,
+          "0467ec48888ddc05f817": 2,
           "11435a1feecb65828272": 1,
           "2895413af2cfdf788408": 1,
           "292cf440ffcd6068a4bb": 2,
@@ -23553,9 +23570,10 @@
         }
       },
       "3f693f47c53412ada067": {
-        "latest_transition_id": "2f61ad62ef5271d39de1",
+        "latest_transition_id": "f08538ec2a31a3ad1486",
         "occurrences": {
-          "2f61ad62ef5271d39de1": 1
+          "2f61ad62ef5271d39de1": 1,
+          "f08538ec2a31a3ad1486": 1
         }
       },
       "3feaff7a3c4f83361557": {
@@ -23790,6 +23808,12 @@
         "latest_transition_id": "944d6a8d3fc13d04869e",
         "occurrences": {
           "944d6a8d3fc13d04869e": 1
+        }
+      },
+      "582727fd8f353b292e30": {
+        "latest_transition_id": "37887a67aa42d469465f",
+        "occurrences": {
+          "37887a67aa42d469465f": 1
         }
       },
       "59535172f8dddd34785d": {
@@ -24031,6 +24055,12 @@
           "1baa70063319f6d5cb99": 1
         }
       },
+      "6f146dd8fbce2b27b0b3": {
+        "latest_transition_id": "a859a4b6725318b065e0",
+        "occurrences": {
+          "a859a4b6725318b065e0": 1
+        }
+      },
       "6f1909ac670481cad966": {
         "latest_transition_id": "e01d9bc3e29904d9b66d",
         "occurrences": {
@@ -24128,7 +24158,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "44695efecb78bcd67563",
+        "latest_transition_id": "b1f4b1e7e4d0fa399bef",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24180,6 +24210,7 @@
           "a7bf359693c9e37306d3": 1,
           "afda6b9f36b851b6cdf5": 1,
           "b0e8e0b67a7b8ca47adc": 1,
+          "b1f4b1e7e4d0fa399bef": 1,
           "b2749eb91b5924bd6997": 1,
           "b44d131b94b299508328": 1,
           "b5dbad0d11172040bbc4": 1,
@@ -24650,8 +24681,9 @@
         }
       },
       "95986304da634cadefd2": {
-        "latest_transition_id": "9152f04fc66498670faa",
+        "latest_transition_id": "61c8b9e7aa3fa377f203",
         "occurrences": {
+          "61c8b9e7aa3fa377f203": 1,
           "9152f04fc66498670faa": 1
         }
       },
@@ -25553,6 +25585,12 @@
         "latest_transition_id": "4c91d7e7b90682dcd406",
         "occurrences": {
           "4c91d7e7b90682dcd406": 1
+        }
+      },
+      "d466ef5b6ecb7ae92ad8": {
+        "latest_transition_id": "e67a4ff3eceb53f38f07",
+        "occurrences": {
+          "e67a4ff3eceb53f38f07": 1
         }
       },
       "d4df4990464c73506a2b": {

@@ -751,3 +751,15 @@ Source: `data/japan-restaurants.json`
 
 - **Added (1)**
   - Gion Matayoshi  / Kyoto
+
+<!-- source-change:6037c9188157f7beb74ad0b29153c26f760cf89e236f73738f232bf9cacd100c -->
+## 2026-12-29 03:31 UTC — Japan Dining
+
+Source: `data/japan-restaurants.json`
+
+- **Added (1)**
+  - Tempura Yamanoue Roppongi / Tokyo
+- **Removed (3)**
+  - Nakameguro Iguchi Agaru Ebisu / Tokyo
+  - Sasuga Le Kura / Tokyo
+  - Tatsuki / Kyoto
