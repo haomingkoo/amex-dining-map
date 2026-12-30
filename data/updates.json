@@ -1,7 +1,86 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:55:31Z",
+  "updated_at": "2026-12-30T02:25:49Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_updated",
+      "subject": "Table for Two source",
+      "detected_at": "2026-12-30T02:25:49Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Booking-project venue count": 30,
+          "Booking-project membership fingerprint": "d09dc0f4f7db",
+          "Reviewed venues missing from booking project": [
+            "Capitol Bistro. Bar. Patisserie",
+            "HighHouse",
+            "Kuriya Dining"
+          ],
+          "Centurion booking-project venue count": 39,
+          "Centurion booking-project membership fingerprint": "c43b84846925"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Booking-project venue count": 29,
+          "Booking-project membership fingerprint": "a66d99d9ddca",
+          "Reviewed venues missing from booking project": [
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Kuriya Dining"
+          ],
+          "Centurion booking-project venue count": 38,
+          "Centurion booking-project membership fingerprint": "c962e33c1c63"
+        }
+      },
+      "changes": [
+        {
+          "field": "Booking-project venue count",
+          "before": 30,
+          "after": 29
+        },
+        {
+          "field": "Booking-project membership fingerprint",
+          "before": "d09dc0f4f7db",
+          "after": "a66d99d9ddca"
+        },
+        {
+          "field": "Reviewed venues missing from booking project",
+          "before": [
+            "Capitol Bistro. Bar. Patisserie",
+            "HighHouse",
+            "Kuriya Dining"
+          ],
+          "after": [
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Kuriya Dining"
+          ]
+        },
+        {
+          "field": "Centurion booking-project venue count",
+          "before": 39,
+          "after": 38
+        },
+        {
+          "field": "Centurion booking-project membership fingerprint",
+          "before": "c43b84846925",
+          "after": "c962e33c1c63"
+        }
+      ],
+      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
+      "transition_id": "8c6283669ef9ddc68370",
+      "stream_id": "5a285967ca2795c90124",
+      "occurrence": 1,
+      "id": "825268f39341b3a20c17"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -7519,7 +7598,7 @@
       "kind": "source_updated",
       "subject": "Table for Two source",
       "detected_at": "2026-12-19T01:03:02Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -7543,7 +7622,9 @@
       "transition_id": "3ef5b3601fcb3f6b084c",
       "stream_id": "5a285967ca2795c90124",
       "occurrence": 1,
-      "id": "d6b6a35ca436bea08c0e"
+      "id": "d6b6a35ca436bea08c0e",
+      "reviewed_at": "2026-12-30T02:25:49Z",
+      "review_note": "Superseded by 825268f39341b3a20c17 before review."
     },
     {
       "program": "Love Dining",
@@ -13024,41 +13105,6 @@
       "id": "a30c0a04974d765f8caa",
       "owner_delivery_state": "withheld",
       "owner_delivery_recorded_at": "2026-11-21T12:18:08Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-20T21:31:51Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "29/30 (96.7%), 1 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "29/30 (96.7%), 1 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "b0c3ecbebd8a125011a0",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 3,
-      "id": "18d7f52933ec353a8f7c",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-20T21:31:54Z"
     },
     {
       "program": "Love Dining",
@@ -23848,7 +23894,7 @@
         }
       },
       "5a285967ca2795c90124": {
-        "latest_transition_id": "3ef5b3601fcb3f6b084c",
+        "latest_transition_id": "8c6283669ef9ddc68370",
         "occurrences": {
           "18e8346ba04e1a20376e": 1,
           "2f8d30abd846b97eaa07": 1,
@@ -23857,6 +23903,7 @@
           "3ff80c44f12b2c1a3d01": 1,
           "41ca6e1d50b46b15bb7b": 1,
           "725f4d41dd42c33eadb5": 1,
+          "8c6283669ef9ddc68370": 1,
           "aae13d8b3c34600d67a9": 1,
           "b0e77ed5ae4bc3744268": 1,
           "b52d191286d1bfb2d8cf": 1,
