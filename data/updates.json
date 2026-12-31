@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:29:31Z",
+  "updated_at": "2026-12-31T07:59:44Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two availability",
+      "detected_at": "2026-12-31T07:59:44Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "23/29 (79.3%), 6 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "24/29 (82.8%), 5 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "23/29 (79.3%), 6 unavailable",
+          "after": "24/29 (82.8%), 5 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "64e86e953709a50509f0",
+      "stream_id": "fc99e227ed6c0a00a6cd",
+      "occurrence": 1,
+      "id": "53f0f5536e58f8ad3e50"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -13026,47 +13059,6 @@
       "stream_id": "a31bc13295e45d38eefe",
       "occurrence": 1,
       "id": "dfd2f81fa8951e36dc83",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": "Sushi no Izumi / Fujisawa",
-      "detected_at": "2026-11-24T05:09:23Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Sushi no Izumi",
-          "Country": "Japan",
-          "Region": "Yokohama/Kawasaki",
-          "City": "Fujisawa",
-          "District": "Kugenumaishigami",
-          "Address": "102, 1-2-18, Kugenumaishigami, Fujisawa-shi, Kanagawa",
-          "Cuisine": [
-            "Sushi"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245727/",
-      "transition_id": "b36360d7f96f7c2d22a2",
-      "stream_id": "d0ccae9a13b621a46d21",
-      "occurrence": 1,
-      "id": "c59cd9f79357bb4ceb91",
       "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
     },
@@ -26130,7 +26122,7 @@
         }
       },
       "fc99e227ed6c0a00a6cd": {
-        "latest_transition_id": "e2f0479e4fe13ad40f1e",
+        "latest_transition_id": "64e86e953709a50509f0",
         "occurrences": {
           "04d5cfacf701422a287e": 10,
           "093e9a40b7d75a526207": 5,
@@ -26145,6 +26137,7 @@
           "406de8f53c2bcdade09a": 1,
           "41dbef8fd2f8abb8925c": 1,
           "454aaa1448de69137bdf": 2,
+          "64e86e953709a50509f0": 1,
           "69ee8827e7535e6e03ce": 8,
           "6ba961eb0afc692e2138": 12,
           "71b133a447e4d841e9e7": 1,
