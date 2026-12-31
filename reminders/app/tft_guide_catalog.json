@@ -12,8 +12,8 @@
   "release_source": {
     "source": "data/table-for-two-release-history.json",
     "project": "AMEXPlatSG",
-    "updated_at": "2026-12-30T16:21:10+00:00",
-    "observation_count": 7616
+    "updated_at": "2026-12-31T10:11:30+00:00",
+    "observation_count": 7623
   },
   "eligibility_source": {
     "terms_url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/TableforTwo-Plat-TnCs.pdf",
@@ -5344,25 +5344,25 @@
       "release_patterns": [
         {
           "meal": "Dinner",
-          "observation_count": 155,
-          "median_lead_days": 63.0,
+          "observation_count": 159,
+          "median_lead_days": 64.0,
           "lead_days_min": 3,
           "lead_days_max": 90,
           "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.41,
+          "typical_time_observation_share": 0.4,
           "confidence": "high",
-          "latest_observation_at": "2026-12-28T04:05:35Z"
+          "latest_observation_at": "2026-12-31T10:11:30Z"
         },
         {
           "meal": "Lunch",
-          "observation_count": 136,
-          "median_lead_days": 63.0,
+          "observation_count": 139,
+          "median_lead_days": 64.0,
           "lead_days_min": 4,
           "lead_days_max": 90,
           "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.43,
+          "typical_time_observation_share": 0.42,
           "confidence": "high",
-          "latest_observation_at": "2026-12-28T07:17:41Z"
+          "latest_observation_at": "2026-12-31T10:11:30Z"
         }
       ],
       "explorer_route": "#/table-for-two?venue=tft-oso-ristorante",
@@ -5386,7 +5386,7 @@
         "observed_meals": [
           {
             "meal": "Lunch",
-            "dates_seen": 136,
+            "dates_seen": 139,
             "days": [
               "Mon",
               "Tue",
@@ -5405,7 +5405,7 @@
           },
           {
             "meal": "Dinner",
-            "dates_seen": 155,
+            "dates_seen": 159,
             "days": [
               "Mon",
               "Tue",
@@ -5516,8 +5516,8 @@
         ]
       },
       "release": {
-        "new_dates": 291,
-        "precise_sightings": 278,
+        "new_dates": 298,
+        "precise_sightings": 285,
         "hour_counts": [
           26,
           0,
@@ -5537,7 +5537,7 @@
           1,
           0,
           0,
-          0,
+          7,
           0,
           0,
           0,
@@ -5575,28 +5575,28 @@
           7,
           1,
           0,
-          0
+          7
         ],
         "meals": [
           {
             "meal": "Lunch",
-            "new_dates": 136,
+            "new_dates": 139,
             "rolling_lead_days": null,
             "lead_share": 0.23,
-            "precise_sightings": 131,
+            "precise_sightings": 134,
             "time_of_day": null,
-            "last_new_date_at": "2026-12-28T07:17:41Z",
-            "quiet_days": 3
+            "last_new_date_at": "2026-12-31T10:11:30Z",
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
-            "new_dates": 155,
+            "new_dates": 159,
             "rolling_lead_days": null,
             "lead_share": 0.24,
-            "precise_sightings": 147,
+            "precise_sightings": 151,
             "time_of_day": null,
-            "last_new_date_at": "2026-12-28T04:05:35Z",
-            "quiet_days": 3
+            "last_new_date_at": "2026-12-31T10:11:30Z",
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -5607,11 +5607,16 @@
           {
             "at": "2026-11-13T06:35:11Z",
             "dates": 90
+          },
+          {
+            "at": "2026-12-31T10:11:30Z",
+            "dates": 7
           }
         ],
         "lines": [
           "122 new dates appeared at once on 3 Sep.",
-          "90 new dates appeared at once on 13 Nov."
+          "90 new dates appeared at once on 13 Nov.",
+          "7 new dates appeared at once on 31 Dec."
         ],
         "best_time": null,
         "furthest_open_dates": {
