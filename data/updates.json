@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T02:44:15Z",
+  "updated_at": "2026-12-31T07:29:28Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two availability",
+      "detected_at": "2026-12-31T07:29:28Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "24/29 (82.8%), 5 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "23/29 (79.3%), 6 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "24/29 (82.8%), 5 unavailable",
+          "after": "23/29 (79.3%), 6 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "e2f0479e4fe13ad40f1e",
+      "stream_id": "fc99e227ed6c0a00a6cd",
+      "occurrence": 1,
+      "id": "801fdaabf1335c6cdc99"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -13032,47 +13065,6 @@
       "stream_id": "d0ccae9a13b621a46d21",
       "occurrence": 1,
       "id": "c59cd9f79357bb4ceb91",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": "Wagyu Matsushita Ginshotei / Osaka",
-      "detected_at": "2026-11-24T05:09:23Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Wagyu Matsushita Ginshotei",
-          "Country": "Japan",
-          "Region": "Kyoto/Osaka/Nara",
-          "City": "Osaka",
-          "District": "Sonezakishinchi",
-          "Address": "8F, 1-10-2, Sonezakishinchi, Kita-ku, Osaka-shi, Osaka",
-          "Cuisine": [
-            "Yakiniku"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245692/",
-      "transition_id": "07e1778f3bc6b4ab9c43",
-      "stream_id": "77d3baee40c0094a3cdf",
-      "occurrence": 1,
-      "id": "3bfb55fd6dca7f12c546",
       "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
     },
@@ -26136,7 +26128,7 @@
         }
       },
       "fc99e227ed6c0a00a6cd": {
-        "latest_transition_id": "8736ae90b285e0ed1708",
+        "latest_transition_id": "e2f0479e4fe13ad40f1e",
         "occurrences": {
           "04d5cfacf701422a287e": 10,
           "093e9a40b7d75a526207": 5,
@@ -26178,6 +26170,7 @@
           "c7cfc3c04579f67934f5": 1,
           "ca0fc3203aa0f55deed0": 1,
           "cf46f722226a6c11fef6": 2,
+          "e2f0479e4fe13ad40f1e": 1,
           "e80178cabd37915387ca": 10,
           "e827298af39c1f34d848": 2,
           "eae8da581c4bb3e673e9": 1,
