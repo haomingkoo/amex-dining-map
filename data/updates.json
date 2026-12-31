@@ -1,7 +1,142 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:42:26Z",
+  "updated_at": "2026-12-31T02:09:47Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "removed",
+      "subject": "Polo Bar Steakhouse",
+      "detected_at": "2026-12-31T02:09:47Z",
+      "status": "review_required",
+      "before": {
+        "state": "listed",
+        "fields": {
+          "Name": "Polo Bar Steakhouse",
+          "Category": "restaurant",
+          "Address": "2 Cook Street, Maxwell Reserve, Singapore 078857",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ],
+          "Menu file": "Polo-Bar-Steakhouse-Menu_Platinum.pdf",
+          "Menu version": "a05b63573380",
+          "Platinum menu file": "Polo-Bar-Steakhouse-Menu_Platinum.pdf",
+          "Platinum menu version": "a05b63573380",
+          "Centurion menu file": "Polo-Bar-Steakhouse-Menu_Centurion.pdf",
+          "Centurion menu version": "f39787a4d365"
+        }
+      },
+      "after": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "changes": [
+        {
+          "field": "AMEXPlatSG booking-project membership",
+          "before": "In project",
+          "after": "Not in project"
+        }
+      ],
+      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
+      "transition_id": "6808e7fcbae67082a213",
+      "stream_id": "a1163d6cd173bb8ccfc8",
+      "occurrence": 1,
+      "id": "9fa2c13a7c28e2026383"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_updated",
+      "subject": "Table for Two source",
+      "detected_at": "2026-12-31T02:09:47Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Booking-project venue count": 29,
+          "Booking-project membership fingerprint": "a66d99d9ddca",
+          "Reviewed venues missing from booking project": [
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Kuriya Dining"
+          ],
+          "Centurion booking-project venue count": 38,
+          "Centurion booking-project membership fingerprint": "c962e33c1c63"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Booking-project venue count": 24,
+          "Booking-project membership fingerprint": "4452facbd3e1",
+          "Reviewed venues missing from booking project": [
+            "Sarai",
+            "Colony",
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Latido",
+            "Kuriya Dining",
+            "15 Stamford Restaurant",
+            "Vineyard"
+          ],
+          "Centurion booking-project venue count": 33,
+          "Centurion booking-project membership fingerprint": "f5f59dd9f3b4"
+        }
+      },
+      "changes": [
+        {
+          "field": "Booking-project venue count",
+          "before": 29,
+          "after": 24
+        },
+        {
+          "field": "Booking-project membership fingerprint",
+          "before": "a66d99d9ddca",
+          "after": "4452facbd3e1"
+        },
+        {
+          "field": "Reviewed venues missing from booking project",
+          "before": [
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Kuriya Dining"
+          ],
+          "after": [
+            "Sarai",
+            "Colony",
+            "Capitol Bistro. Bar. Patisserie",
+            "Polo Bar Steakhouse",
+            "HighHouse",
+            "Latido",
+            "Kuriya Dining",
+            "15 Stamford Restaurant",
+            "Vineyard"
+          ]
+        },
+        {
+          "field": "Centurion booking-project venue count",
+          "before": 38,
+          "after": 33
+        },
+        {
+          "field": "Centurion booking-project membership fingerprint",
+          "before": "c962e33c1c63",
+          "after": "f5f59dd9f3b4"
+        }
+      ],
+      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
+      "transition_id": "5aae8bad65e7b38c7a08",
+      "stream_id": "5a285967ca2795c90124",
+      "occurrence": 1,
+      "id": "5777b416184e9c96f857"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -44,7 +179,7 @@
       "kind": "source_updated",
       "subject": "Table for Two source",
       "detected_at": "2026-12-30T02:25:49Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -114,7 +249,9 @@
       "transition_id": "8c6283669ef9ddc68370",
       "stream_id": "5a285967ca2795c90124",
       "occurrence": 1,
-      "id": "825268f39341b3a20c17"
+      "id": "825268f39341b3a20c17",
+      "reviewed_at": "2026-12-31T02:09:47Z",
+      "review_note": "Superseded by 5777b416184e9c96f857 before review."
     },
     {
       "program": "Table for Two",
@@ -12946,125 +13083,6 @@
       "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
     },
     {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-11-22T09:32:50Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 4,
-          "Coverage": "3040/3044 (99.9%), 4 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 3,
-          "Coverage": "3042/3044 (99.9%), 2 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Stale records",
-          "before": 4,
-          "after": 3
-        },
-        {
-          "field": "Coverage",
-          "before": "3040/3044 (99.9%), 4 unavailable",
-          "after": "3042/3044 (99.9%), 2 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "99a1e373ede7189a821f",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "c8f62b99e0a2a21bba5c",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-22T09:32:53Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_recovered",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-11-21T15:09:33Z",
-      "status": "published",
-      "before": {
-        "state": "failed",
-        "fields": {
-          "Source state": "failed",
-          "Freshness": "unavailable",
-          "Failures": "failed",
-          "Coverage": "0/0 (0%), 0 unavailable",
-          "Snapshot": "unavailable",
-          "Refresh attempt": "failure",
-          "Consecutive failures": 1
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Source state": "current",
-          "Freshness": "current",
-          "Failures": "clear",
-          "Coverage": "30/30 (100%), 0 unavailable",
-          "Snapshot": "current",
-          "Refresh attempt": "success",
-          "Consecutive failures": 0
-        }
-      },
-      "changes": [
-        {
-          "field": "Source state",
-          "before": "failed",
-          "after": "current"
-        },
-        {
-          "field": "Freshness",
-          "before": "unavailable",
-          "after": "current"
-        },
-        {
-          "field": "Failures",
-          "before": "failed",
-          "after": "clear"
-        },
-        {
-          "field": "Coverage",
-          "before": "0/0 (0%), 0 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        },
-        {
-          "field": "Snapshot",
-          "before": "unavailable",
-          "after": "current"
-        },
-        {
-          "field": "Refresh attempt",
-          "before": "failure",
-          "after": "success"
-        },
-        {
-          "field": "Consecutive failures",
-          "before": 1,
-          "after": 0
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "0d6284efb01d04cd73cb",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "fed7b580f59858ae46c4",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-11-21T15:09:35Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -23852,7 +23870,7 @@
         }
       },
       "5a285967ca2795c90124": {
-        "latest_transition_id": "8c6283669ef9ddc68370",
+        "latest_transition_id": "5aae8bad65e7b38c7a08",
         "occurrences": {
           "18e8346ba04e1a20376e": 1,
           "2f8d30abd846b97eaa07": 1,
@@ -23860,6 +23878,7 @@
           "3ef5b3601fcb3f6b084c": 1,
           "3ff80c44f12b2c1a3d01": 1,
           "41ca6e1d50b46b15bb7b": 1,
+          "5aae8bad65e7b38c7a08": 1,
           "725f4d41dd42c33eadb5": 1,
           "8c6283669ef9ddc68370": 1,
           "aae13d8b3c34600d67a9": 1,
@@ -24873,6 +24892,12 @@
         "latest_transition_id": "f51614a60213a630c248",
         "occurrences": {
           "f51614a60213a630c248": 1
+        }
+      },
+      "a1163d6cd173bb8ccfc8": {
+        "latest_transition_id": "6808e7fcbae67082a213",
+        "occurrences": {
+          "6808e7fcbae67082a213": 1
         }
       },
       "a117f6a3003d203a9cc9": {
