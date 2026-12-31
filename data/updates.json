@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T02:09:47Z",
+  "updated_at": "2026-12-31T02:44:13Z",
   "updates": [
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two availability",
+      "detected_at": "2026-12-31T02:44:13Z",
+      "status": "published",
+      "before": {
+        "state": "current",
+        "fields": {
+          "Coverage": "24/30 (80%), 6 unavailable"
+        }
+      },
+      "after": {
+        "state": "current",
+        "fields": {
+          "Coverage": "24/29 (82.8%), 5 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "24/30 (80%), 6 unavailable",
+          "after": "24/29 (82.8%), 5 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "8736ae90b285e0ed1708",
+      "stream_id": "fc99e227ed6c0a00a6cd",
+      "occurrence": 1,
+      "id": "f8fe56eb0a116b11433e"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -13038,47 +13071,6 @@
       "stream_id": "77d3baee40c0094a3cdf",
       "occurrence": 1,
       "id": "3bfb55fd6dca7f12c546",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "added",
-      "subject": "Teppanyaki Tamayura / Tokyo",
-      "detected_at": "2026-11-24T05:09:23Z",
-      "status": "published",
-      "before": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Teppanyaki Tamayura",
-          "Country": "Japan",
-          "Region": "Tokyo",
-          "City": "Tokyo",
-          "District": "Kamimeguro",
-          "Address": "3F, 1-26-1-317, Kamimeguro, Meguro-ku, Tokyo",
-          "Cuisine": [
-            "Steak, Teppanyaki"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Not listed",
-          "after": "Listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245694/",
-      "transition_id": "4998223ef15b78d19030",
-      "stream_id": "3d5f46259ff38bfcd607",
-      "occurrence": 1,
-      "id": "098bcb1aa247957a5afc",
       "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-11-24T05:09:32Z"
     },
@@ -26142,7 +26134,7 @@
         }
       },
       "fc99e227ed6c0a00a6cd": {
-        "latest_transition_id": "8e8f7ac051ca8989f23b",
+        "latest_transition_id": "8736ae90b285e0ed1708",
         "occurrences": {
           "04d5cfacf701422a287e": 10,
           "093e9a40b7d75a526207": 5,
@@ -26165,6 +26157,7 @@
           "7955007d04085329c68d": 4,
           "7a0c2ed47a14576abcae": 13,
           "82b2e7b7246bf6ce7003": 1,
+          "8736ae90b285e0ed1708": 1,
           "8e8e8636075131043839": 1,
           "8e8f7ac051ca8989f23b": 1,
           "90f667bd502eaa1ed26c": 2,
