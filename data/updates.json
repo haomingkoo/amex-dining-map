@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T02:02:36Z",
+  "updated_at": "2027-01-01T02:11:21Z",
   "updates": [
+    {
+      "program": "Love Dining",
+      "program_id": "love-dining",
+      "route": "#/love-dining",
+      "kind": "source_updated",
+      "subject": "Love Dining source",
+      "detected_at": "2027-01-01T02:11:21Z",
+      "status": "review_required",
+      "before": {
+        "state": "available",
+        "fields": {
+          "Restaurant T&C PDF hash": "c69b577b03af",
+          "Hotel T&C PDF hash": "3fbb54741bf4"
+        }
+      },
+      "after": {
+        "state": "available",
+        "fields": {
+          "Restaurant T&C PDF hash": "8703a4f31336",
+          "Hotel T&C PDF hash": "038031bb41c8"
+        }
+      },
+      "changes": [
+        {
+          "field": "Restaurant T&C PDF hash",
+          "before": "c69b577b03af",
+          "after": "8703a4f31336"
+        },
+        {
+          "field": "Hotel T&C PDF hash",
+          "before": "3fbb54741bf4",
+          "after": "038031bb41c8"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
+      "transition_id": "404c70707ed0d375ebfb",
+      "stream_id": "915d672147e8dd8f713f",
+      "occurrence": 1,
+      "id": "c59551ce500423cc6e08"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -12332,7 +12372,7 @@
       "kind": "source_updated",
       "subject": "Love Dining source",
       "detected_at": "2026-12-19T00:55:07Z",
-      "status": "review_required",
+      "status": "rejected",
       "before": {
         "state": "available",
         "fields": {
@@ -12377,7 +12417,9 @@
       "transition_id": "0dc399314c974ca43b3a",
       "stream_id": "915d672147e8dd8f713f",
       "occurrence": 1,
-      "id": "a5d9ae38c2ee24d1046f"
+      "id": "a5d9ae38c2ee24d1046f",
+      "reviewed_at": "2027-01-01T02:11:21Z",
+      "review_note": "Superseded by c59551ce500423cc6e08 before review."
     },
     {
       "program": "Love Dining",
@@ -13118,55 +13160,6 @@
       "stream_id": "69ea7edc12104cae25d1",
       "occurrence": 1,
       "id": "beabcf3d8efb69b30c9a",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-12-15T15:20:07Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-12-15T15:20:00Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 890,
-          "Mapped count": 890,
-          "City count": 98
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 888,
-          "Mapped count": 888,
-          "City count": 97
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 890,
-          "after": 888
-        },
-        {
-          "field": "Mapped count",
-          "before": 890,
-          "after": 888
-        },
-        {
-          "field": "City count",
-          "before": 98,
-          "after": 97
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "300f9d47a4bd7e39a658",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "3db23fd5cf6af24ddd38",
       "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-12-15T15:20:07Z"
     },
@@ -25103,13 +25096,14 @@
         }
       },
       "915d672147e8dd8f713f": {
-        "latest_transition_id": "0dc399314c974ca43b3a",
+        "latest_transition_id": "404c70707ed0d375ebfb",
         "occurrences": {
           "0a807dcdbcd85134cd5f": 1,
           "0dc399314c974ca43b3a": 1,
           "2c3e1d4065b1540f3cf7": 1,
           "2cdee60186655c54ee4e": 1,
           "3ff929d2fb97e0ab544e": 1,
+          "404c70707ed0d375ebfb": 1,
           "529bca112c6849717caa": 1,
           "6c45146661a55e6f2250": 1,
           "6f63ae9f62a99165ee34": 1,
