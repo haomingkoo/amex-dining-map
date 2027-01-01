@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:02:13Z",
+  "updated_at": "2027-01-01T14:33:42Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-01T14:33:42Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 3
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 4
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 3,
+          "after": 4
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "65f0d44a58e34917b40a",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "e05d49f7fe77c8dd205e"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -13135,41 +13168,6 @@
       "stream_id": "75dc7ff790819667042f",
       "occurrence": 1,
       "id": "f47408450dae7488de92",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-18T00:08:25Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Tabelog ratings",
-      "detected_at": "2026-12-18T00:08:20Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "767/888 (86.4%), 121 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "766/887 (86.4%), 121 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "767/888 (86.4%), 121 unavailable",
-          "after": "766/887 (86.4%), 121 unavailable"
-        }
-      ],
-      "source_url": "https://tabelog.com/en/",
-      "transition_id": "f789dd4662990eea81ba",
-      "stream_id": "1343644c36ca05961a55",
-      "occurrence": 1,
-      "id": "e284e097140514501ea6",
       "owner_delivery_state": "withheld",
       "owner_delivery_recorded_at": "2026-12-18T00:08:25Z"
     },
@@ -26318,7 +26316,7 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "c6a8cd2445ef580a0607",
+        "latest_transition_id": "65f0d44a58e34917b40a",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "06b36d17fcf08b3fdec0": 1,
@@ -26326,6 +26324,7 @@
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
           "4b42774225bdeb407c7d": 1,
+          "65f0d44a58e34917b40a": 1,
           "9ac25d1b23ff1ae79b95": 1,
           "a20ff02a298973b75640": 1,
           "c6a8cd2445ef580a0607": 1,
