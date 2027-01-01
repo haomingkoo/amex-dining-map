@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T01:59:07Z",
+  "updated_at": "2027-01-01T02:02:33Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_failed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-01T02:02:33Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 1
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 2
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 1,
+          "after": 2
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "06b36d17fcf08b3fdec0",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "ab728812ece3e89e569b"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -13136,41 +13169,6 @@
       "owner_delivery_recorded_at": "2026-12-15T15:20:07Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_health_changed",
-      "subject": "Table for Two availability",
-      "detected_at": "2026-12-14T23:54:53Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "0/30 (0%), 30 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "30/30 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "0/30 (0%), 30 unavailable",
-          "after": "30/30 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "108db36cd8ae3dd2e725",
-      "stream_id": "fc99e227ed6c0a00a6cd",
-      "occurrence": 1,
-      "id": "5545536e228af87ff88b",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-14T23:54:56Z"
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -26253,9 +26251,10 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "32e3faf07be57c402c89",
+        "latest_transition_id": "06b36d17fcf08b3fdec0",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
+          "06b36d17fcf08b3fdec0": 1,
           "32e3faf07be57c402c89": 1,
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
