@@ -3,11 +3,11 @@
   "source": "data/table-for-two.json",
   "program": "American Express Table for Two by Platinum",
   "official_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-  "roster_checked_at": "2026-12-31T02:06:38Z",
+  "roster_checked_at": "2027-01-01T02:21:42Z",
   "menu_source": {
-    "checked_at": "2026-12-31T02:08:32Z",
+    "checked_at": "2027-01-01T02:23:25Z",
     "review_required": true,
-    "review_queue_count": 14
+    "review_queue_count": 29
   },
   "release_source": {
     "source": "data/table-for-two-release-history.json",
@@ -25,11 +25,9 @@
   },
   "verdict_source": {
     "reviewed_at": "2026-10-26T13:40:00Z",
-    "priced_venues": 13,
+    "priced_venues": 11,
     "needs_review": [
-      "tft-cultivate",
-      "tft-latido",
-      "tft-vineyard"
+      "tft-cultivate"
     ]
   },
   "slot_source": {
@@ -377,350 +375,6 @@
   ],
   "venues": [
     {
-      "id": "tft-15-stamford-restaurant",
-      "name": "15 Stamford Restaurant",
-      "dining_city_id": "2055188",
-      "dining_city_name": "15 Stamford Restaurant",
-      "category": "restaurant",
-      "address": "15 Stamford Road, Singapore 178906",
-      "aliases": [
-        "15 Stamford"
-      ],
-      "menus": {
-        "centurion": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/centurion/dining-and-lifestyle/15Stamford-Menu_Centurion.pdf",
-          "filename": "15Stamford-Menu_Centurion.pdf",
-          "card": "centurion",
-          "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "7fecd9d4f8453003dba57239f38526e2f3147d8f6b208d2c6b05bb4d7f3391e7"
-        },
-        "platinum": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/dining/15Stamford-Menu_Platinum.pdf",
-          "filename": "15Stamford-Menu_Platinum.pdf",
-          "card": "platinum",
-          "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "b2458951e5aa7168adf37d215482a0bd32a68916eedf1b8724dd57a874efa4bc"
-        }
-      },
-      "release_patterns": [
-        {
-          "meal": "Dinner",
-          "observation_count": 41,
-          "median_lead_days": 47.0,
-          "lead_days_min": 25,
-          "lead_days_max": 90,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.51,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        },
-        {
-          "meal": "Lunch",
-          "observation_count": 35,
-          "median_lead_days": 47.0,
-          "lead_days_min": 25,
-          "lead_days_max": 90,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.51,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        }
-      ],
-      "explorer_route": "#/table-for-two?venue=tft-15-stamford-restaurant",
-      "info": {
-        "description": "Step into 15 Stamford Restaurant, a culinary haven that harmonizes colonial grandeur with contemporary flair. The ambiance is one of sophisticated comfort, inviting guests to savor moments in a truly unique setting. At its heart, 15 Stamford offers a journey through modern Asian flavors, often with a focus on grill and barbecue. Their signature dish, the \"\"Chargrilled Spanish Octopus,\"\" stands out for its tender perfection and smoky notes. Located at The Capitol Kempinski Hotel Singapore, 15 Stamford Restaurant is easily accessible via City Hall MRT station, just a short walk away. Parking is ",
-        "cuisines": [
-          "Asian",
-          "Modern"
-        ],
-        "area": "City Hall/Bugis",
-        "opening_hours": "Mon -Sun 12:00 - 15:00, 18:00 - 22:30",
-        "google": {
-          "rating": 4.3,
-          "review_count": 609,
-          "checked_on": "2026-11-29"
-        }
-      },
-      "eligibility": {
-        "published_days": null,
-        "terms_current": true,
-        "observed_meals": [
-          {
-            "meal": "Lunch",
-            "dates_seen": 106,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat"
-            ],
-            "days_label": "Mon–Sat",
-            "rare_days": [],
-            "never_days": [
-              "Sun"
-            ]
-          },
-          {
-            "meal": "Dinner",
-            "dates_seen": 121,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat",
-              "Sun"
-            ],
-            "days_label": "Every day",
-            "rare_days": [],
-            "never_days": []
-          }
-        ],
-        "merchant_blackouts": [
-          "Valentine's Day",
-          "Easter Sunday",
-          "Mother's Day",
-          "Father's Day",
-          "Thanksgiving"
-        ],
-        "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
-          {
-            "date": "2027-01-01",
-            "reason": "New Year's Day"
-          },
-          {
-            "date": "2027-02-05",
-            "reason": "Eve of Chinese New Year"
-          },
-          {
-            "date": "2027-02-06",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-07",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-08",
-            "reason": "Chinese New Year holiday"
-          },
-          {
-            "date": "2027-02-14",
-            "reason": "Valentine's Day"
-          },
-          {
-            "date": "2027-03-09",
-            "reason": "Eve of Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-10",
-            "reason": "Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-25",
-            "reason": "Eve of Good Friday"
-          },
-          {
-            "date": "2027-03-26",
-            "reason": "Good Friday"
-          },
-          {
-            "date": "2027-03-28",
-            "reason": "Easter Sunday"
-          },
-          {
-            "date": "2027-04-30",
-            "reason": "Eve of Labour Day"
-          },
-          {
-            "date": "2027-05-01",
-            "reason": "Labour Day"
-          },
-          {
-            "date": "2027-05-09",
-            "reason": "Mother's Day"
-          },
-          {
-            "date": "2027-05-16",
-            "reason": "Eve of Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-17",
-            "reason": "Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-19",
-            "reason": "Eve of Vesak Day"
-          },
-          {
-            "date": "2027-05-20",
-            "reason": "Vesak Day"
-          },
-          {
-            "date": "2027-06-20",
-            "reason": "Father's Day"
-          },
-          {
-            "date": "2027-08-08",
-            "reason": "Eve of National Day"
-          },
-          {
-            "date": "2027-08-09",
-            "reason": "National Day"
-          },
-          {
-            "date": "2027-10-27",
-            "reason": "Eve of Deepavali"
-          },
-          {
-            "date": "2027-10-28",
-            "reason": "Deepavali"
-          },
-          {
-            "date": "2027-11-25",
-            "reason": "Thanksgiving"
-          },
-          {
-            "date": "2027-12-24",
-            "reason": "Christmas Eve"
-          },
-          {
-            "date": "2027-12-25",
-            "reason": "Christmas Day"
-          }
-        ]
-      },
-      "release": {
-        "new_dates": 76,
-        "precise_sightings": 58,
-        "hour_counts": [
-          13,
-          4,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          39,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2
-        ],
-        "day_of_month_counts": [
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          1,
-          2,
-          0,
-          0,
-          0,
-          0,
-          39,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          2,
-          2,
-          2,
-          2,
-          1,
-          2,
-          2,
-          2,
-          0,
-          2,
-          2,
-          1
-        ],
-        "meals": [
-          {
-            "meal": "Lunch",
-            "new_dates": 35,
-            "rolling_lead_days": null,
-            "lead_share": 0.49,
-            "precise_sightings": 27,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.67,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          },
-          {
-            "meal": "Dinner",
-            "new_dates": 41,
-            "rolling_lead_days": null,
-            "lead_share": 0.49,
-            "precise_sightings": 31,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.68,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          }
-        ],
-        "batches": [
-          {
-            "at": "2026-11-13T06:35:11Z",
-            "dates": 39
-          }
-        ],
-        "lines": [
-          "39 new dates appeared at once on 13 Nov."
-        ],
-        "best_time": null,
-        "furthest_open_dates": {}
-      },
-      "verdict": {
-        "line": "Good value: extra diners pay S$128++ a head for this set, more than the usual S$100++.",
-        "tier": "higher",
-        "facts": [
-          "Each of you gets a full set.",
-          "Extra diners pay S$128++ a head, about S$153 with service charge and GST.",
-          "Google rating 4.3 from 609 reviews."
-        ],
-        "usual_price": "S$100++"
-      }
-    },
-    {
       "id": "tft-baes-cocktail-club",
       "name": "Bae's Cocktail Club",
       "dining_city_id": "205194844",
@@ -735,8 +389,8 @@
           "filename": "Baes-Menu_Centurion.pdf",
           "card": "centurion",
           "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "890f1bcc888eb30792754d3c6dd8260a5cbd9ccf3509ee8632ce6b044dc7b8bc"
         },
         "platinum": {
@@ -745,8 +399,8 @@
           "filename": "Baes-Menu_Platinum.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "84893b90ec4f378f71bb9a44058d3c65b9071c2f1d7e1cec7c0f9b31da22015a"
         }
       },
@@ -803,10 +457,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -969,7 +619,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [],
@@ -978,7 +628,7 @@
         ],
         "best_time": "dinner around midnight, 29 days ahead",
         "furthest_open_dates": {
-          "Dinner": "2027-01-29"
+          "Dinner": "2027-01-30"
         }
       },
       "verdict": {
@@ -1007,8 +657,8 @@
           "filename": "Brewerkz-Menu-ECP.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "9184c8910d044512dd3b89dcac612dd3ee571c775e4942f740666ee428fd55c3"
         }
       },
@@ -1066,10 +716,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -1227,7 +873,7 @@
             "precise_sightings": 165,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -1246,7 +892,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "All-day Dining": "2027-03-31"
+          "All-day Dining": "2027-04-01"
         }
       },
       "verdict": {
@@ -1271,8 +917,8 @@
           "filename": "Brewerkz-Menu-RiversidePoint.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "84128258c01fd5b1e37f5099bbc35d1d0a22bb7b888f24ed0eeddef2cd483a7b"
         }
       },
@@ -1329,10 +975,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -1490,7 +1132,7 @@
             "precise_sightings": 192,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -1509,7 +1151,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "All-day Dining": "2027-03-31"
+          "All-day Dining": "2027-04-01"
         }
       },
       "verdict": {
@@ -1518,327 +1160,6 @@
         "facts": [
           "Google rating 4.4 from 2,711 reviews."
         ],
-        "usual_price": "S$100++"
-      }
-    },
-    {
-      "id": "tft-colony",
-      "name": "Colony",
-      "dining_city_id": "205191500",
-      "dining_city_name": "Colony",
-      "category": "buffet",
-      "address": "The Ritz-Carlton, Millenia Singapore, 7 Raffles Avenue, Singapore 039799",
-      "aliases": [
-        "Colony at the Ritz Carlton",
-        "Colony Ritz Carlton"
-      ],
-      "menus": {
-        "default": {
-          "status": "buffet_no_menu_expected",
-          "checked_at": "2026-12-31T02:08:32Z"
-        }
-      },
-      "release_patterns": [
-        {
-          "meal": "Dinner",
-          "observation_count": 55,
-          "median_lead_days": 46.0,
-          "lead_days_min": 3,
-          "lead_days_max": 61,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.24,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-27T16:08:56Z"
-        },
-        {
-          "meal": "Lunch",
-          "observation_count": 47,
-          "median_lead_days": 56.0,
-          "lead_days_min": 7,
-          "lead_days_max": 61,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.26,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-10T16:13:35Z"
-        }
-      ],
-      "explorer_route": "#/table-for-two?venue=tft-colony",
-      "info": {
-        "description": "In the late 18th century, the British traveled to the East Indies for trade and commerce; that story is told through the experience at Colony. The restaurant showcases local, Chinese, Indian, Indonesian, Malaysian and Western dishes through seven open kitchens and breakfast, lunch and dinner buffets. Distinct experiences include a Sunday champagne brunch, and a bakery offering fresh items each day",
-        "cuisines": [
-          "International"
-        ],
-        "area": "Marina Bay/Boat Quay",
-        "opening_hours": "Monday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Tuesday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Wednesday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Thursday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Friday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Saturday 6:30–10:30 am, 12–2:30 pm, 3:30–5:30 pm, 6:30–10:30 pm Sunday 6:30–10:30 am",
-        "google": {
-          "rating": 4.6,
-          "review_count": 3265,
-          "checked_on": "2026-11-29"
-        }
-      },
-      "eligibility": {
-        "published_days": null,
-        "terms_current": true,
-        "observed_meals": [
-          {
-            "meal": "Lunch",
-            "dates_seen": 85,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat"
-            ],
-            "days_label": "Mon–Sat",
-            "rare_days": [],
-            "never_days": [
-              "Sun"
-            ]
-          },
-          {
-            "meal": "Dinner",
-            "dates_seen": 77,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Sun"
-            ],
-            "days_label": "Sun–Thu",
-            "rare_days": [],
-            "never_days": [
-              "Fri",
-              "Sat"
-            ]
-          }
-        ],
-        "merchant_blackouts": [
-          "Days 1 to 4 of Lunar New Year",
-          "Easter Sunday",
-          "Secretaries' Week (22 Apr)",
-          "Mother's Day",
-          "Father's Day",
-          "F1 weekend (dates not given)"
-        ],
-        "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
-          {
-            "date": "2027-01-01",
-            "reason": "New Year's Day"
-          },
-          {
-            "date": "2027-02-05",
-            "reason": "Eve of Chinese New Year"
-          },
-          {
-            "date": "2027-02-06",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-07",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-08",
-            "reason": "Chinese New Year holiday"
-          },
-          {
-            "date": "2027-02-09",
-            "reason": "Lunar New Year day 4"
-          },
-          {
-            "date": "2027-03-09",
-            "reason": "Eve of Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-10",
-            "reason": "Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-25",
-            "reason": "Eve of Good Friday"
-          },
-          {
-            "date": "2027-03-26",
-            "reason": "Good Friday"
-          },
-          {
-            "date": "2027-03-28",
-            "reason": "Easter Sunday"
-          },
-          {
-            "date": "2027-04-22",
-            "reason": "Secretaries' Week"
-          },
-          {
-            "date": "2027-04-30",
-            "reason": "Eve of Labour Day"
-          },
-          {
-            "date": "2027-05-01",
-            "reason": "Labour Day"
-          },
-          {
-            "date": "2027-05-09",
-            "reason": "Mother's Day"
-          },
-          {
-            "date": "2027-05-16",
-            "reason": "Eve of Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-17",
-            "reason": "Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-19",
-            "reason": "Eve of Vesak Day"
-          },
-          {
-            "date": "2027-05-20",
-            "reason": "Vesak Day"
-          },
-          {
-            "date": "2027-06-20",
-            "reason": "Father's Day"
-          },
-          {
-            "date": "2027-08-08",
-            "reason": "Eve of National Day"
-          },
-          {
-            "date": "2027-08-09",
-            "reason": "National Day"
-          },
-          {
-            "date": "2027-10-27",
-            "reason": "Eve of Deepavali"
-          },
-          {
-            "date": "2027-10-28",
-            "reason": "Deepavali"
-          },
-          {
-            "date": "2027-12-24",
-            "reason": "Christmas Eve"
-          },
-          {
-            "date": "2027-12-25",
-            "reason": "Christmas Day"
-          }
-        ]
-      },
-      "release": {
-        "new_dates": 102,
-        "precise_sightings": 50,
-        "hour_counts": [
-          21,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          8,
-          2,
-          1,
-          0,
-          0,
-          2,
-          6,
-          1,
-          1,
-          0,
-          0,
-          7
-        ],
-        "day_of_month_counts": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          17,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          26,
-          8,
-          5,
-          9,
-          4,
-          4,
-          3,
-          4,
-          4,
-          3,
-          6,
-          2,
-          3,
-          2
-        ],
-        "meals": [
-          {
-            "meal": "Lunch",
-            "new_dates": 47,
-            "rolling_lead_days": null,
-            "lead_share": 0.45,
-            "precise_sightings": 19,
-            "time_of_day": null,
-            "last_new_date_at": "2026-11-10T16:13:35Z",
-            "quiet_days": 50
-          },
-          {
-            "meal": "Dinner",
-            "new_dates": 55,
-            "rolling_lead_days": null,
-            "lead_share": 0.31,
-            "precise_sightings": 31,
-            "time_of_day": null,
-            "last_new_date_at": "2026-11-27T16:08:56Z",
-            "quiet_days": 33
-          }
-        ],
-        "batches": [
-          {
-            "at": "2026-09-17T19:02:22Z",
-            "dates": 22
-          },
-          {
-            "at": "2026-11-10T16:13:35Z",
-            "dates": 17
-          }
-        ],
-        "lines": [
-          "22 new dates appeared at once on 18 Sep.",
-          "17 new dates appeared at once on 11 Nov."
-        ],
-        "best_time": null,
-        "furthest_open_dates": {}
-      },
-      "verdict": {
-        "line": "Buffet. Amex publishes no price for it, so there is no value call, but it is well rated (Google 4.6 from 3,265 reviews).",
-        "tier": null,
-        "facts": [],
         "usual_price": "S$100++"
       }
     },
@@ -1953,10 +1274,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -2114,7 +1431,7 @@
             "precise_sightings": 121,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -2124,7 +1441,7 @@
             "precise_sightings": 121,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -2140,8 +1457,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -2164,7 +1481,7 @@
       "menus": {
         "default": {
           "status": "buffet_no_menu_expected",
-          "checked_at": "2026-12-31T02:08:32Z"
+          "checked_at": "2027-01-01T02:23:25Z"
         }
       },
       "release_patterns": [
@@ -2274,10 +1591,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -2440,7 +1753,7 @@
               "label": "between 11 am and 1 pm"
             },
             "last_new_date_at": "2026-09-20T06:41:59Z",
-            "quiet_days": 102
+            "quiet_days": 103
           },
           {
             "meal": "Afternoon Tea",
@@ -2455,7 +1768,7 @@
               "label": "between 1 pm and 3 pm"
             },
             "last_new_date_at": "2026-09-20T06:41:59Z",
-            "quiet_days": 102
+            "quiet_days": 103
           },
           {
             "meal": "Dinner",
@@ -2470,7 +1783,7 @@
               "label": "between 5 pm and 7 pm"
             },
             "last_new_date_at": "2026-09-22T11:01:44Z",
-            "quiet_days": 100
+            "quiet_days": 101
           }
         ],
         "batches": [
@@ -2576,10 +1889,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -2742,7 +2051,7 @@
               "label": "between 5 am and 7 am"
             },
             "last_new_date_at": "2026-12-24T16:44:18Z",
-            "quiet_days": 6
+            "quiet_days": 7
           }
         ],
         "batches": [
@@ -2791,7 +2100,7 @@
       "menus": {
         "default": {
           "status": "buffet_no_menu_expected",
-          "checked_at": "2026-12-31T02:08:32Z"
+          "checked_at": "2027-01-01T02:23:25Z"
         }
       },
       "release_patterns": [
@@ -2875,10 +2184,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -3036,7 +2341,7 @@
             "precise_sightings": 93,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -3046,7 +2351,7 @@
             "precise_sightings": 93,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -3062,8 +2367,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -3088,8 +2393,8 @@
           "filename": "Vivino-Menu_Centurion.pdf",
           "card": "centurion",
           "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "539768bef76625e9964831f78034490c72a95d7702361c5e904ad7828e52e258"
         },
         "platinum": {
@@ -3098,8 +2403,8 @@
           "filename": "Vivino-Menu_Platinum.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "07d49e856ffd0072196bc2dd0ea942a4763fde5364559a6edbb010a0ed09efe3"
         }
       },
@@ -3157,10 +2462,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -3318,7 +2619,7 @@
             "precise_sightings": 171,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -3337,7 +2638,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Dinner": "2027-03-31"
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -3366,8 +2667,8 @@
           "filename": "Kaya-Menu_Centurion.pdf",
           "card": "centurion",
           "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "d2157e2ccc5b5bb4ef8bb81c4673daa871a412ac4e1ccc14924537704d91c91c"
         },
         "platinum": {
@@ -3464,10 +2765,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -3625,7 +2922,7 @@
             "precise_sightings": 100,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -3635,7 +2932,7 @@
             "precise_sightings": 121,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -3651,8 +2948,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -3793,10 +3090,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -3959,7 +3252,7 @@
               "label": "between 11 am and 1 pm"
             },
             "last_new_date_at": "2026-10-30T04:13:45Z",
-            "quiet_days": 62
+            "quiet_days": 63
           },
           {
             "meal": "Afternoon Tea",
@@ -3974,7 +3267,7 @@
               "label": "between 1 pm and 3 pm"
             },
             "last_new_date_at": "2026-10-30T06:12:44Z",
-            "quiet_days": 62
+            "quiet_days": 63
           },
           {
             "meal": "Dinner",
@@ -3989,7 +3282,7 @@
               "label": "between 4 pm and 6 pm"
             },
             "last_new_date_at": "2026-10-30T09:11:50Z",
-            "quiet_days": 62
+            "quiet_days": 63
           }
         ],
         "batches": [
@@ -4136,10 +3429,6 @@
           "F1 weekend (dates not given)"
         ],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -4322,7 +3611,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -4337,7 +3626,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -4353,8 +3642,8 @@
         ],
         "best_time": "lunch around midnight, 60 days ahead; dinner around midnight, 60 days ahead",
         "furthest_open_dates": {
-          "Lunch": "2027-03-01",
-          "Dinner": "2027-03-01"
+          "Lunch": "2027-03-02",
+          "Dinner": "2027-03-02"
         }
       },
       "verdict": {
@@ -4364,360 +3653,6 @@
           "Each of you gets a full set.",
           "Amex publishes no extra-diner price for this set; extra diners order à la carte.",
           "Google rating 4.4 from 913 reviews."
-        ],
-        "usual_price": "S$100++"
-      }
-    },
-    {
-      "id": "tft-latido",
-      "name": "Latido",
-      "dining_city_id": "205195352",
-      "dining_city_name": "Latido",
-      "category": "restaurant",
-      "address": "40 Tras Street, Singapore 078979",
-      "aliases": [],
-      "menus": {
-        "centurion": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/centurion/dining-and-lifestyle/Latido-Menu_Centurion.pdf",
-          "filename": "Latido-Menu_Centurion.pdf",
-          "card": "centurion",
-          "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "33d9f7f4f446b5b83bfa8c7febe97eebb663a68563e333b392df6ae24dd07401"
-        },
-        "platinum": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/dining/Latido-Menu_Platinum.pdf",
-          "filename": "Latido-Menu_Platinum.pdf",
-          "card": "platinum",
-          "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "70cc54fdf5cbced35f54c7ca5f4ea6e799e7f922608b6a0c260a1f0be5bcdf52"
-        }
-      },
-      "release_patterns": [
-        {
-          "meal": "Afternoon Tea",
-          "observation_count": 15,
-          "median_lead_days": 61.0,
-          "lead_days_min": 60,
-          "lead_days_max": 61,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.4,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-30T06:15:09Z"
-        },
-        {
-          "meal": "Dinner",
-          "observation_count": 92,
-          "median_lead_days": 61.0,
-          "lead_days_min": 4,
-          "lead_days_max": 62,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.33,
-          "confidence": "high",
-          "latest_observation_at": "2026-12-01T10:02:44Z"
-        },
-        {
-          "meal": "Lunch",
-          "observation_count": 76,
-          "median_lead_days": 61.0,
-          "lead_days_min": 59,
-          "lead_days_max": 62,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.46,
-          "confidence": "high",
-          "latest_observation_at": "2026-12-02T04:04:09Z"
-        }
-      ],
-      "explorer_route": "#/table-for-two?venue=tft-latido",
-      "info": {
-        "description": "Step into Latido, a vibrant haven on Tras Street where the spirit of Colombia comes alive through playful decor and a warm, convivial energy. The space balances a lively open kitchen with intimate dining corners, inviting you to experience a rhythmic heartbeat of culture and flavor. The cuisine celebrates authentic Colombian roots reimagined with modern, contemporary twists that make traditional flavors approachable and exciting. A highlight of the menu is the signature Arepa de Chocolo y Huevo, a sweet corn cake layered with savory pork jowl and a rich, creamy egg. To visit this unique spot, ",
-        "cuisines": [
-          "Colombian"
-        ],
-        "area": null,
-        "opening_hours": "Monday Closed Tuesday 12–3 pm, 6–10 pm Wednesday 12–3 pm, 6–10 pm Thursday 12–3 pm, 6–10 pm Friday 12–3 pm, 6–10 pm Saturday 11:30 am–3 pm, 6–10 pm Sunday Closed",
-        "google": {
-          "rating": 4.5,
-          "review_count": 332,
-          "checked_on": "2026-11-29"
-        }
-      },
-      "eligibility": {
-        "published_days": null,
-        "terms_current": true,
-        "observed_meals": [
-          {
-            "meal": "Lunch",
-            "dates_seen": 118,
-            "days": [
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat"
-            ],
-            "days_label": "Tue–Sat",
-            "rare_days": [],
-            "never_days": [
-              "Mon",
-              "Sun"
-            ]
-          },
-          {
-            "meal": "Afternoon Tea",
-            "dates_seen": 23,
-            "days": [
-              "Sat"
-            ],
-            "days_label": "Sat",
-            "rare_days": [],
-            "never_days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sun"
-            ]
-          },
-          {
-            "meal": "Dinner",
-            "dates_seen": 138,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat"
-            ],
-            "days_label": "Mon–Sat",
-            "rare_days": [],
-            "never_days": [
-              "Sun"
-            ]
-          }
-        ],
-        "merchant_blackouts": [],
-        "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
-          {
-            "date": "2027-01-01",
-            "reason": "New Year's Day"
-          },
-          {
-            "date": "2027-02-05",
-            "reason": "Eve of Chinese New Year"
-          },
-          {
-            "date": "2027-02-06",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-07",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-08",
-            "reason": "Chinese New Year holiday"
-          },
-          {
-            "date": "2027-03-09",
-            "reason": "Eve of Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-10",
-            "reason": "Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-25",
-            "reason": "Eve of Good Friday"
-          },
-          {
-            "date": "2027-03-26",
-            "reason": "Good Friday"
-          },
-          {
-            "date": "2027-04-30",
-            "reason": "Eve of Labour Day"
-          },
-          {
-            "date": "2027-05-01",
-            "reason": "Labour Day"
-          },
-          {
-            "date": "2027-05-16",
-            "reason": "Eve of Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-17",
-            "reason": "Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-19",
-            "reason": "Eve of Vesak Day"
-          },
-          {
-            "date": "2027-05-20",
-            "reason": "Vesak Day"
-          },
-          {
-            "date": "2027-08-08",
-            "reason": "Eve of National Day"
-          },
-          {
-            "date": "2027-08-09",
-            "reason": "National Day"
-          },
-          {
-            "date": "2027-10-27",
-            "reason": "Eve of Deepavali"
-          },
-          {
-            "date": "2027-10-28",
-            "reason": "Deepavali"
-          },
-          {
-            "date": "2027-12-24",
-            "reason": "Christmas Eve"
-          },
-          {
-            "date": "2027-12-25",
-            "reason": "Christmas Day"
-          }
-        ]
-      },
-      "release": {
-        "new_dates": 183,
-        "precise_sightings": 88,
-        "hour_counts": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          4,
-          0,
-          0,
-          0,
-          0,
-          0,
-          22,
-          11,
-          4,
-          3,
-          0,
-          0,
-          15,
-          14,
-          6,
-          6,
-          2,
-          1,
-          0
-        ],
-        "day_of_month_counts": [
-          5,
-          7,
-          2,
-          3,
-          10,
-          5,
-          5,
-          5,
-          6,
-          4,
-          5,
-          6,
-          5,
-          5,
-          5,
-          6,
-          4,
-          6,
-          8,
-          6,
-          5,
-          9,
-          7,
-          8,
-          5,
-          8,
-          6,
-          6,
-          8,
-          8,
-          5
-        ],
-        "meals": [
-          {
-            "meal": "Lunch",
-            "new_dates": 76,
-            "rolling_lead_days": 61,
-            "lead_share": 0.95,
-            "precise_sightings": 35,
-            "time_of_day": {
-              "start_hour": 11,
-              "end_hour": 13,
-              "share": 0.94,
-              "label": "between 11 am and 1 pm"
-            },
-            "last_new_date_at": "2026-12-02T04:04:09Z",
-            "quiet_days": 29
-          },
-          {
-            "meal": "Afternoon Tea",
-            "new_dates": 15,
-            "rolling_lead_days": 61,
-            "lead_share": 0.93,
-            "precise_sightings": 7,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 1.0,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-30T06:15:09Z",
-            "quiet_days": 31
-          },
-          {
-            "meal": "Dinner",
-            "new_dates": 92,
-            "rolling_lead_days": 61,
-            "lead_share": 0.87,
-            "precise_sightings": 46,
-            "time_of_day": {
-              "start_hour": 17,
-              "end_hour": 19,
-              "share": 0.63,
-              "label": "between 5 pm and 7 pm"
-            },
-            "last_new_date_at": "2026-12-01T10:02:44Z",
-            "quiet_days": 30
-          }
-        ],
-        "batches": [],
-        "lines": [
-          "Until 2 Dec, new lunch dates opened one day at a time, 61 days ahead, usually first seen between 11 am and 1 pm. None since.",
-          "Until 30 Nov, new afternoon tea dates opened one day at a time, 61 days ahead, usually first seen between 1 pm and 3 pm. None since.",
-          "Until 1 Dec, new dinner dates opened one day at a time, 61 days ahead, usually first seen between 5 pm and 7 pm. None since."
-        ],
-        "best_time": null,
-        "furthest_open_dates": {}
-      },
-      "verdict": {
-        "line": "No published set price, so there is no value call.",
-        "tier": null,
-        "facts": [
-          "Google rating 4.5 from 332 reviews."
         ],
         "usual_price": "S$100++"
       }
@@ -4834,10 +3769,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -5000,7 +3931,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -5015,7 +3946,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -5039,8 +3970,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -5066,7 +3997,7 @@
       "menus": {
         "default": {
           "status": "buffet_no_menu_expected",
-          "checked_at": "2026-12-31T02:08:32Z"
+          "checked_at": "2027-01-01T02:23:25Z"
         }
       },
       "release_patterns": [
@@ -5123,10 +4054,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -5284,7 +4211,7 @@
             "precise_sightings": 33,
             "time_of_day": null,
             "last_new_date_at": "2026-12-26T16:01:52Z",
-            "quiet_days": 4
+            "quiet_days": 5
           }
         ],
         "batches": [
@@ -5425,10 +4352,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -5586,7 +4509,7 @@
             "precise_sightings": 135,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -5596,7 +4519,7 @@
             "precise_sightings": 152,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -5620,8 +4543,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-01-22",
-          "Dinner": "2027-01-22"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -5742,10 +4665,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -5903,7 +4822,7 @@
             "precise_sightings": 111,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "All-day Dining",
@@ -5918,7 +4837,7 @@
               "label": "between 5 am and 7 am"
             },
             "last_new_date_at": "2026-09-07T19:20:05Z",
-            "quiet_days": 114
+            "quiet_days": 115
           }
         ],
         "batches": [
@@ -5942,7 +4861,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Dinner": "2027-03-31"
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -5965,7 +4884,7 @@
       "menus": {
         "default": {
           "status": "buffet_no_menu_expected",
-          "checked_at": "2026-12-31T02:08:32Z"
+          "checked_at": "2027-01-01T02:23:25Z"
         }
       },
       "release_patterns": [
@@ -6051,10 +4970,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -6212,7 +5127,7 @@
             "precise_sightings": 77,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -6222,7 +5137,7 @@
             "precise_sightings": 54,
             "time_of_day": null,
             "last_new_date_at": "2026-12-30T16:10:59Z",
-            "quiet_days": 0
+            "quiet_days": 1
           }
         ],
         "batches": [
@@ -6243,7 +5158,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
+          "Lunch": "2027-04-01",
           "Dinner": "2027-03-31"
         }
       },
@@ -6368,10 +5283,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -6529,7 +5440,7 @@
             "precise_sightings": 104,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -6539,7 +5450,7 @@
             "precise_sightings": 123,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -6555,8 +5466,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -6566,321 +5477,6 @@
           "Each of you gets a full set.",
           "Extra diners pay S$180 nett for two at 10% off, so S$100 nett a head before the discount.",
           "Google rating 4.6 from 1,967 reviews."
-        ],
-        "usual_price": "S$100++"
-      }
-    },
-    {
-      "id": "tft-sarai",
-      "name": "Sarai",
-      "dining_city_id": "205178290",
-      "dining_city_name": "Sarai",
-      "category": "restaurant",
-      "address": "163 Tanglin Road, #03-122 Tanglin Mall, Singapore 247933",
-      "aliases": [],
-      "menus": {
-        "centurion": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/centurion/dining-and-lifestyle/SARAI-Menu_Centurion.pdf",
-          "filename": "SARAI-Menu_Centurion.pdf",
-          "card": "centurion",
-          "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "cc9e564f58b424e5042e608d7ee274eb542e0778569d5487cf85dd28c818c4df"
-        },
-        "platinum": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/dining/SARAI-Menu_Platinum.pdf",
-          "filename": "SARAI-Menu_Platinum.pdf",
-          "card": "platinum",
-          "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "5857fdba14b0a4f28d30dbb0ea38b228c10198d6824285cadcf9e5dc726b1506"
-        }
-      },
-      "release_patterns": [
-        {
-          "meal": "Dinner",
-          "observation_count": 42,
-          "median_lead_days": 68.5,
-          "lead_days_min": 25,
-          "lead_days_max": 91,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.5,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        },
-        {
-          "meal": "Lunch",
-          "observation_count": 42,
-          "median_lead_days": 68.5,
-          "lead_days_min": 25,
-          "lead_days_max": 91,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.5,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        }
-      ],
-      "explorer_route": "#/table-for-two?venue=tft-sarai",
-      "info": {
-        "description": "Setting itself apart, Sarai aims to bring you on a journey of rediscovering Thai cuisine. With more than 27 years of culinary experience, Isan-born Chef de Cuisine – Chimkit Khamphuang, or better known as Chef Lisa, is dedicated to bringing a part of her Thai heritage to Sarai. Sit comfortably and enjoy the traditional Thai-style dining known only as สํารับ (sumrub), with beautifully crafted menus that have been delicately and meticulously curated to conjure warm feelings of belonging and gastronomic contentment. Indulge in classical Thai dishes well-loved by the royal family, with each encomp",
-        "cuisines": [
-          "Thai",
-          "Asian"
-        ],
-        "area": null,
-        "opening_hours": "Monday 11:30 am–3 pm, 5:30 pm–10:30 pm Tuesday 11:30 am–3 pm, 5:30 pm–10:30 pm Wednesday 11:30 am–3 pm, 5:30 pm–10:30 pm Thursday 11:30 am–3 pm, 5:30 pm–10:30 pm Friday 11:30 am–3 pm, 5:30 pm–10:30 pm Saturday 11:30 am–3 pm, 5:30 pm–10:30 pm Sunday 11:30 am–3 pm, 5:30 pm–10:30 pm",
-        "google": {
-          "rating": 4.6,
-          "review_count": 1485,
-          "checked_on": "2026-11-29"
-        }
-      },
-      "eligibility": {
-        "published_days": null,
-        "terms_current": true,
-        "observed_meals": [
-          {
-            "meal": "Lunch",
-            "dates_seen": 126,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat",
-              "Sun"
-            ],
-            "days_label": "Every day",
-            "rare_days": [],
-            "never_days": []
-          },
-          {
-            "meal": "Dinner",
-            "dates_seen": 127,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat",
-              "Sun"
-            ],
-            "days_label": "Every day",
-            "rare_days": [],
-            "never_days": []
-          }
-        ],
-        "merchant_blackouts": [],
-        "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
-          {
-            "date": "2027-01-01",
-            "reason": "New Year's Day"
-          },
-          {
-            "date": "2027-02-05",
-            "reason": "Eve of Chinese New Year"
-          },
-          {
-            "date": "2027-02-06",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-07",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-08",
-            "reason": "Chinese New Year holiday"
-          },
-          {
-            "date": "2027-03-09",
-            "reason": "Eve of Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-10",
-            "reason": "Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-25",
-            "reason": "Eve of Good Friday"
-          },
-          {
-            "date": "2027-03-26",
-            "reason": "Good Friday"
-          },
-          {
-            "date": "2027-04-30",
-            "reason": "Eve of Labour Day"
-          },
-          {
-            "date": "2027-05-01",
-            "reason": "Labour Day"
-          },
-          {
-            "date": "2027-05-16",
-            "reason": "Eve of Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-17",
-            "reason": "Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-19",
-            "reason": "Eve of Vesak Day"
-          },
-          {
-            "date": "2027-05-20",
-            "reason": "Vesak Day"
-          },
-          {
-            "date": "2027-08-08",
-            "reason": "Eve of National Day"
-          },
-          {
-            "date": "2027-08-09",
-            "reason": "National Day"
-          },
-          {
-            "date": "2027-10-27",
-            "reason": "Eve of Deepavali"
-          },
-          {
-            "date": "2027-10-28",
-            "reason": "Deepavali"
-          },
-          {
-            "date": "2027-12-24",
-            "reason": "Christmas Eve"
-          },
-          {
-            "date": "2027-12-25",
-            "reason": "Christmas Day"
-          }
-        ]
-      },
-      "release": {
-        "new_dates": 84,
-        "precise_sightings": 62,
-        "hour_counts": [
-          14,
-          2,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          42,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          4
-        ],
-        "day_of_month_counts": [
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          0,
-          0,
-          0,
-          0,
-          42,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          4,
-          0,
-          2,
-          2,
-          2,
-          2,
-          2
-        ],
-        "meals": [
-          {
-            "meal": "Lunch",
-            "new_dates": 42,
-            "rolling_lead_days": null,
-            "lead_share": 0.48,
-            "precise_sightings": 31,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.68,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          },
-          {
-            "meal": "Dinner",
-            "new_dates": 42,
-            "rolling_lead_days": null,
-            "lead_share": 0.48,
-            "precise_sightings": 31,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.68,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          }
-        ],
-        "batches": [
-          {
-            "at": "2026-11-13T06:35:11Z",
-            "dates": 42
-          }
-        ],
-        "lines": [
-          "42 new dates appeared at once on 13 Nov."
-        ],
-        "best_time": null,
-        "furthest_open_dates": {}
-      },
-      "verdict": {
-        "line": "Typical value: extra diners pay S$100 nett a head, close to the usual S$100++.",
-        "tier": "typical",
-        "facts": [
-          "Each of you gets a full set.",
-          "Extra diners pay S$100 nett a head.",
-          "Google rating 4.6 from 1,485 reviews."
         ],
         "usual_price": "S$100++"
       }
@@ -6900,8 +5496,8 @@
           "filename": "Sarnies-Menu.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "3c1a4122d5d589755dce2fb4aaa677385edf65ccc0cc412681023a811ce03f95"
         }
       },
@@ -6958,10 +5554,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -7119,7 +5711,7 @@
             "precise_sightings": 137,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -7138,7 +5730,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "All-day Dining": "2027-03-01"
+          "All-day Dining": "2027-03-02"
         }
       },
       "verdict": {
@@ -7266,10 +5858,6 @@
           "Valentine's Day"
         ],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -7431,7 +6019,7 @@
             "precise_sightings": 94,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -7446,7 +6034,7 @@
               "label": "around midnight"
             },
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -7462,8 +6050,8 @@
         ],
         "best_time": "dinner around midnight, 60 days ahead",
         "furthest_open_dates": {
-          "Lunch": "2027-03-01",
-          "Dinner": "2027-03-01"
+          "Lunch": "2027-03-02",
+          "Dinner": "2027-03-02"
         }
       },
       "verdict": {
@@ -7579,10 +6167,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -7740,7 +6324,7 @@
             "precise_sightings": 79,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -7750,7 +6334,7 @@
             "precise_sightings": 115,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -7766,8 +6350,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -7882,10 +6466,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -8043,7 +6623,7 @@
             "precise_sightings": 121,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -8053,7 +6633,7 @@
             "precise_sightings": 120,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -8069,8 +6649,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -8081,321 +6661,6 @@
           "Extra diners pay S$100++ a head, about S$120 with service charge and GST.",
           "Google rating 4.4 from 1,401 reviews."
         ],
-        "usual_price": "S$100++"
-      }
-    },
-    {
-      "id": "tft-vineyard",
-      "name": "Vineyard",
-      "dining_city_id": "2055283",
-      "dining_city_name": "Vineyard @ Hort Park",
-      "category": "restaurant",
-      "address": "33 Hyderabad Road, #02-02 HortPark, Singapore 119578",
-      "aliases": [
-        "Vineyard at Hort Park"
-      ],
-      "menus": {
-        "centurion": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/centurion/dining-and-lifestyle/Vineyard-Menu_Centurion.pdf",
-          "filename": "Vineyard-Menu_Centurion.pdf",
-          "card": "centurion",
-          "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "a9f0ced8d4a00937ca86a1f742671ab1aa0ef019f75334608726cb236b1f64be"
-        },
-        "platinum": {
-          "status": "published",
-          "url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/dining/Vineyard-Menu_Platinum.pdf",
-          "filename": "Vineyard-Menu_Platinum.pdf",
-          "card": "platinum",
-          "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
-          "sha256": "725fb1d5c2a0a7e7b7ba9c4360d3875f45dd8f2c402325b3e3d347f55617121a"
-        }
-      },
-      "release_patterns": [
-        {
-          "meal": "Dinner",
-          "observation_count": 42,
-          "median_lead_days": 68.5,
-          "lead_days_min": 25,
-          "lead_days_max": 90,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.5,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        },
-        {
-          "meal": "Lunch",
-          "observation_count": 42,
-          "median_lead_days": 68.5,
-          "lead_days_min": 25,
-          "lead_days_max": 90,
-          "typical_first_seen_sgt": null,
-          "typical_time_observation_share": 0.5,
-          "confidence": "high",
-          "latest_observation_at": "2026-11-13T06:35:11Z"
-        }
-      ],
-      "explorer_route": "#/table-for-two?venue=tft-vineyard",
-      "info": {
-        "description": "Nestled amidst the lush greenery of HortPark, Vineyard offers a serene escape, a place where tranquility meets culinary delight. Its charming, rustic ambiance, with an al fresco dining option, creates a peaceful setting perfect for unwinding. The essence of Vineyard's cuisine lies in its contemporary French-Italian dishes, prepared with fresh, seasonal ingredients. Their pan-seared foie gras with fig jam is a notable highlight. To reach this verdant haven, the nearest MRT station is Labrador Park. Parking is available within HortPark. This charming spot is known for its beautiful garden settin",
-        "cuisines": [
-          "Italian",
-          "French"
-        ],
-        "area": null,
-        "opening_hours": "Mon - Fri 12:00 15:00, 18:00 - 22:00. Sat and Sun 10:30 - 22:00",
-        "google": {
-          "rating": 4.5,
-          "review_count": 2213,
-          "checked_on": "2026-11-29"
-        }
-      },
-      "eligibility": {
-        "published_days": null,
-        "terms_current": true,
-        "observed_meals": [
-          {
-            "meal": "Lunch",
-            "dates_seen": 123,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat",
-              "Sun"
-            ],
-            "days_label": "Every day",
-            "rare_days": [],
-            "never_days": []
-          },
-          {
-            "meal": "Dinner",
-            "dates_seen": 121,
-            "days": [
-              "Mon",
-              "Tue",
-              "Wed",
-              "Thu",
-              "Fri",
-              "Sat",
-              "Sun"
-            ],
-            "days_label": "Every day",
-            "rare_days": [],
-            "never_days": []
-          }
-        ],
-        "merchant_blackouts": [],
-        "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
-          {
-            "date": "2027-01-01",
-            "reason": "New Year's Day"
-          },
-          {
-            "date": "2027-02-05",
-            "reason": "Eve of Chinese New Year"
-          },
-          {
-            "date": "2027-02-06",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-07",
-            "reason": "Chinese New Year"
-          },
-          {
-            "date": "2027-02-08",
-            "reason": "Chinese New Year holiday"
-          },
-          {
-            "date": "2027-03-09",
-            "reason": "Eve of Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-10",
-            "reason": "Hari Raya Puasa"
-          },
-          {
-            "date": "2027-03-25",
-            "reason": "Eve of Good Friday"
-          },
-          {
-            "date": "2027-03-26",
-            "reason": "Good Friday"
-          },
-          {
-            "date": "2027-04-30",
-            "reason": "Eve of Labour Day"
-          },
-          {
-            "date": "2027-05-01",
-            "reason": "Labour Day"
-          },
-          {
-            "date": "2027-05-16",
-            "reason": "Eve of Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-17",
-            "reason": "Hari Raya Haji"
-          },
-          {
-            "date": "2027-05-19",
-            "reason": "Eve of Vesak Day"
-          },
-          {
-            "date": "2027-05-20",
-            "reason": "Vesak Day"
-          },
-          {
-            "date": "2027-08-08",
-            "reason": "Eve of National Day"
-          },
-          {
-            "date": "2027-08-09",
-            "reason": "National Day"
-          },
-          {
-            "date": "2027-10-27",
-            "reason": "Eve of Deepavali"
-          },
-          {
-            "date": "2027-10-28",
-            "reason": "Deepavali"
-          },
-          {
-            "date": "2027-12-24",
-            "reason": "Christmas Eve"
-          },
-          {
-            "date": "2027-12-25",
-            "reason": "Christmas Day"
-          }
-        ]
-      },
-      "release": {
-        "new_dates": 84,
-        "precise_sightings": 62,
-        "hour_counts": [
-          16,
-          2,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          42,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2
-        ],
-        "day_of_month_counts": [
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          0,
-          0,
-          0,
-          0,
-          42,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2
-        ],
-        "meals": [
-          {
-            "meal": "Lunch",
-            "new_dates": 42,
-            "rolling_lead_days": 90,
-            "lead_share": 0.5,
-            "precise_sightings": 31,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.68,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          },
-          {
-            "meal": "Dinner",
-            "new_dates": 42,
-            "rolling_lead_days": 90,
-            "lead_share": 0.5,
-            "precise_sightings": 31,
-            "time_of_day": {
-              "start_hour": 13,
-              "end_hour": 15,
-              "share": 0.68,
-              "label": "between 1 pm and 3 pm"
-            },
-            "last_new_date_at": "2026-11-13T06:35:11Z",
-            "quiet_days": 48
-          }
-        ],
-        "batches": [
-          {
-            "at": "2026-11-13T06:35:11Z",
-            "dates": 42
-          }
-        ],
-        "lines": [
-          "Until 13 Nov, new lunch dates opened one day at a time, 90 days ahead, usually first seen between 1 pm and 3 pm. None since.",
-          "Until 13 Nov, new dinner dates opened one day at a time, 90 days ahead, usually first seen between 1 pm and 3 pm. None since.",
-          "42 new dates appeared at once on 13 Nov."
-        ],
-        "best_time": null,
-        "furthest_open_dates": {}
-      },
-      "verdict": {
-        "line": "No published set price, so there is no value call. Well rated: Google 4.5 from 2,213 reviews.",
-        "tier": null,
-        "facts": [],
         "usual_price": "S$100++"
       }
     },
@@ -8414,8 +6679,8 @@
           "filename": "VUE-Menu_Centurion.pdf",
           "card": "centurion",
           "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "43ae2715fc00b1f179a270493a752ea4dee2ab41ef33d10c490d25235672f2d6"
         },
         "platinum": {
@@ -8424,8 +6689,8 @@
           "filename": "VUE-Menu_Platinium.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "559b3b04c699f5d725a2dbd96aed19cad522c1c1318bdbe511bd6e054c1ee18f"
         }
       },
@@ -8487,7 +6752,7 @@
             "never_days": [
               "Sun"
             ],
-            "first_time": "12:00",
+            "first_time": "12:30",
             "last_time": "13:30"
           },
           {
@@ -8505,9 +6770,7 @@
             "rare_days": [],
             "never_days": [
               "Sun"
-            ],
-            "first_time": "18:00",
-            "last_time": "20:00"
+            ]
           }
         ],
         "merchant_blackouts": [
@@ -8516,10 +6779,6 @@
           "Formula 1 (dates not given)"
         ],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -8685,7 +6944,7 @@
             "precise_sightings": 61,
             "time_of_day": null,
             "last_new_date_at": "2026-12-30T16:10:59Z",
-            "quiet_days": 0
+            "quiet_days": 1
           },
           {
             "meal": "Dinner",
@@ -8695,7 +6954,7 @@
             "precise_sightings": 57,
             "time_of_day": null,
             "last_new_date_at": "2026-12-30T16:10:59Z",
-            "quiet_days": 0
+            "quiet_days": 1
           }
         ],
         "batches": [
@@ -8711,8 +6970,7 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-01",
-          "Dinner": "2027-03-01"
+          "Lunch": "2027-03-01"
         }
       },
       "verdict": {
@@ -8833,10 +7091,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -8999,7 +7253,7 @@
               "label": "between 1 pm and 3 pm"
             },
             "last_new_date_at": "2026-11-17T16:05:58Z",
-            "quiet_days": 43
+            "quiet_days": 44
           },
           {
             "meal": "Dinner",
@@ -9014,7 +7268,7 @@
               "label": "between 1 pm and 3 pm"
             },
             "last_new_date_at": "2026-11-17T16:05:58Z",
-            "quiet_days": 43
+            "quiet_days": 44
           }
         ],
         "batches": [
@@ -9058,8 +7312,8 @@
           "filename": "Zui-Yu-Xuan-Menu_Centurion.pdf",
           "card": "centurion",
           "label": "Centurion",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "b0c3451f57bd2c94c803c257e46f1df0f0d1f555bdd73c8875e0787316569e08"
         },
         "platinum": {
@@ -9068,8 +7322,8 @@
           "filename": "Zui-Yu-Xuan-Menu_Platinum.pdf",
           "card": "platinum",
           "label": "Platinum",
-          "checked_at": "2026-12-31T02:08:32Z",
-          "last_seen_at": "2026-12-31T02:08:32Z",
+          "checked_at": "2027-01-01T02:23:25Z",
+          "last_seen_at": "2027-01-01T02:23:25Z",
           "sha256": "338012b7f920935d327b4bf1aeb46163386e36140af7ba26bf064c3b6ae86212"
         }
       },
@@ -9154,10 +7408,6 @@
         ],
         "merchant_blackouts": [],
         "blackout_dates": [
-          {
-            "date": "2026-12-31",
-            "reason": "New Year's Eve"
-          },
           {
             "date": "2027-01-01",
             "reason": "New Year's Day"
@@ -9315,7 +7565,7 @@
             "precise_sightings": 135,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           },
           {
             "meal": "Dinner",
@@ -9325,7 +7575,7 @@
             "precise_sightings": 125,
             "time_of_day": null,
             "last_new_date_at": "2026-12-31T16:13:23Z",
-            "quiet_days": -1
+            "quiet_days": 0
           }
         ],
         "batches": [
@@ -9344,8 +7594,8 @@
         ],
         "best_time": null,
         "furthest_open_dates": {
-          "Lunch": "2027-03-31",
-          "Dinner": "2027-03-31"
+          "Lunch": "2027-04-01",
+          "Dinner": "2027-04-01"
         }
       },
       "verdict": {
@@ -9357,14 +7607,6 @@
     }
   ],
   "centurion_venues": [
-    {
-      "id": "tft-15-stamford-restaurant",
-      "name": "15 Stamford Restaurant",
-      "dining_city_id": "2055188",
-      "aliases": [
-        "15 Stamford"
-      ]
-    },
     {
       "id": "tft-baes-cocktail-club",
       "name": "Bae's Cocktail Club",
@@ -9382,15 +7624,6 @@
       "name": "Brewerkz Riverside Point",
       "dining_city_id": "205196414",
       "aliases": []
-    },
-    {
-      "id": "tft-colony",
-      "name": "Colony",
-      "dining_city_id": "205191500",
-      "aliases": [
-        "Colony at the Ritz Carlton",
-        "Colony Ritz Carlton"
-      ]
     },
     {
       "id": "tft-cultivate",
@@ -9469,12 +7702,6 @@
       "aliases": []
     },
     {
-      "id": "tft-latido",
-      "name": "Latido",
-      "dining_city_id": "205195352",
-      "aliases": []
-    },
-    {
       "id": "tft-lerouy-3-0",
       "name": "Lerouy 3.0",
       "dining_city_id": "205178300",
@@ -9537,12 +7764,6 @@
       "aliases": []
     },
     {
-      "id": "tft-sarai",
-      "name": "Sarai",
-      "dining_city_id": "205178290",
-      "aliases": []
-    },
-    {
       "id": "tft-sarnies",
       "name": "Sarnies",
       "dining_city_id": "205195658",
@@ -9583,14 +7804,6 @@
       "name": "The Plump Frenchman",
       "dining_city_id": "205194944",
       "aliases": []
-    },
-    {
-      "id": "tft-vineyard",
-      "name": "Vineyard",
-      "dining_city_id": "2055283",
-      "aliases": [
-        "Vineyard at Hort Park"
-      ]
     },
     {
       "id": "tft-vue",
