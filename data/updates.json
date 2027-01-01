@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T02:45:54Z",
+  "updated_at": "2027-01-01T08:17:37Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-01T08:17:37Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 2
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 3
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 2,
+          "after": 3
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "f02f1ae5688e4967d3b1",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "ba242c9f2fcd84ad7b89"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -13129,47 +13162,6 @@
       "occurrence": 1,
       "id": "24c747b136e6e2f4a689",
       "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-18T00:08:25Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "removed",
-      "subject": "CUCINA / Ogaki",
-      "detected_at": "2026-12-18T00:08:19Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "CUCINA",
-          "Country": "Japan",
-          "Region": "Chubu/Tokai/Karuizawa",
-          "City": "Ogaki",
-          "District": "Kuruwamachi",
-          "Address": "1-48-1, Kuruwamachi, Ogaki-shi, Gifu",
-          "Cuisine": [
-            "Italian"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/244815/",
-      "transition_id": "e01d9bc3e29904d9b66d",
-      "stream_id": "6f1909ac670481cad966",
-      "occurrence": 1,
-      "id": "62ea5f144c46f66904bf",
-      "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-12-18T00:08:25Z"
     },
     {
@@ -26317,7 +26309,7 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "06b36d17fcf08b3fdec0",
+        "latest_transition_id": "f02f1ae5688e4967d3b1",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "06b36d17fcf08b3fdec0": 1,
@@ -26329,6 +26321,7 @@
           "a20ff02a298973b75640": 1,
           "c81c7287d14a3f1082ae": 1,
           "ce56851cf9646f5c6d61": 1,
+          "f02f1ae5688e4967d3b1": 1,
           "faa16f7c83a868d1e87f": 1
         }
       },
