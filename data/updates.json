@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:33:44Z",
+  "updated_at": "2027-01-01T20:48:55Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-01T20:48:55Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 4
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 5
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 4,
+          "after": 5
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "af251764bf9a39cdc8c2",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "d6b365bb130eed46bba5"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -13137,41 +13170,6 @@
       "id": "c35d119dbf4a9d82a699",
       "reviewed_at": "2026-12-19T01:03:02Z",
       "review_note": "Superseded by d6b6a35ca436bea08c0e before review."
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-12-18T00:08:20Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3022/3025 (99.9%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3021/3024 (99.9%), 3 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3022/3025 (99.9%), 3 unavailable",
-          "after": "3021/3024 (99.9%), 3 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "e7e028d85047bb6b9659",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "f47408450dae7488de92",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-18T00:08:25Z"
     },
     {
       "program": "Love Dining",
@@ -26318,7 +26316,7 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "65f0d44a58e34917b40a",
+        "latest_transition_id": "af251764bf9a39cdc8c2",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "06b36d17fcf08b3fdec0": 1,
@@ -26329,6 +26327,7 @@
           "65f0d44a58e34917b40a": 1,
           "9ac25d1b23ff1ae79b95": 1,
           "a20ff02a298973b75640": 1,
+          "af251764bf9a39cdc8c2": 1,
           "c6a8cd2445ef580a0607": 1,
           "c81c7287d14a3f1082ae": 1,
           "ce56851cf9646f5c6d61": 1,
