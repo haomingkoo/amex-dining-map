@@ -76,3 +76,16 @@ Source: `data/table-for-two.json`
   - Shisen Hanten
   - Summer Pavilion
   - The Courtyard
+
+<!-- source-change:7a3e8e6b03efa277503ecbff114787bc2198daebb93ddcba6f9e3498ab4ff2e3 -->
+## 2027-01-02 02:26 UTC — Table for Two
+
+Source: `data/table-for-two.json`
+
+- **Added (6)**
+  - Gunther`s Modern French Cuisine
+  - Liora Contemporary Dining | Clarke Quay
+  - No Menu Restaurant
+  - Oscar's
+  - People People Brewing Co
+  - Truth or Dare Rooftop Bar

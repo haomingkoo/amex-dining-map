@@ -1,7 +1,341 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T02:06:33Z",
+  "updated_at": "2027-01-02T02:26:29Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2820/2853 (98.8%), 33 unavailable"
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Coverage": "2820/2859 (98.6%), 39 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "2820/2853 (98.8%), 33 unavailable",
+          "after": "2820/2859 (98.6%), 39 unavailable"
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "07e0ef6443550b892482",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "bae63f653e31d9e99b66"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two menus",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 29,
+          "Coverage": "35/42 (83.3%), 7 unavailable"
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Review items": 35,
+          "Coverage": "35/48 (72.9%), 13 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Review items",
+          "before": 29,
+          "after": 35
+        },
+        {
+          "field": "Coverage",
+          "before": "35/42 (83.3%), 7 unavailable",
+          "after": "35/48 (72.9%), 13 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "1625744d7de2d9ea08b7",
+      "stream_id": "1d6c201fff0933553df2",
+      "occurrence": 1,
+      "id": "97e44369d08d1439194e"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "No Menu Restaurant",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "No Menu Restaurant",
+          "Category": "restaurant",
+          "Address": "23 Boon Tat St, Singapore 069621",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/NoMenuRestaurant",
+      "transition_id": "57bdf74429bf2a5af581",
+      "stream_id": "447af493d0ffe4e9dd85",
+      "occurrence": 1,
+      "id": "8d6c0384af19a8bc625a"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "Oscar's",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Oscar's",
+          "Category": "restaurant",
+          "Address": "2 Temasek Blvd, Singapore 038982",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/oscar_039_s",
+      "transition_id": "470583f7bfe3291e9a5f",
+      "stream_id": "57de7c68b45984912271",
+      "occurrence": 1,
+      "id": "72c9dcef9bcc6299efad"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "source_health_changed",
+      "subject": "Table for Two roster",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "published",
+      "before": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "42/42 (100%), 0 unavailable"
+        }
+      },
+      "after": {
+        "state": "review_required",
+        "fields": {
+          "Coverage": "48/48 (100%), 0 unavailable"
+        }
+      },
+      "changes": [
+        {
+          "field": "Coverage",
+          "before": "42/42 (100%), 0 unavailable",
+          "after": "48/48 (100%), 0 unavailable"
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
+      "transition_id": "7f1b961def722fdc34fa",
+      "stream_id": "66129efc1226a46f5069",
+      "occurrence": 1,
+      "id": "6cda7cba04a63f1d282c"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "Truth or Dare Rooftop Bar",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Truth or Dare Rooftop Bar",
+          "Category": "restaurant",
+          "Address": "11 North Canal Road Attic Level, The Offshore Building, 048824",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/TruthorDare_RooftopBar",
+      "transition_id": "fe85a40914a1b7657a24",
+      "stream_id": "e5ec3fcf976989bb63c4",
+      "occurrence": 1,
+      "id": "47f937d226f25e966ea0"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "People People Brewing Co",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "People People Brewing Co",
+          "Category": "restaurant",
+          "Address": "26 Sentosa Gateway, Unit Nos #B1-209 to #B1-217, 098138",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/PeoplePeopleBrewingCo",
+      "transition_id": "02b72c54bb2edba0097c",
+      "stream_id": "3bd584992100198d9c4d",
+      "occurrence": 1,
+      "id": "1ebeacf20113cce945e6"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "Liora Contemporary Dining | Clarke Quay",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Liora Contemporary Dining | Clarke Quay",
+          "Category": "restaurant",
+          "Address": "3B River Valley Rd, Clarke Quay, #01-09 CQ @, Singapore 179021",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/liora_contemporary_dining_clarke_quay_singapore",
+      "transition_id": "2c49a9221a8f886abab7",
+      "stream_id": "c1f3628955c11cc63da0",
+      "occurrence": 1,
+      "id": "1c9c6efdd4f6c5711442"
+    },
+    {
+      "program": "Table for Two",
+      "program_id": "table-for-two",
+      "route": "#/table-for-two",
+      "kind": "added",
+      "subject": "Gunther`s Modern French Cuisine",
+      "detected_at": "2027-01-02T02:26:29Z",
+      "status": "review_required",
+      "before": {
+        "state": "not_listed",
+        "fields": {}
+      },
+      "after": {
+        "state": "listed",
+        "fields": {
+          "Name": "Gunther`s Modern French Cuisine",
+          "Category": "restaurant",
+          "Address": "36 Purvis St, #01-03, Singapore 188613",
+          "Booking channel": "Amex Experiences App",
+          "Cards": [
+            "platinum",
+            "centurion"
+          ]
+        }
+      },
+      "changes": [
+        {
+          "field": "Listing",
+          "before": "Not listed",
+          "after": "Listed"
+        }
+      ],
+      "source_url": "https://www.diningcity.sg/singapore/gunther_039_s_modern_french_cuisine",
+      "transition_id": "9c5a94c7ef087080f9e2",
+      "stream_id": "a15e49d30ecc84176f02",
+      "occurrence": 1,
+      "id": "145d066c06b422af53d9"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -12757,257 +13091,6 @@
       "owner_delivery_recorded_at": "2026-12-22T02:37:20Z"
     },
     {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_updated",
-      "subject": "Japan Dining source",
-      "detected_at": "2026-12-22T02:37:14Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 887,
-          "Mapped count": 887
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 886,
-          "Mapped count": 886
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 887,
-          "after": 886
-        },
-        {
-          "field": "Mapped count",
-          "before": 887,
-          "after": 886
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "e299cddfe06e8be76a25",
-      "stream_id": "144a07273fbc23853124",
-      "occurrence": 1,
-      "id": "863b94801eae9305a562",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-12-22T02:37:20Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "removed",
-      "subject": "Shirokanetei Ishinabe Noguchi / Tokyo",
-      "detected_at": "2026-12-22T02:37:14Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Shirokanetei Ishinabe Noguchi",
-          "Country": "Japan",
-          "Region": "Tokyo",
-          "City": "Tokyo",
-          "District": "Kamiosaki",
-          "Address": "1-12-11, Kamiosaki, Shinagawa-ku, Tokyo",
-          "Cuisine": [
-            "Japanese, Kaiseki, Washoku"
-          ]
-        }
-      },
-      "after": {
-        "state": "not_listed",
-        "fields": {}
-      },
-      "changes": [
-        {
-          "field": "Listing",
-          "before": "Listed",
-          "after": "Not listed"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/243741/",
-      "transition_id": "219f129abe548472fb8d",
-      "stream_id": "d60dceef6a1b86a89c4d",
-      "occurrence": 1,
-      "id": "28ca924fa064ed7bc041",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-12-22T02:37:20Z"
-    },
-    {
-      "program": "Global Dining",
-      "program_id": "global-dining",
-      "route": "#/dining/world",
-      "kind": "source_updated",
-      "subject": "Global Dining source",
-      "detected_at": "2026-12-21T00:34:28Z",
-      "status": "published",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Mapped count": 1916
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Mapped count": 1919
-        }
-      },
-      "changes": [
-        {
-          "field": "Mapped count",
-          "before": 1916,
-          "after": 1919
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
-      "transition_id": "aec28b167a745e02b09b",
-      "stream_id": "128d0d698ba4426680b0",
-      "occurrence": 1,
-      "id": "4995b5e14b2427d93250",
-      "owner_delivery_state": "sent",
-      "owner_delivery_recorded_at": "2026-12-21T00:34:33Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-12-20T08:02:39Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 265,
-          "Coverage": "3021/3025 (99.9%), 4 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 10,
-          "Coverage": "3024/3025 (100%), 1 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Stale records",
-          "before": 265,
-          "after": 10
-        },
-        {
-          "field": "Coverage",
-          "before": "3021/3025 (99.9%), 4 unavailable",
-          "after": "3024/3025 (100%), 1 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "e3fc7cd204576e04ab9e",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "a5e4f61d7f7205d3002a",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-20T08:02:43Z"
-    },
-    {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_updated",
-      "subject": "Table for Two source",
-      "detected_at": "2026-12-19T01:03:02Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Centurion booking-project membership fingerprint": "7502f7c359db"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Centurion booking-project membership fingerprint": "c43b84846925"
-        }
-      },
-      "changes": [
-        {
-          "field": "Centurion booking-project membership fingerprint",
-          "before": "7502f7c359db",
-          "after": "c43b84846925"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/en-sg/benefits/the-platinum-card/dining/table-for-two/",
-      "transition_id": "3ef5b3601fcb3f6b084c",
-      "stream_id": "5a285967ca2795c90124",
-      "occurrence": 1,
-      "id": "d6b6a35ca436bea08c0e",
-      "reviewed_at": "2026-12-30T02:25:49Z",
-      "review_note": "Superseded by 825268f39341b3a20c17 before review."
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_updated",
-      "subject": "Love Dining source",
-      "detected_at": "2026-12-19T00:55:07Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Record count": 78,
-          "Restaurant count": 30,
-          "Restaurant T&C PDF hash": "7da6c553974d",
-          "Hotel T&C PDF hash": "06ca327533ec"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Record count": 79,
-          "Restaurant count": 31,
-          "Restaurant T&C PDF hash": "c69b577b03af",
-          "Hotel T&C PDF hash": "3fbb54741bf4"
-        }
-      },
-      "changes": [
-        {
-          "field": "Record count",
-          "before": 78,
-          "after": 79
-        },
-        {
-          "field": "Restaurant count",
-          "before": 30,
-          "after": 31
-        },
-        {
-          "field": "Restaurant T&C PDF hash",
-          "before": "7da6c553974d",
-          "after": "c69b577b03af"
-        },
-        {
-          "field": "Hotel T&C PDF hash",
-          "before": "06ca327533ec",
-          "after": "3fbb54741bf4"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "0dc399314c974ca43b3a",
-      "stream_id": "915d672147e8dd8f713f",
-      "occurrence": 1,
-      "id": "a5d9ae38c2ee24d1046f",
-      "reviewed_at": "2027-01-01T02:11:21Z",
-      "review_note": "Superseded by c59551ce500423cc6e08 before review."
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -13044,111 +13127,6 @@
       "stream_id": "953c4fcb23b8a2bc8282",
       "occurrence": 1,
       "id": "5d7394e9d04a04d4ea29"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-12-19T00:55:07Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3021/3024 (99.9%), 3 unavailable"
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Coverage": "3021/3025 (99.9%), 4 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "3021/3024 (99.9%), 3 unavailable",
-          "after": "3021/3025 (99.9%), 4 unavailable"
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "fea6760b9d51100d711b",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "2627e6ba3f1dc1a35fde",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-19T00:55:10Z"
-    },
-    {
-      "program": "Love Dining",
-      "program_id": "love-dining",
-      "route": "#/love-dining",
-      "kind": "source_health_changed",
-      "subject": "Love Dining",
-      "detected_at": "2026-12-19T00:55:07Z",
-      "status": "published",
-      "before": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "78/78 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "review_required",
-        "fields": {
-          "Coverage": "79/79 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "78/78 (100%), 0 unavailable",
-          "after": "79/79 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://www.americanexpress.com/sg/benefits/love-dining/love-restaurants.html",
-      "transition_id": "977345f12536654ceeab",
-      "stream_id": "325506f85300a0ec65a3",
-      "occurrence": 1,
-      "id": "10d4798a399d91e81ba5",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-19T00:55:10Z"
-    },
-    {
-      "program": "Explorer ratings",
-      "program_id": "explorer-ratings",
-      "route": "#/dining/world",
-      "kind": "source_health_changed",
-      "subject": "Google Maps ratings",
-      "detected_at": "2026-12-19T00:08:30Z",
-      "status": "published",
-      "before": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 27
-        }
-      },
-      "after": {
-        "state": "mixed_age",
-        "fields": {
-          "Stale records": 265
-        }
-      },
-      "changes": [
-        {
-          "field": "Stale records",
-          "before": 27,
-          "after": 265
-        }
-      ],
-      "source_url": "https://www.google.com/maps",
-      "transition_id": "b44d131b94b299508328",
-      "stream_id": "75dc7ff790819667042f",
-      "occurrence": 1,
-      "id": "b9e3c61d201f7fd4427e",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-19T00:08:36Z"
     },
     {
       "program": "Love Dining",
@@ -23379,11 +23357,12 @@
         }
       },
       "1d6c201fff0933553df2": {
-        "latest_transition_id": "f6e4d4c2356b4923d71e",
+        "latest_transition_id": "1625744d7de2d9ea08b7",
         "occurrences": {
           "007e51f231870c7881c2": 1,
           "035b21790df21f0c0ba8": 1,
           "0d4cb8e15db51802a35e": 4,
+          "1625744d7de2d9ea08b7": 1,
           "1da1149e99865b4d78b6": 1,
           "3397f47e70e5f7c32cc8": 1,
           "3db82b65a82f9d1e9fde": 1,
@@ -23901,6 +23880,12 @@
           "df057c900bc3da786d23": 1
         }
       },
+      "3bd584992100198d9c4d": {
+        "latest_transition_id": "02b72c54bb2edba0097c",
+        "occurrences": {
+          "02b72c54bb2edba0097c": 1
+        }
+      },
       "3bdef019e316af648b10": {
         "latest_transition_id": "47ded738478fdecea6c4",
         "occurrences": {
@@ -24004,6 +23989,12 @@
         "latest_transition_id": "a60b0e99f58507da4f7f",
         "occurrences": {
           "a60b0e99f58507da4f7f": 1
+        }
+      },
+      "447af493d0ffe4e9dd85": {
+        "latest_transition_id": "57bdf74429bf2a5af581",
+        "occurrences": {
+          "57bdf74429bf2a5af581": 1
         }
       },
       "45bf890b424f7614ed33": {
@@ -24210,6 +24201,12 @@
           "06d457aa45dd2587d8c1": 1
         }
       },
+      "57de7c68b45984912271": {
+        "latest_transition_id": "470583f7bfe3291e9a5f",
+        "occurrences": {
+          "470583f7bfe3291e9a5f": 1
+        }
+      },
       "582727fd8f353b292e30": {
         "latest_transition_id": "37887a67aa42d469465f",
         "occurrences": {
@@ -24409,10 +24406,11 @@
         }
       },
       "66129efc1226a46f5069": {
-        "latest_transition_id": "965aa906dc470efbc7bb",
+        "latest_transition_id": "7f1b961def722fdc34fa",
         "occurrences": {
           "31a6503c8396700d6e51": 1,
           "7a2d04d982c16a5fc850": 1,
+          "7f1b961def722fdc34fa": 1,
           "876d24637d73a66d53c1": 1,
           "93012796121a4e0d9419": 1,
           "965aa906dc470efbc7bb": 1,
@@ -24646,8 +24644,9 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "c493f7ddfe545b2b3f3e",
+        "latest_transition_id": "07e0ef6443550b892482",
         "occurrences": {
+          "07e0ef6443550b892482": 1,
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
           "0f1a4fa4ed4d64e19588": 1,
@@ -25494,6 +25493,12 @@
           "708514c6fa66e3bafa4c": 1
         }
       },
+      "a15e49d30ecc84176f02": {
+        "latest_transition_id": "9c5a94c7ef087080f9e2",
+        "occurrences": {
+          "9c5a94c7ef087080f9e2": 1
+        }
+      },
       "a15e5933d08bb091c520": {
         "latest_transition_id": "2f6b7ab398e05614d42d",
         "occurrences": {
@@ -26106,6 +26111,12 @@
           "5e80c96658ceb5843a28": 1
         }
       },
+      "c1f3628955c11cc63da0": {
+        "latest_transition_id": "2c49a9221a8f886abab7",
+        "occurrences": {
+          "2c49a9221a8f886abab7": 1
+        }
+      },
       "c21d03e31903eb1cc242": {
         "latest_transition_id": "ab9331c80324a7f6b3c1",
         "occurrences": {
@@ -26588,6 +26599,12 @@
         "latest_transition_id": "690cfa8d797788d7ce0b",
         "occurrences": {
           "690cfa8d797788d7ce0b": 1
+        }
+      },
+      "e5ec3fcf976989bb63c4": {
+        "latest_transition_id": "fe85a40914a1b7657a24",
+        "occurrences": {
+          "fe85a40914a1b7657a24": 1
         }
       },
       "e68b762f7a26d3ae9718": {
