@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T00:33:23Z",
+  "updated_at": "2027-01-02T02:06:31Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-02T02:06:31Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 5
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 6
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 5,
+          "after": 6
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "255ea9acde22532e2de5",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "a73e00b8c39fc304c1b9"
+    },
     {
       "program": "Explorer ratings",
       "program_id": "explorer-ratings",
@@ -13113,57 +13146,6 @@
       "occurrence": 1,
       "id": "b9e3c61d201f7fd4427e",
       "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-19T00:08:36Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "details_updated",
-      "subject": "Chourakukan French Le Chene / Kyoto",
-      "detected_at": "2026-12-19T00:08:29Z",
-      "status": "published",
-      "before": {
-        "state": "listed",
-        "fields": {
-          "Name": "Chourakukan LE CHENE",
-          "Country": "Japan",
-          "Region": "Kyoto/Osaka/Nara",
-          "City": "Kyoto",
-          "District": "Maruyamacho",
-          "Address": "Chourakukan, 604, Maruyamacho, Higashiyama-ku, Kyoto-shi, Kyoto",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "after": {
-        "state": "listed",
-        "fields": {
-          "Name": "Chourakukan French Le Chene",
-          "Country": "Japan",
-          "Region": "Kyoto/Osaka/Nara",
-          "City": "Kyoto",
-          "District": "Maruyamacho",
-          "Address": "Chourakukan, 604, Maruyamacho, Higashiyama-ku, Kyoto-shi, Kyoto",
-          "Cuisine": [
-            "French"
-          ]
-        }
-      },
-      "changes": [
-        {
-          "field": "Name",
-          "before": "Chourakukan LE CHENE",
-          "after": "Chourakukan French Le Chene"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/restaurants/245516/",
-      "transition_id": "e2714fb444802a74ee62",
-      "stream_id": "e8fd85a694f6389b6268",
-      "occurrence": 1,
-      "id": "fd71f6493aa00e78c8c3",
-      "owner_delivery_state": "sent",
       "owner_delivery_recorded_at": "2026-12-19T00:08:36Z"
     },
     {
@@ -26312,10 +26294,11 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "af251764bf9a39cdc8c2",
+        "latest_transition_id": "255ea9acde22532e2de5",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "06b36d17fcf08b3fdec0": 1,
+          "255ea9acde22532e2de5": 1,
           "32e3faf07be57c402c89": 1,
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
