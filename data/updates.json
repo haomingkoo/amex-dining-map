@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T03:03:06Z",
+  "updated_at": "2027-01-02T03:04:41Z",
   "updates": [
+    {
+      "program": "Global Dining",
+      "program_id": "global-dining",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Global Dining",
+      "detected_at": "2027-01-02T03:04:41Z",
+      "status": "published",
+      "before": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 6
+        }
+      },
+      "after": {
+        "state": "failed",
+        "fields": {
+          "Consecutive failures": 7
+        }
+      },
+      "changes": [
+        {
+          "field": "Consecutive failures",
+          "before": 6,
+          "after": 7
+        }
+      ],
+      "source_url": "https://www.americanexpress.com/en-sg/benefits/diningbenefit/",
+      "transition_id": "353e09ac6b291ce52b0a",
+      "stream_id": "d03cc6f867310ca61cf7",
+      "occurrence": 1,
+      "id": "a4f591a192e2c9db5d32"
+    },
     {
       "program": "Table for Two",
       "program_id": "table-for-two",
@@ -13058,41 +13091,6 @@
       "stream_id": "1343644c36ca05961a55",
       "occurrence": 1,
       "id": "f16979c248be0736a49c",
-      "owner_delivery_state": "withheld",
-      "owner_delivery_recorded_at": "2026-12-22T02:37:20Z"
-    },
-    {
-      "program": "Japan Dining",
-      "program_id": "japan-dining",
-      "route": "#/dining/japan/top",
-      "kind": "source_health_changed",
-      "subject": "Japan Dining",
-      "detected_at": "2026-12-22T02:37:16Z",
-      "status": "published",
-      "before": {
-        "state": "current",
-        "fields": {
-          "Coverage": "887/887 (100%), 0 unavailable"
-        }
-      },
-      "after": {
-        "state": "current",
-        "fields": {
-          "Coverage": "886/886 (100%), 0 unavailable"
-        }
-      },
-      "changes": [
-        {
-          "field": "Coverage",
-          "before": "887/887 (100%), 0 unavailable",
-          "after": "886/886 (100%), 0 unavailable"
-        }
-      ],
-      "source_url": "https://pocket-concierge.jp/en/",
-      "transition_id": "11435a1feecb65828272",
-      "stream_id": "2815ef390a27dbc3e9e6",
-      "occurrence": 1,
-      "id": "700004db540fa7e3ed8f",
       "owner_delivery_state": "withheld",
       "owner_delivery_recorded_at": "2026-12-22T02:37:20Z"
     },
@@ -26313,12 +26311,13 @@
         }
       },
       "d03cc6f867310ca61cf7": {
-        "latest_transition_id": "255ea9acde22532e2de5",
+        "latest_transition_id": "353e09ac6b291ce52b0a",
         "occurrences": {
           "00afad19aaf0bbd3d2e8": 1,
           "06b36d17fcf08b3fdec0": 1,
           "255ea9acde22532e2de5": 1,
           "32e3faf07be57c402c89": 1,
+          "353e09ac6b291ce52b0a": 1,
           "441ea4d4f5e408083727": 1,
           "45857e201fb52728e322": 1,
           "4b42774225bdeb407c7d": 1,
