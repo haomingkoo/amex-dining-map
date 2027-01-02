@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:48:57Z",
+  "updated_at": "2027-01-02T00:33:21Z",
   "updates": [
+    {
+      "program": "Explorer ratings",
+      "program_id": "explorer-ratings",
+      "route": "#/dining/world",
+      "kind": "source_health_changed",
+      "subject": "Google Maps ratings",
+      "detected_at": "2027-01-02T00:33:21Z",
+      "status": "published",
+      "before": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 13
+        }
+      },
+      "after": {
+        "state": "mixed_age",
+        "fields": {
+          "Stale records": 586
+        }
+      },
+      "changes": [
+        {
+          "field": "Stale records",
+          "before": 13,
+          "after": 586
+        }
+      ],
+      "source_url": "https://www.google.com/maps",
+      "transition_id": "c493f7ddfe545b2b3f3e",
+      "stream_id": "75dc7ff790819667042f",
+      "occurrence": 1,
+      "id": "acc9d60d2d7572d6f554"
+    },
     {
       "program": "Global Dining",
       "program_id": "global-dining",
@@ -13132,48 +13165,6 @@
       "owner_delivery_recorded_at": "2026-12-19T00:08:36Z"
     },
     {
-      "program": "Table for Two",
-      "program_id": "table-for-two",
-      "route": "#/table-for-two",
-      "kind": "source_updated",
-      "subject": "Table for Two source",
-      "detected_at": "2026-12-18T01:14:37Z",
-      "status": "rejected",
-      "before": {
-        "state": "available",
-        "fields": {
-          "Booking-project membership fingerprint": "17951a2fadda",
-          "Centurion booking-project membership fingerprint": "a9eac7359cbd"
-        }
-      },
-      "after": {
-        "state": "available",
-        "fields": {
-          "Booking-project membership fingerprint": "d09dc0f4f7db",
-          "Centurion booking-project membership fingerprint": "7502f7c359db"
-        }
-      },
-      "changes": [
-        {
-          "field": "Booking-project membership fingerprint",
-          "before": "17951a2fadda",
-          "after": "d09dc0f4f7db"
-        },
-        {
-          "field": "Centurion booking-project membership fingerprint",
-          "before": "a9eac7359cbd",
-          "after": "7502f7c359db"
-        }
-      ],
-      "source_url": "https://api.diningcity.asia/public/projects/AMEXPlatSG/restaurants",
-      "transition_id": "dfb60a5aa8c6e6558734",
-      "stream_id": "5a285967ca2795c90124",
-      "occurrence": 1,
-      "id": "c35d119dbf4a9d82a699",
-      "reviewed_at": "2026-12-19T01:03:02Z",
-      "review_note": "Superseded by d6b6a35ca436bea08c0e before review."
-    },
-    {
       "program": "Love Dining",
       "program_id": "love-dining",
       "route": "#/love-dining",
@@ -24669,7 +24660,7 @@
         }
       },
       "75dc7ff790819667042f": {
-        "latest_transition_id": "a317c3902aeac4f9ee63",
+        "latest_transition_id": "c493f7ddfe545b2b3f3e",
         "occurrences": {
           "07f988256e94c4968634": 1,
           "0bd25ff4da05675b0406": 1,
@@ -24732,6 +24723,7 @@
           "c014707b0b686ef76154": 1,
           "c0de52f1e64a88f5e668": 1,
           "c1b5149f1109a0125456": 1,
+          "c493f7ddfe545b2b3f3e": 1,
           "c50d4e21c673f0eda07e": 1,
           "cf7528ce578d3065a967": 1,
           "d06f6ed25e910e2c1cab": 1,
