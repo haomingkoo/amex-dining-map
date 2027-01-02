@@ -12,8 +12,8 @@
   "release_source": {
     "source": "data/table-for-two-release-history.json",
     "project": "AMEXPlatSG",
-    "updated_at": "2027-01-01T16:14:40+00:00",
-    "observation_count": 7682
+    "updated_at": "2027-01-02T02:46:39+00:00",
+    "observation_count": 8329
   },
   "eligibility_source": {
     "terms_url": "https://www.americanexpress.com/content/dam/amex/en-sg/benefits/the-platinum-card/TableforTwo-Plat-TnCs.pdf",
@@ -2632,7 +2632,30 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "Dinner",
+          "observation_count": 40,
+          "median_lead_days": 56.0,
+          "lead_days_min": 16,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        },
+        {
+          "meal": "Lunch",
+          "observation_count": 57,
+          "median_lead_days": 46.0,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-gunther-s-modern-french-cuisine",
       "info": {
         "description": "Step into Gunther's Modern French Cuisine, a serene escape where sophisticated charm meets an intimate, welcoming glow. The ambiance invites hushed conversations and memorable moments, with every detail contributing to a sense of refined elegance. At its heart, Gunther's celebrates modern French cuisine, showcasing exquisite dishes crafted with precision and passion. A standout is often the Cold Angel Hair Pasta with Oscietra Caviar, a delicate symphony of flavors that truly defines their culinary artistry. Located conveniently on Purvis Street, the nearest MRT station is Esplanade, a short wa",
@@ -2646,7 +2669,46 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "Lunch",
+            "dates_seen": 57,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "days_label": "Mon–Fri",
+            "rare_days": [],
+            "never_days": [
+              "Sat",
+              "Sun"
+            ],
+            "first_time": "12:00",
+            "last_time": "13:15"
+          },
+          {
+            "meal": "Dinner",
+            "dates_seen": 40,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "days_label": "Mon–Fri",
+            "rare_days": [],
+            "never_days": [
+              "Sat",
+              "Sun"
+            ],
+            "first_time": "18:45",
+            "last_time": "19:15"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -2732,8 +2794,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 97,
+        "precise_sightings": 97,
         "hour_counts": [
           0,
           0,
@@ -2745,7 +2807,7 @@
           0,
           0,
           0,
-          0,
+          97,
           0,
           0,
           0,
@@ -2762,7 +2824,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          97,
           0,
           0,
           0,
@@ -2793,9 +2855,47 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "Lunch",
+            "new_dates": 57,
+            "rolling_lead_days": null,
+            "lead_share": 0.02,
+            "precise_sightings": 57,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          },
+          {
+            "meal": "Dinner",
+            "new_dates": 40,
+            "rolling_lead_days": null,
+            "lead_share": 0.03,
+            "precise_sightings": 40,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 97
+          }
+        ],
+        "lines": [
+          "97 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "Lunch": "2027-04-02",
@@ -3818,7 +3918,30 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "Dinner",
+          "observation_count": 58,
+          "median_lead_days": 52.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        },
+        {
+          "meal": "Lunch",
+          "observation_count": 66,
+          "median_lead_days": 47.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-liora-contemporary-dining-clarke-quay",
       "info": {
         "description": "LIORA is a contemporary dining destination in Clarke Quay, shaped by Korean flavours and inspired by the idea of light — a symbol of warmth, clarity, and quiet presence. Rooted in thoughtful cooking, fermentation-led techniques, and genuine hospitality, LIORA brings together Korean culinary heritage with a contemporary perspective, creating a dining experience that feels considered yet effortless, familiar yet distinctly its own.",
@@ -3833,7 +3956,46 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "Lunch",
+            "dates_seen": 66,
+            "days": [
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "days_label": "Tue–Sun",
+            "rare_days": [],
+            "never_days": [
+              "Mon"
+            ],
+            "first_time": "12:00",
+            "last_time": "14:00"
+          },
+          {
+            "meal": "Dinner",
+            "dates_seen": 58,
+            "days": [
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "days_label": "Tue–Sun",
+            "rare_days": [],
+            "never_days": [
+              "Mon"
+            ],
+            "first_time": "17:30",
+            "last_time": "20:00"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -3919,8 +4081,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 124,
+        "precise_sightings": 124,
         "hour_counts": [
           0,
           0,
@@ -3932,7 +4094,7 @@
           0,
           0,
           0,
-          0,
+          124,
           0,
           0,
           0,
@@ -3949,7 +4111,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          124,
           0,
           0,
           0,
@@ -3980,9 +4142,47 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "Lunch",
+            "new_dates": 66,
+            "rolling_lead_days": null,
+            "lead_share": 0.02,
+            "precise_sightings": 66,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          },
+          {
+            "meal": "Dinner",
+            "new_dates": 58,
+            "rolling_lead_days": null,
+            "lead_share": 0.02,
+            "precise_sightings": 58,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 124
+          }
+        ],
+        "lines": [
+          "124 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "Lunch": "2027-04-02",
@@ -4332,7 +4532,30 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "Dinner",
+          "observation_count": 68,
+          "median_lead_days": 46.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        },
+        {
+          "meal": "Lunch",
+          "observation_count": 58,
+          "median_lead_days": 45.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-no-menu-restaurant",
       "info": {
         "description": "No Menu is the concept of our Family Restaurant. Based on the day’s fresh produce and seasonal ingredient we will create a surprise Degustation Menu for the entire table. No Menu was born from Chef Osvaldo's desire to share the Family Restaurant experience in Giarolo, Piedmont, our hometown. In Italian countryside family restaurants, “No Menu” is served to guests traditionally without a written menu, it’s a selection of surprise tasting portions from appetizers up to desserts.",
@@ -4346,7 +4569,46 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "Lunch",
+            "dates_seen": 58,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "days_label": "Mon–Fri",
+            "rare_days": [],
+            "never_days": [
+              "Sat",
+              "Sun"
+            ],
+            "first_time": "11:30",
+            "last_time": "13:30"
+          },
+          {
+            "meal": "Dinner",
+            "dates_seen": 68,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat"
+            ],
+            "days_label": "Mon–Sat",
+            "rare_days": [],
+            "never_days": [
+              "Sun"
+            ],
+            "first_time": "18:00",
+            "last_time": "20:30"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -4432,8 +4694,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 126,
+        "precise_sightings": 126,
         "hour_counts": [
           0,
           0,
@@ -4445,7 +4707,7 @@
           0,
           0,
           0,
-          0,
+          126,
           0,
           0,
           0,
@@ -4462,7 +4724,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          126,
           0,
           0,
           0,
@@ -4493,9 +4755,47 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "Lunch",
+            "new_dates": 58,
+            "rolling_lead_days": null,
+            "lead_share": 0.02,
+            "precise_sightings": 58,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          },
+          {
+            "meal": "Dinner",
+            "new_dates": 68,
+            "rolling_lead_days": null,
+            "lead_share": 0.01,
+            "precise_sightings": 68,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 126
+          }
+        ],
+        "lines": [
+          "126 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "Lunch": "2027-04-02",
@@ -4774,7 +5074,30 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "Dinner",
+          "observation_count": 77,
+          "median_lead_days": 47.0,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        },
+        {
+          "meal": "Lunch",
+          "observation_count": 77,
+          "median_lead_days": 47.0,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-oscar-s",
       "info": {
         "description": "Step into Oscar's Restaurant @ Conrad Centennial Singapore, where a vibrant and sophisticated ambiance awaits. It's a place designed for leisurely dining, offering a bright and inviting escape. The culinary style at Oscar's focuses on international cuisine, with a diverse buffet spread. The highlight is often their extensive seafood and dessert stations. You can find Oscar's at Conrad Centennial Singapore. Promenade MRT station is a short walk away. Parking is available at the hotel.",
@@ -4789,7 +5112,44 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "Lunch",
+            "dates_seen": 77,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "days_label": "Every day",
+            "rare_days": [],
+            "never_days": [],
+            "first_time": "12:00",
+            "last_time": "13:30"
+          },
+          {
+            "meal": "Dinner",
+            "dates_seen": 77,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "days_label": "Every day",
+            "rare_days": [],
+            "never_days": [],
+            "first_time": "18:00",
+            "last_time": "20:30"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -4875,8 +5235,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 154,
+        "precise_sightings": 154,
         "hour_counts": [
           0,
           0,
@@ -4888,7 +5248,7 @@
           0,
           0,
           0,
-          0,
+          154,
           0,
           0,
           0,
@@ -4905,7 +5265,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          154,
           0,
           0,
           0,
@@ -4936,9 +5296,47 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "Lunch",
+            "new_dates": 77,
+            "rolling_lead_days": null,
+            "lead_share": 0.01,
+            "precise_sightings": 77,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          },
+          {
+            "meal": "Dinner",
+            "new_dates": 77,
+            "rolling_lead_days": null,
+            "lead_share": 0.01,
+            "precise_sightings": 77,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 154
+          }
+        ],
+        "lines": [
+          "154 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "Lunch": "2027-04-02",
@@ -5593,7 +5991,19 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "All-day Dining",
+          "observation_count": 78,
+          "median_lead_days": 47.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-people-people-brewing-co",
       "info": {
         "description": "Beer To The People Experience Singapore's finest craft brewery and venue.",
@@ -5608,7 +6018,26 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "All-day Dining",
+            "dates_seen": 78,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "days_label": "Every day",
+            "rare_days": [],
+            "never_days": [],
+            "first_time": "12:00",
+            "last_time": "21:00"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -5694,8 +6123,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 78,
+        "precise_sightings": 78,
         "hour_counts": [
           0,
           0,
@@ -5707,7 +6136,7 @@
           0,
           0,
           0,
-          0,
+          78,
           0,
           0,
           0,
@@ -5724,7 +6153,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          78,
           0,
           0,
           0,
@@ -5755,9 +6184,32 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "All-day Dining",
+            "new_dates": 78,
+            "rolling_lead_days": null,
+            "lead_share": 0.01,
+            "precise_sightings": 78,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 78
+          }
+        ],
+        "lines": [
+          "78 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "All-day Dining": "2027-04-02"
@@ -7556,7 +8008,19 @@
           "checked_at": "2027-01-02T02:24:44Z"
         }
       },
-      "release_patterns": [],
+      "release_patterns": [
+        {
+          "meal": "Dinner",
+          "observation_count": 68,
+          "median_lead_days": 46.5,
+          "lead_days_min": 3,
+          "lead_days_max": 90,
+          "typical_first_seen_sgt": "10:30",
+          "typical_time_observation_share": 1.0,
+          "confidence": "high",
+          "latest_observation_at": "2027-01-02T02:46:39Z"
+        }
+      ],
       "explorer_route": "#/table-for-two?venue=tft-truth-or-dare-rooftop-bar",
       "info": {
         "description": "Elevate your evening for two at Truth or Dare, a rooftop destination in Singapore’s CBD where good food, wine and conversation flow into a lively night out. Inspired by duality, “Truth” sets the mood for intimate conversations over dinner, while “Dare” invites you to stay a little longer, embrace spontaneity and enjoy the music. Live bands and DJ sets bring the rooftop to life, creating moments of connection beyond the table. With the goal of championing local artists and welcoming international acts, Truth or Dare pairs a memorable dining experience with a celebration of music—where every nig",
@@ -7571,7 +8035,27 @@
       "eligibility": {
         "published_days": null,
         "terms_current": true,
-        "observed_meals": [],
+        "observed_meals": [
+          {
+            "meal": "Dinner",
+            "dates_seen": 68,
+            "days": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat"
+            ],
+            "days_label": "Mon–Sat",
+            "rare_days": [],
+            "never_days": [
+              "Sun"
+            ],
+            "first_time": "17:00",
+            "last_time": "22:00"
+          }
+        ],
         "merchant_blackouts": [],
         "blackout_dates": [
           {
@@ -7657,8 +8141,8 @@
         ]
       },
       "release": {
-        "new_dates": 0,
-        "precise_sightings": 0,
+        "new_dates": 68,
+        "precise_sightings": 68,
         "hour_counts": [
           0,
           0,
@@ -7670,7 +8154,7 @@
           0,
           0,
           0,
-          0,
+          68,
           0,
           0,
           0,
@@ -7687,7 +8171,7 @@
         ],
         "day_of_month_counts": [
           0,
-          0,
+          68,
           0,
           0,
           0,
@@ -7718,9 +8202,32 @@
           0,
           0
         ],
-        "meals": [],
-        "batches": [],
-        "lines": [],
+        "meals": [
+          {
+            "meal": "Dinner",
+            "new_dates": 68,
+            "rolling_lead_days": null,
+            "lead_share": 0.01,
+            "precise_sightings": 68,
+            "time_of_day": {
+              "start_hour": 9,
+              "end_hour": 11,
+              "share": 1.0,
+              "label": "between 9 am and 11 am"
+            },
+            "last_new_date_at": "2027-01-02T02:46:39Z",
+            "quiet_days": 0
+          }
+        ],
+        "batches": [
+          {
+            "at": "2027-01-02T02:46:39Z",
+            "dates": 68
+          }
+        ],
+        "lines": [
+          "68 new dates appeared at once on 2 Jan."
+        ],
         "best_time": null,
         "furthest_open_dates": {
           "Dinner": "2027-04-02"
